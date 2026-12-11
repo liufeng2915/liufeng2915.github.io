@@ -28,20 +28,13 @@ importance: 4
         <span class="work-title">NVIDIA Academic Grant Program Award</span><br>
         <span class="work-venue">2026 &middot; geometry-consistent driving-scene generation for autonomous driving</span>
       </li>
-      <li>
-        <span class="work-title">Google Cloud Research Award</span><br>
-        <span class="work-venue">2025</span>
-      </li>
-      <li>
-        <span class="work-title">OpenAI Researcher Access Program Award</span><br>
-        <span class="work-venue">2025</span>
-      </li>
     </ul>
   </div>
 
   <div class="research-section">
     <h2>Editorial Service</h2>
     <ul class="bullets">
+      <li>Associate Editor, IEEE Transactions on Image Processing (TIP)</li>
       <li>Associate Editor, IEEE Transactions on Information Forensics and Security (T-IFS)</li>
     </ul>
   </div>
@@ -53,7 +46,7 @@ importance: 4
       <li>NeurIPS 2026</li>
       <li>ICLR 2026, 2027</li>
       <li>CVPR 2026, 2027</li>
-      <li>ICASSP 2026</li>
+      <li>ICASSP 2026, 2027</li>
       <li>ACM Multimedia 2025, 2026</li>
       <li>FG 2024, 2025, 2026</li>
       <li>IJCNN 2025</li>
