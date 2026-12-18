@@ -3,4 +3,4 @@ layout: post
 date: 2026-02-21
 inline: true
 ---
-Two papers, “BioCoach” and “Bridge,” have been accepted by CVPR 2026! Congratulations to Yuyang and all co-authors!
+Papers accepted: CVPR 2026 (&times;2: BioCoach, Bridge).
