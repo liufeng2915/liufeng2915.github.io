@@ -4,5 +4,5 @@ date: 2026-09-25
 inline: true
 ---
 <span style="color: blue;">
-Three papers accepted at NeurIPS 2026 Main Track, including <b>two Orals</b> (oral rate 112/30709 &asymp; 0.36%) and one Poster! Congratulations to all co-authors!
+Papers accepted: NeurIPS 2026 Main Track (&times;3: <b>2 Orals</b>, 1 Poster, oral rate 112/30709 &asymp; 0.36%).
 </span>
