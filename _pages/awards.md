@@ -70,9 +70,10 @@ importance: 4
   </div>
 
   <div class="research-section">
-    <h2>Professional Membership</h2>
+    <h2>Professional Memberships &amp; Affiliations</h2>
     <ul class="bullets">
       <li>Senior Member, IEEE</li>
+      <li>Affiliate Member, <a href="https://www.med.upenn.edu/pcmd/affiliate-members#l" target="_blank">Penn Center for Musculoskeletal Disorders</a>, University of Pennsylvania</li>
     </ul>
   </div>
 
