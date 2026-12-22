@@ -10,6 +10,14 @@ importance: 4
 <div class="research">
 
   <div class="research-section">
+    <h2>Professional Memberships &amp; Affiliations</h2>
+    <ul class="bullets">
+      <li>Senior Member, IEEE</li>
+      <li>Affiliate Member, <a href="https://www.med.upenn.edu/pcmd/affiliate-members#l" target="_blank">Penn Center for Musculoskeletal Disorders</a>, University of Pennsylvania</li>
+    </ul>
+  </div>
+
+  <div class="research-section">
     <h2>Grants &amp; Awards</h2>
     <ul class="works">
       <li>
@@ -66,14 +74,6 @@ importance: 4
       <li>
         <span class="work-title">AG-ReID Workshop @ IJCB 2023</span>
       </li>
-    </ul>
-  </div>
-
-  <div class="research-section">
-    <h2>Professional Memberships &amp; Affiliations</h2>
-    <ul class="bullets">
-      <li>Senior Member, IEEE</li>
-      <li>Affiliate Member, <a href="https://www.med.upenn.edu/pcmd/affiliate-members#l" target="_blank">Penn Center for Musculoskeletal Disorders</a>, University of Pennsylvania</li>
     </ul>
   </div>
 
