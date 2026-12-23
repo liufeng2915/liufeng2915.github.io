@@ -161,6 +161,10 @@
 <lastmod>2026-12-18T00:00:00+00:00</lastmod>
 </url>
 <url>
+<loc>http://localhost:4000/news/news_workshop_PhysHuman_cvpr27/</loc>
+<lastmod>2026-12-23T00:00:00+00:00</lastmod>
+</url>
+<url>
 <loc>http://localhost:4000/</loc>
 </url>
 <url>
@@ -201,6 +205,6 @@
 </url>
 <url>
 <loc>http://localhost:4000/assets/pdf/CS583_syllabus.pdf</loc>
-<lastmod>2026-12-22T15:28:06+00:00</lastmod>
+<lastmod>2026-12-23T13:01:22+00:00</lastmod>
 </url>
 </urlset>
