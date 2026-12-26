@@ -1,0 +1,96 @@
+{% comment %}
+  JSON-LD. The homepage describes the person in full; other pages refer to the
+  same entity through its permanent @id. Facts are in _data/identity.yml.
+{% endcomment %}
+{%- assign me = site.data.identity -%}
+{%- assign home = '/' | absolute_url -%}
+{%- assign person_id = home | append: '#person' -%}
+{%- assign site_id = home | append: '#website' -%}
+{%- capture person_ref -%}{"@type": "Person", "@id": {{ person_id | jsonify }}, "name": {{ site.title | jsonify }}, "url": {{ home | jsonify }}}{%- endcapture -%}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+{%- if page.url == '/' %}
+    {
+      "@type": "WebSite",
+      "@id": {{ site_id | jsonify }},
+      "url": {{ home | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "inLanguage": "en",
+      "publisher": {"@id": {{ person_id | jsonify }}}
+    },
+    {
+      "@type": "ProfilePage",
+      "@id": {{ home | append: '#webpage' | jsonify }},
+      "url": {{ home | jsonify }},
+      "name": {{ include.title | jsonify }},
+      "description": {{ include.description | jsonify }},
+      "inLanguage": "en",
+      "isPartOf": {"@id": {{ site_id | jsonify }}},
+      "mainEntity": {"@id": {{ person_id | jsonify }}}
+    },
+    {
+      "@type": "Person",
+      "@id": {{ person_id | jsonify }},
+      "name": {{ site.title | jsonify }},
+      "givenName": {{ site.first_name | jsonify }},
+      "familyName": {{ site.last_name | jsonify }},
+      "url": {{ home | jsonify }},
+      "image": {{ page.profile.image | prepend: '/assets/img/' | absolute_url | jsonify }},
+      "jobTitle": {{ me.job_title | jsonify }},
+      "disambiguatingDescription": {{ me.summary | jsonify }},
+      "worksFor": {
+        "@type": "CollegeOrUniversity",
+        "name": {{ me.university.name | jsonify }},
+        "url": {{ me.university.url | jsonify }},
+        "department": {"@type": "Organization", "name": {{ me.department.name | jsonify }}, "url": {{ me.department.url | jsonify }}}
+      },
+      "affiliation": {"@id": {{ me.lab.url | append: '#lab' | jsonify }}},
+      "memberOf": [{% for m in me.member_of %}{"@type": "Organization", "name": {{ m.name | jsonify }}, "url": {{ m.url | jsonify }}}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+      "knowsAbout": {{ me.expertise | jsonify }},
+      "sameAs": {{ me.profiles | jsonify }}
+    },
+    {
+      "@type": "ResearchOrganization",
+      "@id": {{ me.lab.url | append: '#lab' | jsonify }},
+      "name": {{ me.lab.name | jsonify }},
+      "url": {{ me.lab.url | jsonify }},
+      "parentOrganization": {"@type": "CollegeOrUniversity", "name": {{ me.university.name | jsonify }}, "url": {{ me.university.url | jsonify }}},
+      "sameAs": {{ me.lab.same_as | jsonify }}
+    }
+{%- else %}
+    {
+      "@type": {% if page.url == '/research/' or page.url == '/publications/' %}"CollectionPage"{% else %}"WebPage"{% endif %},
+      "@id": {{ include.url | append: '#webpage' | jsonify }},
+      "url": {{ include.url | jsonify }},
+      "name": {{ include.title | jsonify }},
+      "description": {{ include.description | jsonify }},
+      "inLanguage": "en",
+      "isPartOf": {"@type": "WebSite", "@id": {{ site_id | jsonify }}, "url": {{ home | jsonify }}, "name": {{ site.title | jsonify }}},
+{%- if page.url == '/awards-services/' or page.url == '/teaching/' or page.url == '/talks/' %}
+      "about": {{ person_ref }},
+{%- endif %}
+{%- if page.url == '/research/' %}
+      "hasPart": [{% for d in site.data.research.directions %}{"@type": "WebPage", "@id": {{ d.url | absolute_url | append: '#webpage' | jsonify }}, "url": {{ d.url | absolute_url | jsonify }}, "name": {{ d.title | jsonify }}}, {% endfor %}{% for d in site.data.research.impact %}{"@type": "WebPage", "@id": {{ d.url | absolute_url | append: '#webpage' | jsonify }}, "url": {{ d.url | absolute_url | jsonify }}, "name": {{ d.title | jsonify }}}{% unless forloop.last %}, {% endunless %}{% endfor %}],
+{%- endif %}
+      "author": {{ person_ref }},
+      "breadcrumb": {"@id": {{ include.url | append: '#breadcrumb' | jsonify }}}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": {{ include.url | append: '#breadcrumb' | jsonify }},
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": {{ site.title | jsonify }}, "item": {{ home | jsonify }}},
+{%- if page.topics %}
+        {"@type": "ListItem", "position": 2, "name": "Research", "item": {{ '/research/' | absolute_url | jsonify }}},
+        {"@type": "ListItem", "position": 3, "name": {{ page.title | jsonify }}, "item": {{ include.url | jsonify }}}
+{%- else %}
+        {"@type": "ListItem", "position": 2, "name": {{ page.title | jsonify }}, "item": {{ include.url | jsonify }}}
+{%- endif %}
+      ]
+    }
+{%- endif %}
+  ]
+}
+</script>

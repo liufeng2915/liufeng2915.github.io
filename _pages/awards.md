@@ -2,7 +2,8 @@
 layout: sub
 permalink: /awards-services/
 title: Awards & Services
-description:
+seo_title: "Awards and Services | Feng Liu | Drexel University"
+description: "Grants, awards, and professional service of Feng Liu, including editorial roles at IEEE TIP and T-IFS and area chair roles at computer vision and AI conferences."
 nav: true
 importance: 4
 ---

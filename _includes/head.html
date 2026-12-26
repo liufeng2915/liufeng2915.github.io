@@ -10,28 +10,43 @@
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 <link rel="dns-prefetch" href="https://unpkg.com">
 
-<title>
-{% if site.title == "blank" %}
-  {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}
-{% else %}
-  {{ site.title }}
-{% endif %}
-{% if page.title != "blank" and page.url != "/" %}
-  | {{ page.title }}
-{% endif %}
-</title>
-<meta name="description" content="{% if page.url contains '/research/' and page.description %}{{ page.description | strip | escape }}{% else %}{{ site.description | strip | escape }}{% endif %}">
+{% comment %}
+  Search and sharing metadata. A page sets `seo_title`, `description` (or
+  `seo_description`, where `description` is shown on the page), `og_image`
+  (1200 x 630, in assets/img/og/) and `noindex` in its front matter.
+{% endcomment %}
+{%- assign seo_title = page.seo_title -%}
+{%- unless seo_title -%}{%- assign seo_title = site.title -%}{%- if page.title and page.url != '/' -%}{%- assign seo_title = page.title | append: ' | ' | append: site.title -%}{%- endif -%}{%- endunless -%}
+{%- assign seo_description = page.seo_description | default: page.description | default: site.description | strip_html | normalize_whitespace -%}
+{%- assign seo_url = page.url | replace: 'index.html', '' | absolute_url -%}
+<title>{{ seo_title | escape }}</title>
+<meta name="description" content="{{ seo_description | escape }}">
+<meta name="author" content="{{ site.title }}">
+{% if site.google_site_verification %}<meta name="google-site-verification" content="{{ site.google_site_verification }}">
+{% endif %}{% if site.bing_site_verification %}<meta name="msvalidate.01" content="{{ site.bing_site_verification }}">
+{% endif %}{% if page.noindex %}<meta name="robots" content="noindex, follow">
+{% else %}<link rel="canonical" href="{{ seo_url }}">
 
-<!-- Open Graph -->
-{% if site.serve_og_meta %}
-<meta property="og:site_name" content="{{ site.description }}" />
-<meta property="og:type" content="object" />
-<meta property="og:title" content="{{ site.name }}" />
-<meta property="og:url" content="{{ page.url | prepend: site.baseurl | prepend: site.url }}" />
-<meta property="og:description" content="{{ page.title }}" />
-<meta property="og:image" content="{%- if page.og_image -%}{{ page.og_image }}{%- else -%}{{ site.og_image }}{%- endif -%}" />
+<!-- Open Graph and Twitter Card -->
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:type" content="{% if page.url == '/' %}profile{% else %}website{% endif %}">
+<meta property="og:title" content="{{ seo_title | escape }}">
+<meta property="og:description" content="{{ seo_description | escape }}">
+<meta property="og:url" content="{{ seo_url }}">
+<meta property="og:locale" content="en_US">
+{% if page.og_image %}<meta property="og:image" content="{{ page.og_image | prepend: '/assets/img/og/' | absolute_url }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ page.og_image_alt | escape }}">
+<meta name="twitter:card" content="summary_large_image">
+{% else %}<meta property="og:image" content="{{ '/assets/img/my_pic.jpg' | absolute_url }}">
+<meta property="og:image:width" content="717">
+<meta property="og:image:height" content="815">
+<meta property="og:image:alt" content="Portrait of {{ site.title }}">
+<meta name="twitter:card" content="summary">
 {% endif %}
-
+{% include structured_data.html title=seo_title description=seo_description url=seo_url %}
+{% endif %}
 <!-- Bootstrap & MDB -->
 <link href="https://stackpath.bootstrapcdn.com/bootstrap/{{ site.bootstrap.version }}/css/bootstrap.min.css" rel="stylesheet" integrity="{{ site.bootstrap.integrity.css }}" crossorigin="anonymous">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mdbootstrap/{{ site.mdb.version }}/css/mdb.min.css" integrity="{{ site.mdb.integrity.css }}" crossorigin="anonymous" />
@@ -41,19 +56,14 @@
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/{{ site.fontawesome.version }}/css/all.min.css" integrity="{{ site.fontawesome.integrity }}" crossorigin="anonymous"></noscript>
 <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/{{ site.academicons.version }}/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" integrity="{{ site.academicons.integrity }}" crossorigin="anonymous">
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/{{ site.academicons.version }}/css/academicons.min.css" integrity="{{ site.academicons.integrity }}" crossorigin="anonymous"></noscript>
-<link rel="preload" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"></noscript>
-
-<!-- Code Syntax Highlighting -->
-<!-- <link rel="stylesheet" href="https://combinatronics.io/jwarby/pygments-css/master/github.css" />  -->
-<link rel="stylesheet" href="https://gitcdn.link/repo/jwarby/jekyll-pygments-themes/master/{{ site.highlight_theme }}.css" />
+<link rel="preload" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600&display=swap"></noscript>
 
 <!-- Styles -->
 {% if site.icon != empty %}
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>{{ site.icon }}</text></svg>">
 {% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}?v={{ site.time | date: '%s' }}">
-<link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
 
 <!-- Theming-->
 {% if site.enable_darkmode %}

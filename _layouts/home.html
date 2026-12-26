@@ -5,7 +5,7 @@ layout: default
 <div class="home">
 
   <aside class="home-profile">
-    <img class="home-photo" src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}" alt="Portrait of {{ site.first_name }} {{ site.last_name }}">
+    <img class="home-photo" src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}" srcset="{{ '/assets/img/my_pic-380.webp' | relative_url }} 380w, {{ '/assets/img/my_pic-717.webp' | relative_url }} 717w" sizes="190px" width="717" height="815" fetchpriority="high" alt="Portrait of {{ site.first_name }} {{ site.last_name }}">
     <h1>{{ site.title }}</h1>
     <div class="home-role">{{ page.description }}</div>
     <div class="home-links">
@@ -31,7 +31,7 @@ layout: default
       <div class="home-grid">
         {% for d in home.directions %}
         <a class="home-card" href="{{ d.url | relative_url }}">
-          <h3>{{ d.title }}</h3>
+          <h2>{{ d.title }}</h2>
           <p>{{ d.text }}</p>
         </a>
         {% endfor %}
@@ -40,7 +40,7 @@ layout: default
       <div class="home-grid">
         {% for d in home.impact %}
         <a class="home-impact" href="{{ d.url | relative_url }}">
-          <h3>{{ d.title }}</h3>
+          <h2>{{ d.title }}</h2>
           <p>{{ d.text }}</p>
         </a>
         {% endfor %}

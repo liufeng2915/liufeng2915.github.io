@@ -2,7 +2,10 @@
 layout: research-topic
 permalink: /research/ai-health-human-performance/
 title: AI for Health and Human Performance
-description: "Video-based gait assessment that shows its evidence, a pilot study with expert raters, and feedback on exercise, from Feng Liu's group at Drexel University."
+seo_title: "Video-Based Gait Analysis and Human Performance | Feng Liu"
+description: "Gait assessment from ordinary clinic video with BioGait-VLM, which explains its classification in words, and exercise feedback based on joint motion with BioCoach."
+og_image: gait.jpg
+og_image_alt: "A 3D body model with a visible skeleton walks along a mat in a clinic."
 nav: false
 topics: true
 v2: true

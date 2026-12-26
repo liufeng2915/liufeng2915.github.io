@@ -1,0 +1,52 @@
+# Paper thumbnails in assets/teaser/thumb/, keyed by file name.
+# alt describes what the picture shows; w and h are its size in pixels.
+audit: {w: 522, h: 560, alt: "Dataset browser with sample frames of real videos and videos made by different AI generators."}
+biocoach: {w: 560, h: 560, alt: "BioCoach logo: a person in a jumping-jack pose inside a triangle that links an eye, a speech bubble, and a knee joint."}
+biogait: {w: 560, h: 560, alt: "BioGait-VLM logo: a walking figure with a highlighted knee inside a triangle that links an eye, a speech bubble, and a knee joint."}
+bip: {w: 560, h: 470, alt: "Diagram: an AI agent, a humanoid robot, and a digital employee each receive a virtual identity that must not collide with a gallery of real biometric identities."}
+idselect: {w: 560, h: 223, alt: "Diagram comparing a fixed combination of face, body, and gait models with IDSelect, where an agent picks models from a pool for each video."}
+paper3d_eccv22: {w: 560, h: 402, alt: "Photos of horses, motorcycles, and potted plants, each above the gray 3D shape reconstructed from it."}
+paper_aied26_drawsim_pd: {w: 560, h: 375, alt: "Simulated student science drawings of circuits, habitats, cells, photosynthesis, forces, and energy."}
+paper_aied26_scibi: {w: 560, h: 256, alt: "Data pipeline: classroom videos are collected, segmented, transcribed, and coded by education experts."}
+paper_arxiv22: {w: 429, h: 329, alt: "A drone flying beside a power-line tower."}
+paper_arxiv23: {w: 560, h: 355, alt: "Rendered heads in which one facial expression is changed to another, such as cheek blowing to lip roll."}
+paper_arxiv25_trace: {w: 560, h: 414, alt: "Heat map of a confusion matrix for five image generators: Midjourney, DALL-E, Stable Diffusion, SDXL, and Flux."}
+paper_arxiv26_cleancodec: {w: 361, h: 413, alt: "Architecture diagram: a noisy audio spectrogram passes through a local encoder that yields audio tokens and a global encoder that yields a speaker embedding."}
+paper_arxiv26_localscore: {w: 560, h: 296, alt: "Diagram of face embeddings: class centers assign a query to the wrong person, and local density assigns it to the right one."}
+paper_arxiv26_orgflow: {w: 560, h: 303, alt: "Overview of OrgFlow: a molecular graph is preprocessed, and the model generates a periodic organic crystal."}
+paper_case26: {w: 560, h: 172, alt: "ROG-Grasp pipeline: a camera image is used to detect a tomato and estimate its root direction, and waypoints then guide grasping and placement."}
+paper_cvpr18: {w: 560, h: 357, alt: "Diagram comparing direct 3D face reconstruction with a method that separates identity shape from residual shape."}
+paper_cvpr19: {w: 560, h: 208, alt: "Two 3D face reconstructions of one photo, with close-ups of the estimated albedo and shape."}
+paper_cvpr20: {w: 560, h: 254, alt: "Real and manipulated face images above attention maps that highlight the altered regions."}
+paper_cvpr21: {w: 560, h: 413, alt: "Photos of an airplane, a car, a chair, a sofa, and a table, each decomposed into albedo, 3D shape, and illumination."}
+paper_cvpr23: {w: 560, h: 217, alt: "Grid of synthetic face images: each row keeps one subject while the capture style changes across columns."}
+paper_cvpr24_clip3dreid: {w: 560, h: 448, alt: "Diagram: text descriptions of body shape and rendered body images guide an encoder for person images through CLIP distillation."}
+paper_cvpr24_kprpe: {w: 560, h: 360, alt: "Diagram: distances between face keypoints and a grid of image patches form a relative position encoding."}
+paper_cvpr24_tiger: {w: 560, h: 316, alt: "Ten generated 3D point clouds, including headphones, a vase, a bowl, a faucet, and a stool."}
+paper_cvpr25_agvpreid: {w: 560, h: 407, alt: "Pie chart of the most common value for each person attribute in the AG-VPReID dataset."}
+paper_cvpr25_sapiensid: {w: 560, h: 203, alt: "The word SapiensID formed by a mosaic of thousands of small images."}
+paper_cvpr25_survey: {w: 560, h: 334, alt: "Color and infrared images of small drones seen against sky and buildings."}
+paper_cvpr26_bridge: {w: 560, h: 507, alt: "Street scene in which the baseline mislabels a bicycle and Bridge labels it correctly, above the causal graph of each method."}
+paper_eacl27: {w: 560, h: 229, alt: "Diagram of colored block stacks seen from two views, comparing three ways to use a vision-language model for planning."}
+paper_eccv16: {w: 560, h: 237, alt: "Diagram of an iterative method that updates 2D facial landmarks and a 3D face shape in turn."}
+paper_eccv24_openset: {w: 560, h: 417, alt: "Heat maps showing which gallery and probe samples the open-set loss emphasizes."}
+paper_eccvw26: {w: 560, h: 221, alt: "Pipeline: images and an instruction are turned into a formal planning problem, which a solver converts into a plan."}
+paper_iccv19: {w: 560, h: 277, alt: "Diagram of a network that separates 3D face scans into identity and expression shape, with an example of dense correspondence and face reconstruction."}
+paper_iccv23: {w: 560, h: 235, alt: "Diagram of a model that estimates pose, clothing texture, and naked body shape from one image of a person."}
+paper_iccv25: {w: 560, h: 360, alt: "Walking and standing videos of one person, with expert weights that change for each pair of videos."}
+paper_ijcb17: {w: 560, h: 257, alt: "Samples from the Multi-Dim face database: a photo, still images, a 3D face scan, and surveillance video frames."}
+paper_ijcb23: {w: 560, h: 485, alt: "Diagram of a drone and ground cameras observing one person, with sample aerial images."}
+paper_ijcv21: {w: 560, h: 376, alt: "Two raw 3D face scans, their sampled points, the registered meshes, and color maps of surface error in millimeters."}
+paper_neurips22: {w: 560, h: 381, alt: "Diagram showing that a few good frames can be outweighed by many low-quality frames when face features are averaged."}
+paper_neurips26_lcvn: {w: 560, h: 297, alt: "A navigation instruction, predicted and true camera views along a corridor, and the predicted path plotted against the true path."}
+paper_neurips26_sapiensid2: {w: 560, h: 131, alt: "Examples comparing SapiensID and SapiensID 2.0 on face pairs, people in similar clothing, and gait."}
+paper_nips20: {w: 560, h: 286, alt: "3D airplanes, bicycles, chairs, and helicopters in which matching colors mark corresponding points."}
+paper_nips21: {w: 560, h: 350, alt: "Architecture diagram: features from one image are lifted to a voxel grid for 3D object detection and reconstruction."}
+paper_pami25: {w: 560, h: 234, alt: "Photos and videos used to enroll and recognize people, from indoor views to outdoor views at up to 1,000 meters and from a drone."}
+paper_siggraphA26: {w: 560, h: 253, alt: "A 3D skull beside a face model whose muscles are colored by name."}
+paper_tbiom26: {w: 560, h: 274, alt: "Aerial platforms and the images they capture at different altitudes, with a close-up of one person seen from above."}
+paper_tpami20: {w: 560, h: 367, alt: "Diagram linking a 2D photo and its facial landmarks to 3D face shapes with neutral expression, expression, and pose."}
+paper_tpami22: {w: 560, h: 312, alt: "Architecture diagram of a network that separates pose and gait features from appearance in walking videos."}
+paper_tpami23: {w: 560, h: 458, alt: "Two chairs whose points map to a shared semantic space, with deterministic and probabilistic versions of the embedding."}
+paper_wacv24: {w: 560, h: 302, alt: "Diagram of FarSight: a person seen from over 1,000 meters or at a steep angle is matched by face, gait, and body shape."}
+paperface_eccv22: {w: 560, h: 341, alt: "Rows of synthesized face images whose capture style changes more strongly from left to right."}

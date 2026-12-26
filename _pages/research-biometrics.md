@@ -2,7 +2,10 @@
 layout: research-topic
 permalink: /research/biometrics-digital-identity/
 title: Human Recognition and Digital Identity
-description: "Research on recognizing people by face, body shape, and gait across distance and clothing, on synthetic identities kept distinct from real people, and on detecting altered media."
+seo_title: "Human Recognition, Biometrics and Digital Identity | Feng Liu"
+description: "Foundation models that recognize people by face, body, and gait, from SapiensID to person re-identification at long range, with work on synthetic identities and altered media."
+og_image: recognition.jpg
+og_image_alt: "The word SapiensID formed by a mosaic of thousands of small images."
 nav: false
 topics: true
 v2: true

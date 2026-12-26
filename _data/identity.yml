@@ -1,0 +1,34 @@
+# Facts for the structured data in _includes/structured_data.html.
+# Add a profile only after checking that it belongs to this Feng Liu; the name is
+# shared by many researchers. DBLP, ORCID and OpenReview are not listed yet.
+job_title: Assistant Professor
+summary: Computer scientist at Drexel University who works on computer vision, 3D human modeling, biometrics, generative AI, and embodied AI, and leads the Visual Intelligence Lab.
+university: {name: Drexel University, url: "https://drexel.edu/"}
+department: {name: Department of Computer Science, url: "https://drexel.edu/cci/academics/computer-science-department/"}
+lab:
+  name: Visual Intelligence Lab
+  url: https://vilab-group.com/
+  same_as:
+    - https://drexel.edu/cci/research/centers-labs/visual-intelligence-lab-vilab/
+    - https://github.com/VILab-Drexel
+member_of:
+  - {name: IEEE, url: "https://www.ieee.org/"}
+profiles:
+  - https://drexel.edu/cci/about/directory/L/Liu-Feng/
+  - https://researchdiscovery.drexel.edu/esploro/profile/feng_liu
+  - https://scholar.google.com/citations?user=8Y9iUz0AAAAJ
+  - https://github.com/liufeng2915
+  - https://www.linkedin.com/in/feng-liu-4b5563187
+expertise:
+  - Computer vision
+  - 3D human modeling
+  - Human motion analysis
+  - Biomechanics
+  - Biometrics
+  - Person re-identification
+  - Generative modeling
+  - Crystal structure prediction
+  - Embodied AI
+  - Vision-language models
+  - Gait analysis
+  - AI for education

@@ -1,6 +1,8 @@
 ---
 layout: home
 title: About
+seo_title: "Feng Liu | Computer Vision and AI | Drexel University"
+seo_description: "Feng Liu is an Assistant Professor of Computer Science at Drexel University and leads the Visual Intelligence Lab. Research in computer vision, 3D human modeling, biometrics, generative AI, and embodied AI."
 permalink: /
 wide: true
 description: >

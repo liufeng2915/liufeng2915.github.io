@@ -2,7 +2,10 @@
 layout: research-topic
 permalink: /research/ai-education-scientific-learning/
 title: AI for Education and Scientific Learning
-description: "Simulated student science drawings for teacher practice, and a benchmark that tests whether AI can follow science teaching in classroom video."
+seo_title: "AI for Education and Scientific Learning | Feng Liu"
+description: "DrawSim-PD simulates student science drawings for teacher practice. SciIBI tests whether multimodal models can follow science teaching in K-12 classroom video."
+og_image: education.jpg
+og_image_alt: "Simulated student drawings of circuits, habitats, cells, and other science topics."
 nav: false
 topics: true
 v2: true

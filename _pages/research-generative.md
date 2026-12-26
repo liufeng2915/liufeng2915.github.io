@@ -2,7 +2,10 @@
 layout: research-topic
 permalink: /research/generative-multimodal-ai/
 title: Generative AI for the Physical World
-description: "Generative models for crystal structures, 3D shapes, and controllable faces, and the question of whether generated parts fit together and move as intended."
+seo_title: "Generative AI for Science and 3D Modeling | Feng Liu"
+description: "Generative models for physical structure: OrgFlow for organic crystal structure prediction, TIGER for 3D point clouds, and DCFace for controllable face synthesis."
+og_image: crystal.jpg
+og_image_alt: "Aspirin molecules in a crystal, with one unit cell outlined in gold."
 nav: false
 topics: true
 v2: true

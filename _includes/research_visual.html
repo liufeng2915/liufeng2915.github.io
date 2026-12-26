@@ -15,7 +15,7 @@
   <button type="button" class="visual-toggle" hidden>Play</button>
   {% else %}
   {% if include.href %}<a href="{{ include.href | relative_url }}" tabindex="-1">{% endif %}
-  <img src="{{ src }}" alt="{{ include.item.alt | escape }}" width="{{ w }}" height="{{ h }}"{% unless include.eager %} loading="lazy"{% endunless %}>
+  {% assign small_path = include.item.image | replace: '.webp', '-800.webp' | prepend: dir %}{% assign small = site.static_files | where: "path", small_path | first %}<img src="{{ src }}"{% if small and include.href %} srcset="{{ small_path | relative_url }} 800w, {{ src }} 1200w" sizes="(max-width: 859px) 100vw, 580px"{% endif %} alt="{{ include.item.alt | escape }}" width="{{ w }}" height="{{ h }}"{% unless include.eager %} loading="lazy"{% endunless %}>
   {% if include.href %}</a>{% endif %}
   {% endif %}
 </div>
