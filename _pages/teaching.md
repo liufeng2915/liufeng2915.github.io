@@ -18,6 +18,13 @@ importance: 2
           <span class="work-venue">Drexel University</span>
         </div>
       </li>
+      <li>
+        <span class="course-term">Spring 2026&ndash;2027</span>
+        <div class="course-text">
+          <span class="work-title">CS 435 &middot; <a href="https://catalog.drexel.edu/search/?P=CS+435" target="_blank">Computational Photography</a></span>
+          <span class="work-venue">Drexel University</span>
+        </div>
+      </li>
     </ul>
   </div>
 
