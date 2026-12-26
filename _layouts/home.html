@@ -14,6 +14,10 @@ layout: default
       <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">GitHub</a>
       <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">LinkedIn</a>
     </div>
+    <a class="home-lab-logo" href="https://vilab-group.com/" target="_blank" rel="noopener">
+      <img class="on-light" src="{{ '/assets/img/vilab-logo.png' | relative_url }}" alt="Visual Intelligence Lab" width="420" height="138">
+      <img class="on-dark" src="{{ '/assets/img/vilab-logo-dark.png' | relative_url }}" alt="Visual Intelligence Lab" width="420" height="138">
+    </a>
     <div class="home-join">
       <strong>{{ home.join.title }}</strong>
       <p>{{ home.join.text }}</p>
@@ -23,10 +27,6 @@ layout: default
 
   <div class="home-main">
     <section>
-      <a class="home-lab-logo" href="https://vilab-group.com/" target="_blank" rel="noopener">
-        <img class="on-light" src="{{ '/assets/img/vilab-logo.png' | relative_url }}" alt="Visual Intelligence Lab" width="420" height="138">
-        <img class="on-dark" src="{{ '/assets/img/vilab-logo-dark.png' | relative_url }}" alt="Visual Intelligence Lab" width="420" height="138">
-      </a>
       {{ content }}
       <div class="home-grid">
         {% for d in home.directions %}
