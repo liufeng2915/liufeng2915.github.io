@@ -1,0 +1,17 @@
+{% comment %}
+  Worked example set in HTML.
+  bars  = [{label, value, text}]; value is a percentage of the longest bar.
+  cells = [{name, text}] read left to right.
+{% endcomment %}
+{% assign ex = include.item %}
+<div class="example">
+  {% if ex.bars %}
+  <p class="example-title">{{ ex.title }}</p>
+  <dl class="bars">
+    {% for b in ex.bars %}<div><dt>{{ b.label }}</dt><dd><i style="width: {{ b.value }}%"></i><span>{{ b.text }}</span></dd></div>{% endfor %}
+  </dl>
+  {% endif %}
+  <dl class="cells">
+    {% for c in ex.cells %}<div><dt>{{ c.name }}</dt><dd>{{ c.text }}</dd></div>{% endfor %}
+  </dl>
+</div>

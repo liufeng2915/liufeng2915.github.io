@@ -1,0 +1,9 @@
+{% comment %} Small results table: item = {title, head[], rows[][]}. First column holds row names. {% endcomment %}
+{% assign tab = include.item %}
+<div class="result-table" tabindex="0" role="group" aria-label="Table: {{ tab.title | escape }}">
+<table>
+  <caption>{{ tab.title }}</caption>
+  <thead><tr>{% for h in tab.head %}<th scope="col">{{ h }}</th>{% endfor %}</tr></thead>
+  <tbody>{% for r in tab.rows %}<tr>{% for c in r %}{% if forloop.first %}<th scope="row">{{ c }}</th>{% else %}<td>{{ c }}</td>{% endif %}{% endfor %}</tr>{% endfor %}</tbody>
+</table>
+</div>

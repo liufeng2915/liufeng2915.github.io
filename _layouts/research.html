@@ -2,7 +2,6 @@
 layout: default
 ---
 {% assign r = site.data.research %}
-{% assign dir = '/assets/img/research/' %}
 <div class="home research-overview">
 
   <header>
@@ -15,11 +14,11 @@ layout: default
     <div class="overview-grid">
       {% for d in r.directions %}
       <article>
+        <h3><a href="{{ d.url | relative_url }}">{{ d.title }}</a></h3>
         <figure>
-          {% include research_visual.html item=d %}
+          {% if forloop.index < 3 %}{% include research_visual.html item=d href=d.url eager=true %}{% else %}{% include research_visual.html item=d href=d.url %}{% endif %}
           <figcaption>{{ d.caption }}</figcaption>
         </figure>
-        <h3>{{ d.title }}</h3>
         <p class="question">{{ d.question }}</p>
         <p>{{ d.text }}</p>
         <p class="projects"><span>Selected projects</span>{% for p in d.projects %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% endfor %}</p>
@@ -31,16 +30,16 @@ layout: default
 
   <section class="overview-section">
     <h2>Impact Areas</h2>
-    <div class="overview-grid">
+    <div class="overview-grid impact">
       {% for d in r.impact %}
       <article>
+        <h3><a href="{{ d.url | relative_url }}">{{ d.title }}</a></h3>
         <figure>
-          <div class="visual"><img src="{{ d.image | prepend: dir | relative_url }}" alt="{{ d.alt | escape }}" width="1200" height="600" loading="lazy"></div>
+          {% include research_visual.html item=d href=d.url %}
           <figcaption>{{ d.caption }}</figcaption>
         </figure>
-        <h3>{{ d.title }}</h3>
         <p>{{ d.text }}</p>
-        <p class="topics">{{ d.topics | join: ' &middot; ' }}</p>
+        <p class="projects"><span>Selected projects</span>{% for p in d.projects %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% endfor %}</p>
         <a class="more" href="{{ d.url | relative_url }}" aria-label="Explore applications: {{ d.title | escape }}">Explore applications &rarr;</a>
       </article>
       {% endfor %}
