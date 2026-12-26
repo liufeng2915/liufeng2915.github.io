@@ -1,0 +1,64 @@
+# Content of the homepage. Edit the text here; news and publications are
+# picked up automatically from _news/ and _bibliography/papers.bib.
+
+join:
+  title: Join the lab
+  text: We always look for passionate students to join the team in terms of RA, externship, internship, and visiting students.
+  link_text: See openings
+  url: https://vilab-group.com/#vacancies
+
+publications_url: https://vilab-group.com/#publication
+
+directions:
+  - title: Physical Human Intelligence
+    url: /research/physical-human-intelligence/
+    text: Modeling, understanding, and generating the human body, motion, and its interaction with the physical world, from images and video.
+    tags: [3D human, biomechanics, motion & skill, embodied AI]
+  - title: Understanding People in Long, Real-World Video
+    url: /research/person-centric-video/
+    text: Persistently understanding who a person is, what they do, and how they change across long, multi-camera, real-world video.
+    tags: [video Re-ID, temporal reasoning, aerial-ground, anomaly discovery]
+  - title: Trustworthy Biometrics and Digital Identity
+    url: /research/biometrics-digital-identity/
+    text: Creating, recognizing, and protecting human identity in a world increasingly populated by synthetic people, avatars, and AI-generated media.
+    tags: [face / body / gait, deepfake detection, synthetic identity, open-set]
+  - title: Generative and Multimodal AI for the Physical World
+    url: /research/generative-multimodal-ai/
+    text: Geometry-consistent, physically plausible, and controllable generation and multimodal reasoning over 3D, video, and language.
+    tags: [3D generation, VLMs, simulation, domain generalization]
+
+impact:
+  - title: AI for Health and Human Performance
+    url: /research/ai-health-human-performance/
+    text: Interpretable, video-based digital biomarkers that quantify how a person moves, changes over time, and responds to intervention.
+  - title: AI for Education and Scientific Learning
+    url: /research/ai-education-scientific-learning/
+    text: Multimodal AI that reasons about student thinking, instructional practice, and the evidence educators use to make decisions.
+
+# Left column, below the profile. HTML is allowed in items.
+sidebar:
+  - title: Editorial Service
+    items:
+      - Associate Editor, IEEE Transactions on Image Processing (TIP)
+      - Associate Editor, IEEE Transactions on Information Forensics and Security (T&#8209;IFS)
+  - title: Area Chair / Senior PC
+    items:
+      - CVPR 2026, 2027
+      - ICLR 2026, 2027
+      - NeurIPS 2026
+      - AAAI 2027
+      - ACM Multimedia 2025, 2026, 2027
+      - ICASSP 2026, 2027
+  - title: Workshops
+    items:
+      - <a href="https://physhuman.github.io/">PhysHuman</a> @ CVPR 2026, 2027
+      - AG-ReID @ IJCB 2023, 2025
+  - title: Teaching
+    items:
+      - CS 583, Introduction to Computer Vision<br>Fall 2026–2027
+      - CS 435, Computational Photography<br>Winter 2025–2026
+      - <a href="/teaching/">All courses</a>
+  - title: Affiliations
+    items:
+      - Senior Member, IEEE
+      - Affiliate Member, <a href="https://www.med.upenn.edu/pcmd/affiliate-members#l">Penn Center for Musculoskeletal Disorders</a>, University of Pennsylvania
