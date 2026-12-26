@@ -56,7 +56,8 @@ importance: 4
       <li><a href="https://cvpr.thecvf.com/Conferences/2026">CVPR 2026</a>, <a href="https://cvpr.thecvf.com/Conferences/2027">2027</a></li>
       <li><a href="https://2026.ieeeicassp.org/">ICASSP 2026</a>, <a href="https://2027.ieeeicassp.org/">2027</a></li>
       <li><a href="https://acmmm2025.org/">ACM Multimedia 2025</a>, <a href="https://2026.acmmm.org/">2026</a>, <a href="https://2027.acmmm.org/">2027</a></li>
-      <li><a href="https://fg2024.ieee-biometrics.org/">FG 2024</a>, <a href="https://fg2025.ieee-biometrics.org/">2025</a>, 2026</li>
+      <li><a href="https://fg2024.ieee-biometrics.org/">FG 2024</a>, <a href="https://fg2025.ieee-biometrics.org/">2025</a>, <a href="https://fg2026.ieee-biometrics.org/">2026</a>, <a href="https://fg2027.ieee-biometrics.org/">2027</a></li>
+      <li><a href="https://iapr.org/icpr-2027/">ICPR 2027</a></li>
       <li><a href="https://2025.ijcnn.org/">IJCNN 2025</a></li>
     </ul>
   </div>
