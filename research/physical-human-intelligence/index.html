@@ -19,7 +19,7 @@
   Feng Liu
 
 
-  | Physical Human Intelligence
+  | 3D Human Modeling and Measurement
 
 </title>
 <meta name="description" content="Feng Liu is an Assistant Professor of Computer Science at Drexel University, leading the Visual Intelligence Lab. Research on 3D humans, long-form video understanding, biometrics, and generative and multimodal AI.">
@@ -47,7 +47,7 @@
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798263026">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798287110">
 <link rel="canonical" href="https://liufeng2915.github.io/research/physical-human-intelligence/">
 
 <!-- Theming-->
@@ -197,73 +197,367 @@
 
   <aside class="sub-side">
     <p class="sub-back"><a href="/research/">&larr; All research</a></p>
-    <h1>Physical Human Intelligence</h1>
+    <h1>3D Human Modeling and Measurement</h1>
     
-    <nav class="sub-toc sub-topics" aria-label="Research topics">
-      <a href="/research/physical-human-intelligence/" aria-current="page">Physical Human Intelligence</a><a href="/research/person-centric-video/">Understanding People in Long, Real-World Video</a><a href="/research/biometrics-digital-identity/">Trustworthy Biometrics and Digital Identity</a><a href="/research/generative-multimodal-ai/">Generative and Multimodal AI for the Physical World</a><a href="/research/ai-health-human-performance/">AI for Health and Human Performance</a><a href="/research/ai-education-scientific-learning/">AI for Education and Scientific Learning</a>
+    <nav class="sub-toc" aria-label="On this page">
+      
+      
+      
+      <a href="#s-research-vision"><span>Research Vision</span></a>
+      
+      
+      
+      <a href="#s-research-themes"><span>Research Themes</span></a>
+      
+      
+      
+      <a href="#s-featured-projects"><span>Featured Projects</span></a>
+      
+      
+      
+      <a href="#s-open-research-questions"><span>Open Research Questions</span></a>
+      
+      
+      
+      <a href="#s-selected-publications"><span>Selected Publications</span><span class="count">8</span></a>
+      
+      
+      
+      <a href="#s-community"><span>Community</span></a>
+      
     </nav>
     
   </aside>
 
   <div class="home-main">
-    <div class="research">
+    
+<div class="research-page">
 
-  <div class="research-intro">
-  <p class="research-problem">How can machines understand the human body &mdash; its shape, motion, and
-  biomechanics &mdash; well enough to model, simulate, and reason about what a person is doing and
-  how well they do it?</p>
+  <p class="lead-question">How much can we learn about the human body from visual observations alone?</p>
+  <figure class="hero">
+    
 
-  <p>We build models that recover and reason about the human body from images and video: its 3D
-  geometry, pose, motion, appearance, and biomechanical state. The goal is not pose estimation
-  alone, but a complete physical understanding of people &mdash; their movement, skill, and
-  interaction with the world &mdash; that can drive digital humans, health, and embodied AI.</p>
+
+<div class="visual">
+  
+  <video muted loop playsinline preload="none" poster="/assets/img/research/human-motion.webp" width="1200" height="800" aria-label="Three synchronized panels: a person doing squats and punches, the reconstructed 3D skeleton, and a table of joint angles.">
+    <source src="/assets/img/research/human-motion.mp4" type="video/mp4">
+  </video>
+  <button type="button" class="visual-toggle" hidden>Play</button>
+  
+</div>
+
+    <figcaption>An exercise video, the 3D skeleton recovered from it, and the estimated joint angles (BioCoach, CVPR 2026).</figcaption>
+  </figure>
+
+  <h2 id="s-research-vision">Research Vision</h2>
+  <p class="prose">Human movement reflects the coordinated interaction of anatomy, mechanics, and motor control. Images and videos provide a rich yet incomplete view of these processes.</p><p class="prose">Our research develops computational models that connect visual observations with the underlying structure and mechanics of the human body. We investigate which physical quantities can be recovered from visual data, how accurately they can be measured, and when these measurements support meaningful conclusions about human function.</p><p class="prose">Our long-term goal is to make computer vision a reliable scientific instrument for studying human movement in everyday environments.</p>
+
+  <h2 id="s-research-themes">Research Themes</h2>
+  
+  <section class="theme">
+    <h3>Modeling Human Geometry and Anatomy</h3>
+    
+    <p class="prose">We build statistical and neural models of the face and body: parametric shape models, 3D face reconstruction from images, and dense correspondence between raw scans. Recent work adds the anatomy beneath the surface, linking skin to the skull and facial muscles.</p>
+    
+    
+    <figure>
+      
+
+
+<div class="visual">
+  
+  <img src="/assets/img/research/face-geometry.webp" alt="Four views of one face: a raw 3D scan, its sampled points, the registered mesh, and a color map of surface error from 0 to 5 millimeters." width="820" height="277" loading="lazy">
+  
+</div>
+
+      <figcaption>A raw face scan, its sampled points, the registered 3D mesh, and the surface error in millimeters (Shape My Face, IJCV 2021).</figcaption>
+    </figure>
+    
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://vilab-group.com/project/myoflame/" target="_blank" rel="noopener">MyoFLAME</a><a href="https://arxiv.org/abs/2012.09235" target="_blank" rel="noopener">Shape My Face</a><a href="https://arxiv.org/abs/1902.04943" target="_blank" rel="noopener">3D face models from raw scans</a><a href="https://arxiv.org/abs/2010.12320" target="_blank" rel="noopener">Dense shape correspondence</a></p>
+    
+  </section>
+  
+  <section class="theme">
+    <h3>Inferring the Mechanics of Human Movement</h3>
+    
+    <p class="prose">A camera records how a body looks, not the forces and muscles that move it. We use biomechanics and inverse physics to connect the two, and we keep apart what is seen, what is estimated, and what is inferred through a physical model.</p>
+    
+    <dl class="levels">
+      <div><dt>Observed</dt><dd>Appearance and motion in the image</dd></div><div><dt>Estimated</dt><dd>3D shape, pose, and joint angles</dd></div><div><dt>Inferred</dt><dd>Muscle activation, from a physical model rather than a direct measurement</dd></div>
+    </dl>
+    
+    
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://vilab-group.com/project/myoflame/" target="_blank" rel="noopener">MyoFLAME</a><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener">BioCoach</a><a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener">BioGait-VLM</a></p>
+    
+  </section>
+  
+  <section class="theme">
+    <h3>Measurement Fidelity in Human Representations</h3>
+    <p class="theme-question">Two reconstructed walking sequences may look nearly identical. Do they preserve the same knee motion, step timing, and arm swing?</p>
+    <p class="prose">Visual realism does not guarantee a correct measurement. We study which biomechanical quantities survive when human motion is reconstructed, compressed, or generated, and how to test this directly.</p>
+    
+    
+    
+    
+    <p class="theme-projects"><strong>Ongoing research</strong></p>
+  </section>
+  
+  <section class="theme">
+    <h3>Understanding Human Skill and Physical Function</h3>
+    
+    <p class="prose">Measurements matter when they help someone act. We turn body kinematics into explanations that people can check: feedback on how an exercise is performed, and reasoning about walking patterns for clinical gait assessment.</p>
+    
+    
+    
+    <figure class="output">
+      <blockquote>Pelvis tilt variance 10° (target: <5°). Stabilize the pelvis throughout the squat-punch sequence.</blockquote>
+      <figcaption>Excerpt of the feedback BioCoach generated for the exercise video at the top of this page.</figcaption>
+    </figure>
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener">BioCoach</a><a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener">BioGait-VLM</a></p>
+    
+  </section>
+  
+
+  <h2 id="s-featured-projects">Featured Projects</h2>
+  <div class="featured">
+  
+  <article class="project main">
+    
+    <figure>
+      
+
+
+<div class="visual">
+  
+  <img src="/assets/img/research/myoflame.webp" alt="A gray 3D face with an open mouth is turned into a skull, a face with colored muscles, and a bar chart of the most active muscles." width="1800" height="506" loading="lazy">
+  
+</div>
+
+      <figcaption>From a fitted 3D face (left) to the skull, the facial muscles, and their estimated activation (right).</figcaption>
+    </figure>
+    
+    <h3>MyoFLAME</h3>
+    <p class="project-line">From facial motion to underlying muscle activation <span>SIGGRAPH Asia 2026</span></p>
+    <p class="prose">MyoFLAME connects statistical 3D face models with anatomically informed muscle modeling. It enables the estimation of muscle activation patterns underlying observed facial deformations through inverse physical modeling.</p>
+    <p class="theme-projects"><a href="https://vilab-group.com/project/myoflame/" target="_blank" rel="noopener" aria-label="MyoFLAME: Project">Project</a><a href="https://arxiv.org/abs/2612.18467" target="_blank" rel="noopener" aria-label="MyoFLAME: Paper">Paper</a><a href="https://github.com/VILab-Drexel/MyoFLAME" target="_blank" rel="noopener" aria-label="MyoFLAME: Code">Code</a></p>
+  </article>
+  
+  <article class="project">
+    
+    <h3>BioCoach</h3>
+    <p class="project-line">Exercise coaching grounded in biomechanics <span>CVPR 2026</span></p>
+    <p class="prose">BioCoach combines video with 3D skeletal motion to give precise, personalized feedback. It focuses on the joints that matter for each exercise and checks them against biomechanical constraints.</p>
+    <p class="theme-projects"><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener" aria-label="BioCoach: Project">Project</a><a href="https://arxiv.org/abs/2603.26938" target="_blank" rel="noopener" aria-label="BioCoach: Paper">Paper</a><a href="https://github.com/VILab-Drexel/BioCoach" target="_blank" rel="noopener" aria-label="BioCoach: Code">Code</a></p>
+  </article>
+  
+  <article class="project">
+    
+    <h3>BioGait-VLM</h3>
+    <p class="project-line">Interpretable clinical gait assessment <span>MICCAI 2026</span></p>
+    <p class="prose">BioGait-VLM reasons about joint mechanics alongside video and language, so its assessment depends less on the background. It is evaluated on public gait videos and a clinical cohort with cervical myelopathy.</p>
+    <p class="theme-projects"><a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener" aria-label="BioGait-VLM: Project">Project</a><a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener" aria-label="BioGait-VLM: Paper">Paper</a></p>
+  </article>
+  
   </div>
 
-  <div class="research-section">
-    <h2 id="s-what-we-work-on">What we work on</h2>
-    <ul class="bullets">
-      <li>3D human reconstruction and digitization</li>
-      <li>Human shape, pose, motion, and appearance modeling</li>
-      <li>Biomechanics-grounded human understanding</li>
-      <li>Human&ndash;object interaction</li>
-      <li>Physical skill and task proficiency assessment</li>
-      <li>Digital humans and human simulation</li>
-      <li>Human understanding for robotics and embodied AI</li>
-    </ul>
-  </div>
+  <h2 id="s-open-research-questions">Open Research Questions</h2>
+  <ol class="open-questions">
+    <li>What physical quantities are identifiable from ordinary video?</li><li>How can human representations preserve measurements across individuals and environments?</li><li>How can we distinguish genuine changes in physical function from errors introduced by reconstruction?</li>
+  </ol>
 
-  <div class="research-section">
-    <h2 id="s-selected-work">Selected work</h2>
-    <ul class="works">
-      <li>
-        <span class="work-title"><a href="https://cvlab.cse.msu.edu/pdfs/Liu_Kim_Ren_Liu_CLIP3DREID.pdf" target="_blank">Distilling CLIP with Dual Guidance for Learning Discriminative Human Body Shape Representation</a></span>
-        <span class="work-venue">CVPR 2024</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2504.04708" target="_blank">SapiensID: Foundation for Human Recognition</a></span>
-        <span class="work-venue">CVPR 2025</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2603.26938" target="_blank">From 3D Pose to Prose: Biomechanics-Grounded Vision&ndash;Language Coaching</a></span>
-        <span class="work-venue">CVPR 2026</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2308.10658" target="_blank">Learning Clothing and Pose Invariant 3D Shape Representation for Long-Term Person Re-Identification</a></span>
-        <span class="work-venue">ICCV 2023</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2306.17206" target="_blank">FarSight: A Physics-Driven Whole-Body Biometric System at Large Distance and Altitude</a></span>
-        <span class="work-venue">WACV 2024</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2606.00449" target="_blank">ROG-Grasp: Root-Oriented Geometry for Robotic Grasping and Placement</a></span>
-        <span class="work-venue">IEEE CASE 2026</span>
-      </li>
-    </ul>
-  </div>
+  <h2 id="s-selected-publications">Selected Publications</h2>
+  <ol class="bibliography"><li>
 
-  <div class="research-section">
-    <h2 id="s-community-leadership">Community leadership</h2>
+
+
+
+<article class="home-pub" id="Shen2026siggraphA">
+  <img src="/assets/teaser/thumb/paper_siggraphA26.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">SIGGRAPH Asia</span>
+    <h4>MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models</h4>
+    <p><a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji</a>, <a href="https://wangren09.github.io/" target="_blank" rel="noopener">Ren Wang</a>, <a href="https://kaidixu.com/" target="_blank" rel="noopener">Kaidi Xu</a>, and <strong>Feng Liu</strong></p>
+    <p><em>ACM SIGGRAPH Asia Conference on Computer Graphics and Interactive Techniques</em>, 2026</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2612.18467" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2612.18467" target="_blank" rel="noopener">PDF</a>
+      <a href="https://vilab-group.com/project/myoflame/" target="_blank" rel="noopener">Project</a>
+      <a href="https://github.com/VILab-Drexel/MyoFLAME" target="_blank" rel="noopener">Code</a>
+      
+      <a href="https://dl.acm.org/doi/10.1145/3829340.3842189" target="_blank" rel="noopener">Publisher</a>
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="chen2026biogait">
+  <img src="/assets/teaser/thumb/biogait.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">MICCAI</span>
+    <h4>BioGait-VLM: A Tri-Modal Vision-Language-Biomechanics Framework for Interpretable Clinical Gait Assessment</h4>
+    <p><a href="https://www.chenerdong.com/" target="_blank" rel="noopener">Erdong Chen*</a>, <a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji*</a>, <a href="https://neurosurgery.wustl.edu/people/jacob-greenberg-md-ms/" target="_blank" rel="noopener">Jacob K. Greenberg</a>, <a href="https://sites.wustl.edu/greenberglab/people/benjamin-steel-bs/" target="_blank" rel="noopener">Benjamin Steel</a>, Faraz Arkam, <a href="https://datasciences.wustl.edu/people/abigail-lewis/" target="_blank" rel="noopener">Abigail Lewis</a>, <a href="https://sites.wustl.edu/greenberglab/people/pranay-singh/" target="_blank" rel="noopener">Pranay Singh</a>, and <strong>Feng Liu</strong></p>
+    <p><em>International Conference on Medical Image Computing and Computer Assisted Intervention</em>, 2026</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2603.08564" target="_blank" rel="noopener">PDF</a>
+      <a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener">Project</a>
+      
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="ji2026biocoach">
+  <img src="/assets/teaser/thumb/biocoach.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">CVPR</span>
+    <h4>From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching</h4>
+    <p><a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji</a>, <a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://shngjz.github.io/" target="_blank" rel="noopener">Shengjie Zhu</a>, <a href="https://www.egr.msu.edu/~yukong/" target="_blank" rel="noopener">Yu Kong</a>, and <strong>Feng Liu</strong></p>
+    <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2026</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2603.26938" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Ji_From_3D_Pose_to_Prose_Biomechanics-Grounded_Vision-Language_Coaching_CVPR_2026_paper.pdf" target="_blank" rel="noopener">PDF</a>
+      <a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener">Project</a>
+      <a href="https://github.com/VILab-Drexel/BioCoach" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="liu2024learning">
+  <img src="/assets/teaser/thumb/paper_iccv23.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">ICCV</span>
+    <h4>Learning Clothing and Pose Invariant 3D Shape Representation for Long-Term Person Re-Identification</h4>
+    <p><strong>Feng Liu</strong>, Minchul Kim, ZiAng Gu, Anil Jain, and Xiaoming Liu</p>
+    <p><em>IEEE/CVF International Conference on Computer Vision</em>, 2023</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2308.10658" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Liu_Learning_Clothing_and_Pose_Invariant_3D_Shape_Representation_for_Long-Term_ICCV_2023_paper.pdf" target="_blank" rel="noopener">PDF</a>
+      <a href="http://cvlab.cse.msu.edu/project-reid3dinvar.html" target="_blank" rel="noopener">Project</a>
+      <a href="https://cvlab.cse.msu.edu/learning-clothing-and-pose-invariant-3d-shape-representation-for-long-term-person-re-identification-source-code.html" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="bahri2021shape">
+  <img src="/assets/teaser/thumb/paper_ijcv21.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">IJCV</span>
+    <h4>Shape My Face: Registering 3D Face Scans by Surface-To-Surface Translation</h4>
+    <p>Mehdi Bahri, Eimear O’Sullivan, Shunwang Gong, <strong>Feng Liu</strong>, Xiaoming Liu, Michael M Bronstein, and Stefanos Zafeiriou</p>
+    <p><em>International Journal of Computer Vision</em>, 2021</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2012.09235" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2012.09235" target="_blank" rel="noopener">PDF</a>
+      
+      <a href="https://github.com/mbahri/smf" target="_blank" rel="noopener">Code</a>
+      
+      <a href="https://link.springer.com/article/10.1007/s11263-021-01494-4" target="_blank" rel="noopener">Publisher</a>
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="liu2018joint">
+  <img src="/assets/teaser/thumb/paper_tpami20.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">TPAMI</span>
+    <h4>Joint Face Alignment and 3D Face Reconstruction with Application to Face Recognition</h4>
+    <p><strong>Feng Liu</strong>, Qijun Zhao, Xiaoming Liu, and Dan Zeng</p>
+    <p><em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, 2020</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/1708.02734" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/1708.02734" target="_blank" rel="noopener">PDF</a>
+      
+      
+      
+      <a href="https://ieeexplore.ieee.org/document/8571265/" target="_blank" rel="noopener">Publisher</a>
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="liu20193d">
+  <img src="/assets/teaser/thumb/paper_iccv19.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue oral">ICCV Oral</span>
+    <h4>3D Face Modeling from Diverse Raw Scan Data</h4>
+    <p><strong>Feng Liu</strong>, Luan Tran, and Xiaoming Liu</p>
+    <p><em>IEEE/CVF International Conference on Computer Vision</em>, 2019</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/1902.04943" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://openaccess.thecvf.com/content_ICCV_2019/papers/Liu_3D_Face_Modeling_From_Diverse_Raw_Scan_Data_ICCV_2019_paper.pdf" target="_blank" rel="noopener">PDF</a>
+      <a href="http://cvlab.cse.msu.edu/project-face-modeling.html" target="_blank" rel="noopener">Project</a>
+      <a href="https://github.com/liufeng2915/3DFC" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="tran2019towards">
+  <img src="/assets/teaser/thumb/paper_cvpr19.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">CVPR</span>
+    <h4>Towards High-fidelity Nonlinear 3D Face Morphable Model</h4>
+    <p>Luan Tran, <strong>Feng Liu</strong>, and Xiaoming Liu</p>
+    <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2019</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/1904.04933" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://openaccess.thecvf.com/content_CVPR_2019/papers/Tran_Towards_High-Fidelity_Nonlinear_3D_Face_Morphable_Model_CVPR_2019_paper.pdf" target="_blank" rel="noopener">PDF</a>
+      <a href="http://cvlab.cse.msu.edu/project-nonlinear-3dmm.html" target="_blank" rel="noopener">Project</a>
+      <a href="https://github.com/tranluan/Nonlinear_Face_3DMM" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li></ol>
+  <p class="all-papers"><a class="more" href="/publications/">All publications &rarr;</a></p>
+
+  <h2 id="s-community">Community</h2>
+<div class="research">
     <div class="workshop">
       <div class="workshop-title"><a href="https://physhuman.github.io/" target="_blank">1st PhysHuman Workshop @ CVPR 2026 &mdash; Physically Grounded Human Perception and Modeling</a></div>
       <div class="workshop-meta">Denver, CO &middot; June 4, 2026 &middot; Co-organized by Feng Liu</div>
@@ -280,22 +574,11 @@
       &middot; Christian Theobalt (MPI for Informatics) &middot; Ehsan Adeli (Stanford) &middot;
       Dima Damen (Bristol &amp; Google DeepMind).</p>
     </div>
-  </div>
+</div>
 
-  <div class="research-section">
-    <h2 id="s-where-it-applies">Where it applies</h2>
-    <div class="tags">
-      <span class="tag">Digital health</span>
-      <span class="tag">Fitness &amp; sports</span>
-      <span class="tag">Rehabilitation</span>
-      <span class="tag">Workforce training</span>
-      <span class="tag">Humanoid robotics</span>
-      <span class="tag">AR / VR &amp; virtual humans</span>
-      <span class="tag">Human factors &amp; defense</span>
-    </div>
-  </div>
 
 </div>
+<script src="/assets/js/research.js" defer></script>
 </div>
 
 </div>
