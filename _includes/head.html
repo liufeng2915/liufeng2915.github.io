@@ -20,7 +20,7 @@
   | {{ page.title }}
 {% endif %}
 </title>
-<meta name="description" content="{{ site.description | strip | escape }}">
+<meta name="description" content="{% if page.url contains '/research/' and page.description %}{{ page.description | strip | escape }}{% else %}{{ site.description | strip | escape }}{% endif %}">
 
 <!-- Open Graph -->
 {% if site.serve_og_meta %}

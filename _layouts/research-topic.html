@@ -2,68 +2,97 @@
 layout: sub
 ---
 {% comment %}
-  Research direction page. All content is in the page's front matter; papers
-  are those whose `research` field in _bibliography/papers.bib names
+  Research direction page. All content is in the page's front matter.
+    question, finding, vision      opening text
+    hero                           figure (see research_visual.html) or `example`, plus key[]
+    themes[]                       title, status, question, text, figure, figures[], example, compare,
+                                   levels[], parts[], result {text, table, note}, links[], related[]
+    open_questions[], applies[]
+  Papers are those whose `research` field in _bibliography/papers.bib names
   <page.papers>; a paper may name several directions.
+  The empty <span id="s-..."> elements keep links to earlier section names working.
 {% endcomment %}
 <div class="research-page">
 
-  <p class="lead-question">{{ page.question }}</p>
+  <header class="topic-head">
+    <h1>{{ page.title }}</h1>
+    <p class="lead-question">{{ page.question }}</p>
+    <p class="finding">{{ page.finding }}</p>
+  </header>
+
   <figure class="hero">
-    {% include research_visual.html item=page.hero %}
-    <figcaption>{{ page.hero.caption }}</figcaption>
+    {% if page.hero.example %}{% include research_example.html item=page.hero.example %}{% else %}{% include research_visual.html item=page.hero eager=true %}{% endif %}
+    {% if page.hero.key %}
+    <dl class="figure-key">
+      {% for k in page.hero.key %}<div><dt>{% if k.color %}<i style="background: {{ k.color }}"></i>{% endif %}{{ k.name }}</dt><dd>{{ k.text }}</dd></div>{% endfor %}
+    </dl>
+    {% endif %}
+    {% include research_caption.html item=page.hero %}
   </figure>
 
-  <h2>Research Vision</h2>
-  {% for p in page.vision %}<p class="prose">{{ p }}</p>{% endfor %}
+  <span class="anchor" id="s-research-vision"></span>
+  <p class="prose vision">{{ page.vision }}</p>
 
-  <h2>Research Themes</h2>
+  <span class="anchor" id="s-research-themes"></span>
+  <span class="anchor" id="s-featured-projects"></span>
   {% for t in page.themes %}
   <section class="theme">
-    <h3>{{ t.title }}</h3>
-    {% if t.question %}<p class="theme-question">{{ t.question }}</p>{% endif %}
+    <div class="theme-head"><h2>{{ t.title }}</h2>{% if t.status %}<span class="status">{{ t.status }}</span>{% endif %}</div>
+    <p class="theme-question">{{ t.question }}</p>
     <p class="prose">{{ t.text }}</p>
     {% if t.levels %}
     <dl class="levels">
       {% for l in t.levels %}<div><dt>{{ l.name }}</dt><dd>{{ l.text }}</dd></div>{% endfor %}
     </dl>
     {% endif %}
+    {% if t.figure and t.example %}<div class="beside">{% endif %}
     {% if t.figure %}
     <figure>
       {% include research_visual.html item=t.figure %}
-      <figcaption>{{ t.figure.caption }}</figcaption>
+      {% include research_caption.html item=t.figure %}
     </figure>
     {% endif %}
-    {% if t.quote %}
-    <figure class="output">
-      <blockquote>{{ t.quote.text }}</blockquote>
-      <figcaption>{{ t.quote.caption }}</figcaption>
+    {% if t.example %}
+    <figure>{% include research_example.html item=t.example %}<figcaption>{{ t.example.caption }}</figcaption></figure>
+    {% endif %}
+    {% if t.figure and t.example %}</div>{% endif %}
+    {% if t.figures %}
+    <div class="figure-pair">
+      {% for f in t.figures %}<figure>{% include research_visual.html item=f %}{% include research_caption.html item=f %}</figure>{% endfor %}
+    </div>
+    {% endif %}
+    {% if t.compare %}
+    <figure>
+      <div class="compare">
+        {% for c in t.compare.cases %}<div class="example">
+          <blockquote>&ldquo;{{ c.quote }}&rdquo;</blockquote>
+          <dl class="cells"><div><dt>What the model said</dt><dd>{{ c.model }}</dd></div><div><dt>What the researchers coded</dt><dd>{{ c.expert }}</dd></div></dl>
+        </div>{% endfor %}
+      </div>
+      <figcaption>{{ t.compare.caption }}</figcaption>
     </figure>
     {% endif %}
-    {% if t.projects %}<p class="theme-projects"><strong>Related work</strong>{% for p in t.projects %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% endfor %}</p>{% endif %}
-    {% if t.status %}<p class="theme-projects"><strong>{{ t.status }}</strong></p>{% endif %}
+    {% for p in t.parts %}
+    <div class="part">
+      <div class="theme-head"><h3>{{ p.title }}</h3>{% if p.status %}<span class="status">{{ p.status }}</span>{% endif %}</div>
+      <p class="prose">{{ p.text }}</p>
+      <p class="links">{% for l in p.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% endfor %}</p>
+    </div>
+    {% endfor %}
+    {% if t.result %}
+    <div class="result">
+      <p class="result-text"><strong>Result</strong> {{ t.result.text }}</p>
+      {% if t.result.table %}{% include research_table.html item=t.result.table %}{% endif %}
+      <p class="result-note">{{ t.result.note }}</p>
+    </div>
+    {% endif %}
+    {% if t.links %}<p class="links"><strong>{{ t.source }}</strong>{% for l in t.links %}<a href="{{ l.url }}" target="_blank" rel="noopener" aria-label="{{ t.source | escape }}: {{ l.name }}">{{ l.name }}</a>{% endfor %}</p>{% endif %}
+    {% if t.related %}<p class="links"><strong>Related</strong>{% for l in t.related %}{% if l.page %}<a href="{{ l.page | relative_url }}">{{ l.name }}</a>{% else %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% endif %}{% endfor %}</p>{% endif %}
   </section>
   {% endfor %}
 
-  <h2>Featured Projects</h2>
-  <div class="featured">
-  {% for p in page.featured %}
-  <article class="project{% if p.image %} main{% endif %}">
-    {% if p.image %}
-    <figure>
-      {% include research_visual.html item=p %}
-      <figcaption>{{ p.caption }}</figcaption>
-    </figure>
-    {% endif %}
-    <h3>{{ p.name }}</h3>
-    <p class="project-line">{{ p.tagline }} <span>{{ p.venue }}</span></p>
-    <p class="prose">{{ p.text }}</p>
-    <p class="theme-projects">{% for l in p.links %}<a href="{{ l.url }}" target="_blank" rel="noopener" aria-label="{{ p.name }}: {{ l.name }}">{{ l.name }}</a>{% endfor %}</p>
-  </article>
-  {% endfor %}
-  </div>
-
-  <h2>Open Research Questions</h2>
+  <span class="anchor" id="s-open-research-questions"></span>
+  <h2>Open Questions</h2>
   <ol class="open-questions">
     {% for q in page.open_questions %}<li>{{ q }}</li>{% endfor %}
   </ol>
@@ -75,8 +104,13 @@ layout: sub
   </ul>
   {% endif %}
 
+  {% capture papers %}{% bibliography -f papers -T bib_home -q @*[research~={{page.papers}}]* %}{% endcapture %}
+  {% assign count = papers | split: '<article class="home-pub"' | size | minus: 1 %}
   <h2>Selected Publications</h2>
-  {% bibliography -f papers -T bib_home -q @*[research~={{page.papers}}]* %}
+  <details class="papers">
+    <summary>Show {{ count }} papers with authors and links</summary>
+    {{ papers }}
+  </details>
   <p class="all-papers"><a class="more" href="{{ '/publications/' | relative_url }}">All publications &rarr;</a></p>
 
   {{ content }}

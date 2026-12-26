@@ -3,14 +3,21 @@ layout: default
 ---
 {% comment %}
   Inner pages in the homepage style. The left column lists the page's own <h2>
-  headings. `topics: true` marks a research page and adds the link back to Research.
+  headings. `topics: true` marks a research page: its title is in the main column,
+  the list folds on phones, and a link leads back to Research.
 {% endcomment %}
 {% assign parts = content | split: '<h2>' %}
 <div class="home sub">
 
   <aside class="sub-side">
-    {% if page.topics %}<p class="sub-back"><a href="{{ '/research/' | relative_url }}">&larr; All research</a></p>{% endif %}
+    {% if page.topics %}
+    <p class="sub-back"><a href="{{ '/research/' | relative_url }}">&larr; All research</a></p>
+    <details class="sub-contents" open>
+    <summary>On this page</summary>
+    <script>if (matchMedia('(max-width: 859px)').matches) document.currentScript.parentNode.open = false;</script>
+    {% else %}
     <h1>{{ page.title | escape }}</h1>
+    {% endif %}
     <nav class="sub-toc" aria-label="On this page">
       {% for part in parts offset: 1 %}
       {% assign heading = part | split: '</h2>' | first %}
@@ -18,6 +25,7 @@ layout: default
       <a href="#{{ heading | strip_html | slugify | prepend: 's-' }}"><span>{{ heading }}</span>{% if items > 0 %}<span class="count">{{ items }}</span>{% endif %}</a>
       {% endfor %}
     </nav>
+    {% if page.topics %}</details>{% endif %}
   </aside>
 
   <div class="home-main">

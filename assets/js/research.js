@@ -30,3 +30,44 @@
     }
   });
 })();
+
+// Direction pages: contents list and the folded list of papers.
+(function () {
+  var contents = document.querySelector('.sub-contents');
+  if (!contents) return;
+  var phone = window.matchMedia('(max-width: 859px)');
+  function fold() { contents.open = !phone.matches; }
+  if (phone.addEventListener) phone.addEventListener('change', fold);
+
+  var links = [].slice.call(contents.querySelectorAll('a'));
+  links.forEach(function (a) {
+    a.addEventListener('click', function () { if (phone.matches) contents.open = false; });
+  });
+
+  // Mark the section being read
+  var heads = links.map(function (a) { return document.getElementById(a.hash.slice(1)); });
+  function mark() {
+    var now = -1;
+    heads.forEach(function (h, i) { if (h && h.getBoundingClientRect().top < 140) now = i; });
+    if (window.innerHeight + window.pageYOffset >= document.documentElement.scrollHeight - 4) now = links.length - 1;
+    links.forEach(function (a, i) {
+      if (i === now) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+  }
+  var queued = false;
+  window.addEventListener('scroll', function () {
+    if (queued) return;
+    queued = true;
+    requestAnimationFrame(function () { queued = false; mark(); });
+  }, { passive: true });
+  mark();
+
+  // A link to one paper opens the list first
+  function reveal() {
+    var target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    var list = target && target.closest('details.papers');
+    if (list) { list.open = true; target.scrollIntoView(); }
+  }
+  window.addEventListener('hashchange', reveal);
+  reveal();
+})();
