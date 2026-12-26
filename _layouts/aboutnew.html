@@ -9,7 +9,7 @@ layout: default
     <div class="row">
         <div class="col-sm-3">
             {% if page.profile.image %}
-            <img style="width: 170px; height: 170px; object-fit: cover; object-position: top; border-radius: 50%" src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}">
+            <img style="width: 170px;border-radius: 170px" src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}">
             {% endif %}
         </div>
     
