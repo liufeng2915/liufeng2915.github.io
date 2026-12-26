@@ -1,6 +1,6 @@
 # Facts for the structured data in _includes/structured_data.html.
 # Add a profile only after checking that it belongs to this Feng Liu; the name is
-# shared by many researchers. DBLP, ORCID and OpenReview are not listed yet.
+# shared by many researchers.
 job_title: Assistant Professor
 summary: Computer scientist at Drexel University who works on computer vision, 3D human modeling, biometrics, generative AI, and embodied AI, and leads the Visual Intelligence Lab.
 university: {name: Drexel University, url: "https://drexel.edu/"}
@@ -17,6 +17,10 @@ profiles:
   - https://drexel.edu/cci/about/directory/L/Liu-Feng/
   - https://researchdiscovery.drexel.edu/esploro/profile/feng_liu
   - https://scholar.google.com/citations?user=8Y9iUz0AAAAJ
+  - https://orcid.org/0000-0003-2103-4659
+  - https://dblp.org/pid/77/1318-37.html
+  - https://openreview.net/profile?id=~Feng_Liu7
+  - https://github.com/fl397
   - https://github.com/liufeng2915
   - https://www.linkedin.com/in/feng-liu-4b5563187
 expertise:

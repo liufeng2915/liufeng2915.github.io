@@ -41,7 +41,7 @@ max_width: 850px
 # Set per page in the front matter; see _includes/head.html.
 
 # Site ownership codes, from the "HTML tag" option of each tool (the content="..." value only).
-google_site_verification: # Google Search Console
+google_site_verification: wknK94RAyPdygQ_LADOfP3Lardpln37PEqyjxbHDozw # Google Search Console
 bing_site_verification: # Bing Webmaster Tools
 
 # -----------------------------------------------------------------------------
