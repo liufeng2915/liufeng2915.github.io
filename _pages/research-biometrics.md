@@ -1,83 +1,116 @@
 ---
-layout: sub
+layout: research-topic
 permalink: /research/biometrics-digital-identity/
-title: Trustworthy Biometrics and Digital Identity
+title: Human Recognition and Digital Identity
 description:
 nav: false
 topics: true
+wide: true
 importance: 92
+papers: identity
+
+question: What makes a person recognizable, and how should identity be protected when people can be synthesized?
+hero:
+  image: recognition.webp
+  alt: "Photo grid: one person from eight angles, frames of another person walking, and outdoor views from 100 meters to 1000 meters and from a drone."
+  caption: "People seen from different angles, while walking, at distances up to 1,000 m, and from the air (IARPA BRIAR data, FarSight 2.0)."
+
+vision:
+  - A person can be recognized from a face, a body shape, or a way of walking. Each cue is informative, and each can fail when the camera is far away, the clothing changes, or years pass.
+  - We study which cues carry identity, how to combine them, and when a system should decline to make a match. The same questions now reach beyond real people, because generative models can create faces that belong to no one and alter faces that belong to someone.
+  - Our long-term goal is human recognition that is accurate in realistic conditions, honest about its uncertainty, and able to protect identity in a world shared by real and synthetic people.
+
+themes:
+  - title: Whole-Body Biometrics
+    text: "Face, body shape, and gait complement one another. We build systems that combine them according to quality and cost, and foundation models that recognize people from a close-up face to a full body with one network."
+    projects:
+      - {name: FarSight 2.0, url: "https://arxiv.org/abs/2505.04616"}
+      - {name: SapiensID, url: "https://arxiv.org/abs/2504.04708"}
+      - {name: SapiensID 2.0, url: "https://arxiv.org/abs/2608.10497"}
+      - {name: IDSelect, url: "https://vilab-group.com/project/idselect/"}
+  - title: Recognition Across Environments
+    text: "Recognition must hold up at long range, from the air, through turbulence, and at low resolution. It must also handle people who are not in the database at all, where the right answer is no match."
+    projects:
+      - {name: FarSight 2.0, url: "https://arxiv.org/abs/2505.04616"}
+      - {name: AG-VPReID, url: "https://arxiv.org/abs/2503.08121"}
+      - {name: Open-Set Biometrics, url: "https://arxiv.org/abs/2407.16133"}
+  - title: Longitudinal Identity
+    question: What stays the same about a person when clothing, activity, and time change?
+    text: "Clothing is a strong cue for an hour and a misleading one after a week. We learn representations of body shape and movement that separate lasting traits from temporary appearance."
+    figure:
+      image: clothing-change.webp
+      width: 1600
+      height: 454
+      alt: "Frames from three videos of the same man: walking in a blue shirt, standing in a white shirt, and walking in the white shirt."
+      caption: "Three videos of one person, with changes in clothing and activity (HAMoBE, ICCV 2025)."
+    projects:
+      - {name: HAMoBE, url: "https://arxiv.org/abs/2508.05038"}
+      - {name: 3DInvarReID, url: "https://arxiv.org/abs/2308.10658"}
+      - {name: CLIP3DReID, url: "https://cvlab.cse.msu.edu/project-clip3dreid.html"}
+  - title: Synthetic Identity
+    text: "Generated faces can serve as training data for recognition, and AI agents or robots may one day need faces of their own. We study how to create synthetic identities with controlled variation, and how to keep them distinct from real people."
+    projects:
+      - {name: BIP, url: "https://vilab-group.com/project/bip/"}
+      - {name: DCFace, url: "https://arxiv.org/abs/2304.07060"}
+  - title: Authenticity and Provenance
+    text: "We develop methods that detect altered faces and show where the change was made, and we ask which model produced a given image or text. We also examine the benchmarks themselves: a high score does not always mean a detector has learned forensic evidence."
+    figure:
+      image: face-forgery.webp
+      width: 1288
+      height: 697
+      alt: "A real face and three altered versions with a swapped expression, a swapped identity, and changed attributes. Below each, a map highlights the altered region."
+      caption: "A real face, three manipulations of it, and the regions the detector marks as altered (CVPR 2020)."
+    projects:
+      - {name: Digital Face Manipulation, url: "https://arxiv.org/abs/1910.01717"}
+      - {name: Deepfake benchmark audit, url: "https://arxiv.org/abs/2606.26384"}
+      - {name: AI-FAKER, url: "https://arxiv.org/abs/2504.04279"}
+
+featured:
+  - name: BIP
+    tagline: Virtual identities kept distinct from real people
+    venue: NeurIPS 2026 (Oral)
+    text: "Biometric Identity Provisioning gives digital entities, such as AI agents and robots, faces that do not match any enrolled person. It places virtual identities in the gaps between real ones, and demonstrates 10 million of them against a gallery of 360,000 real identities."
+    image: bip.webp
+    width: 1800
+    height: 760
+    alt: "Left: AI agents, humanoid robots, and digital employees receive virtual IDs that must not collide with a gallery of real IDs. Right: a map where virtual identities sit in the gaps between real identities."
+    caption: "The problem (left) and the idea (right): real identities, shown as R, reserve the space around them, and virtual identities take the unclaimed gaps."
+    links:
+      - {name: Project, url: "https://vilab-group.com/project/bip/"}
+      - {name: Paper, url: "https://arxiv.org/abs/2605.18238"}
+      - {name: Code, url: "https://github.com/VILab-Drexel/BIP"}
+  - name: FarSight 2.0
+    tagline: Person recognition at altitude and range
+    venue: TPAMI 2027
+    text: "An end-to-end system that detects, tracks, restores, and recognizes people from face, gait, and body shape in long-range video. It was also evaluated in the 2025 NIST Face in Video Evaluation."
+    links:
+      - {name: Paper, url: "https://arxiv.org/abs/2505.04616"}
+  - name: SapiensID
+    tagline: A foundation model for human recognition
+    venue: CVPR 2025
+    text: "One model for face and body recognition across poses and scales, trained on WebBody4M, a large dataset introduced with the paper."
+    links:
+      - {name: Paper, url: "https://arxiv.org/abs/2504.04708"}
+      - {name: Code, url: "https://github.com/mk-minchul/sapiensid"}
+  - name: IDSelect
+    tagline: Choosing which evidence is worth computing
+    venue: WACV 2027
+    text: "An agent picks one model per cue for each video. On the CCVID benchmark it reaches 95.9% Rank-1 accuracy with 92.4% less computation than strong baselines."
+    links:
+      - {name: Project, url: "https://vilab-group.com/project/idselect/"}
+      - {name: Paper, url: "https://arxiv.org/abs/2602.18990"}
+      - {name: Code, url: "https://github.com/VILab-Drexel/IDSelect"}
+  - name: DCFace
+    tagline: Synthetic faces for training recognition models
+    venue: CVPR 2023
+    text: "A diffusion model that controls who a face shows and how it looks separately, so it can generate many varied images of the same synthetic person."
+    links:
+      - {name: Paper, url: "https://arxiv.org/abs/2304.07060"}
+      - {name: Code, url: "https://github.com/mk-minchul/dcface"}
+
+open_questions:
+  - Which traits identify a person reliably over months and years?
+  - How can a recognition system know when the evidence is not good enough for a match?
+  - How can synthetic identities be useful without imitating or exposing real people?
+  - What evidence of authenticity will still hold as generative models improve?
 ---
-
-<div class="research">
-
-  <div class="research-intro">
-  <p class="research-problem">How do we create, recognize, and protect human identity in a world
-  increasingly populated by synthetic people, avatars, and AI-generated media?</p>
-
-  <p>Our longest and most cited line of work spans face, body, and gait recognition; open-set and
-  large-scale identification; long-range and aerial recognition; deepfake detection; and synthetic
-  identity. As digital entities and AI-generated media proliferate, we study how to recognize real
-  people robustly, generate identity-aware synthetic data, detect manipulation, and provision secure
-  identity &mdash; with fairness, privacy, and explainability built in.</p>
-  </div>
-
-  <div class="research-section">
-    <h2>What we work on</h2>
-    <ul class="bullets">
-      <li>Face, body, gait, and multimodal biometrics</li>
-      <li>Open-set and large-scale recognition</li>
-      <li>Long-range and aerial person recognition</li>
-      <li>Robustness across clothing, pose, viewpoint, and time</li>
-      <li>Synthetic biometric data</li>
-      <li>Deepfake detection and media authenticity</li>
-      <li>Privacy-preserving recognition</li>
-      <li>Digital and virtual identity</li>
-      <li>Fairness, explainability, and uncertainty</li>
-      <li>Secure identity for AI-generated digital entities</li>
-    </ul>
-  </div>
-
-  <div class="research-section">
-    <h2>Selected work</h2>
-    <ul class="works">
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/1910.01717" target="_blank">On the Detection of Digital Face Manipulation</a></span>
-        <span class="work-venue">CVPR 2020</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2304.07060" target="_blank">DCFace: Synthetic Face Generation with Dual Condition Diffusion Model</a></span>
-        <span class="work-venue">CVPR 2023</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2407.16133" target="_blank">Open-Set Biometrics: Beyond Good Closed-Set Models</a></span>
-        <span class="work-venue">ECCV 2024</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2605.18238" target="_blank">Non-Colliding Biometric Identities for Digital Entities: Geometry, Capacity, and Million-Scale Virtual Identity Provisioning</a></span>
-        <span class="work-venue">2026</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2606.26384" target="_blank">What Do Deepfake Benchmarks Measure? An Audit Using Frozen Self-Supervised Representations</a></span>
-        <span class="work-venue">2026</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2207.10180" target="_blank">Controllable and Guided Face Synthesis for Unconstrained Face Recognition</a></span>
-        <span class="work-venue">ECCV 2022</span>
-      </li>
-    </ul>
-  </div>
-
-  <div class="research-section">
-    <h2>Where it applies</h2>
-    <div class="tags">
-      <span class="tag">Identity verification</span>
-      <span class="tag">Fraud prevention</span>
-      <span class="tag">Content authenticity &amp; provenance</span>
-      <span class="tag">Public safety &amp; defense</span>
-      <span class="tag">Synthetic-data generation</span>
-      <span class="tag">Privacy-preserving analytics</span>
-      <span class="tag">Avatar &amp; virtual-world identity</span>
-    </div>
-  </div>
-
-</div>
