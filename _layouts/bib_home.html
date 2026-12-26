@@ -1,0 +1,40 @@
+---
+---
+{% comment %} Publication entry on the homepage. The Publications page uses bib.html. {% endcomment %}
+{% assign teaser_src = entry.teaser | prepend: '/assets/teaser/' %}
+{% assign thumb_path = entry.teaser | split: '.' | first | prepend: '/assets/teaser/thumb/' | append: '.webp' %}
+{% assign thumb_file = site.static_files | where: "path", thumb_path | first %}
+{% if thumb_file %}{% assign teaser_src = thumb_path %}{% endif %}
+<article class="home-pub" id="{{ entry.key }}">
+  {% if entry.teaser %}<img src="{{ teaser_src | relative_url }}" alt="" loading="lazy">{% endif %}
+  <div class="home-pub-text">
+    {% if entry.abbr %}<span class="venue{% if entry.abbr contains 'Oral' %} oral{% endif %}">{{ entry.abbr }}</span>{% endif %}
+    <h4>{{ entry.title }}</h4>
+    <p>
+    {%- for author in entry.author_array -%}
+      {%- assign coauthor_url = nil -%}
+      {%- assign year_num = entry.year | plus: 0 -%}
+      {%- if year_num >= 2025 -%}
+        {%- for coauthor in site.data.coauthors[author.last] -%}
+          {%- if coauthor.firstname contains author.first -%}{%- assign coauthor_url = coauthor.url -%}{%- break -%}{%- endif -%}
+        {%- endfor -%}
+      {%- endif -%}
+      {%- if forloop.last and forloop.length > 1 %} and {% elsif forloop.first == false %} {% endif -%}
+      {%- if author.last == site.scholar.last_name and site.scholar.first_name contains author.first -%}
+        <strong>{{ author.first }} {{ author.last }}</strong>
+      {%- elsif coauthor_url -%}
+        <a href="{{ coauthor_url }}" target="_blank" rel="noopener">{{ author.first }} {{ author.last }}</a>
+      {%- else -%}
+        {{ author.first }} {{ author.last }}
+      {%- endif -%}
+      {%- unless forloop.last -%},{%- endunless -%}
+    {%- endfor -%}
+    </p>
+    <p><em>{{ entry.journal | default: entry.booktitle }}</em>, {{ entry.year }}</p>
+    <div class="home-pub-links">
+      {% if entry.pdf and entry.pdf != "" %}<a href="{% if entry.pdf contains '://' %}{{ entry.pdf }}{% else %}{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}{% endif %}" target="_blank" rel="noopener">PDF</a>{% endif %}
+      {% if entry.code and entry.code != "" %}<a href="{{ entry.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
+      {% if entry.website and entry.website != "" %}<a href="{{ entry.website }}" target="_blank" rel="noopener">Website</a>{% endif %}
+    </div>
+  </div>
+</article>

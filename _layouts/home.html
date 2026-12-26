@@ -1,0 +1,85 @@
+---
+layout: default
+---
+{% assign home = site.data.home %}
+<div class="home">
+
+  <aside class="home-profile">
+    <img class="home-photo" src="{{ page.profile.image | prepend: '/assets/img/' | relative_url }}" alt="Portrait of {{ site.first_name }} {{ site.last_name }}">
+    <h1>{{ site.title }}</h1>
+    <div class="home-role">{{ page.description }}</div>
+    <div class="home-links">
+      <a href="mailto:{{ site.email | encode_email }}">Email</a>
+      <a href="https://scholar.google.com/citations?user={{ site.scholar_userid }}" target="_blank" rel="noopener">Google Scholar</a>
+      <a href="https://github.com/{{ site.github_username }}" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/{{ site.linkedin_username }}" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="home-join">
+      <strong>{{ home.join.title }}</strong>
+      <p>{{ home.join.text }}</p>
+      <a href="{{ home.join.url }}">{{ home.join.link_text }}</a>
+    </div>
+  </aside>
+
+  <div class="home-main">
+    <section>
+      {{ content }}
+      <div class="home-grid">
+        {% for d in home.directions %}
+        <a class="home-card" href="{{ d.url | relative_url }}">
+          <h3>{{ d.title }}</h3>
+          <p>{{ d.text }}</p>
+          <div class="home-tags">{% for t in d.tags %}<span>{{ t | escape }}</span>{% endfor %}</div>
+        </a>
+        {% endfor %}
+      </div>
+      <h2 class="home-subhead">Impact areas</h2>
+      <div class="home-grid">
+        {% for d in home.impact %}
+        <a class="home-impact" href="{{ d.url | relative_url }}">
+          <h3>{{ d.title }}</h3>
+          <p>{{ d.text }}</p>
+        </a>
+        {% endfor %}
+      </div>
+    </section>
+
+    <section>
+      <div class="home-head"><h2>News</h2></div>
+      <div class="home-news" role="region" aria-label="News, scrollable" tabindex="0">
+        {% assign news = site.news | reverse %}
+        {% for item in news limit: site.news_limit %}
+        {% assign item_year = item.date | date: "%Y" | times: 1 %}
+        {% if site.news_start_year == blank or item_year >= site.news_start_year %}
+        <div class="home-news-item">
+          <span class="date">{{ item.date | date: "%b %-d, %Y" }}</span>
+          <div>{% if item.inline %}{{ item.content | remove: '<p>' | remove: '</p>' | emojify }}{% else %}<a href="{{ item.url | relative_url }}">{{ item.title }}</a>{% endif %}</div>
+        </div>
+        {% endif %}
+        {% endfor %}
+      </div>
+    </section>
+
+    <section>
+      <div class="home-head"><h2>Selected publications</h2><a href="{{ home.publications_url }}" target="_blank" rel="noopener">Complete list</a></div>
+      {% for y in (2015..2040) reversed %}
+      {% capture entries %}{% bibliography -f papers -T bib_home -q @*[selected=true && year={{y}}]* %}{% endcapture %}
+      {% if entries contains "<li" %}
+      <h3 class="home-year">{{ y }}</h3>
+      {{ entries }}
+      {% endif %}
+      {% endfor %}
+      <a class="home-button" href="{{ home.publications_url }}" target="_blank" rel="noopener">Complete list of publications</a>
+    </section>
+  </div>
+
+  <aside class="home-more">
+    {% for s in home.sidebar %}
+    <section>
+      <h2>{{ s.title }}</h2>
+      <ul>{% for i in s.items %}<li>{{ i }}</li>{% endfor %}</ul>
+    </section>
+    {% endfor %}
+  </aside>
+
+</div>

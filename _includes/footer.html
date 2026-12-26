@@ -24,14 +24,12 @@
         <img src="https://mapmyvisitors.com/map.png?d=yD_voZqnAan_EpoyXqPinc3gO7SDVOs_Jvi3nUr35WY&cl=ffffff" alt="Visitor map" style="max-width: 200px; width: 100%; height: auto;">
       </a>
     </div>
-    &copy; Copyright {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.middle_name }} {{ site.last_name }}.
-    {{ site.footer_text }}
-    {% if site.impressum_path %}
-    <a href="{{ site.url }}{{ site.baseurl }}{{ site.impressum_path }}">Impressum</a>.
-    {% endif %}
-    {% if site.last_updated %}
-    Last updated: {{ "now" | date: '%B %d, %Y' }}.
-    {% endif %}
+  </div>
+  <div class="footer-bar">
+    <div class="container">
+      <span>&copy; {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.last_name }}. {{ site.footer_text }}{% if site.last_updated %}Last updated: {{ "now" | date: '%B %d, %Y' }}.{% endif %}</span>
+      <span>Department of Computer Science, Drexel University</span>
+    </div>
   </div>
 </footer>
 {% endif %}
