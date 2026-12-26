@@ -37,6 +37,13 @@
     p { margin-top: 10px; }
     .workshop-title { font-size: 1.125rem; font-weight: 600; line-height: 1.4; }
     .workshop-meta, .workshop-keynotes { color: var(--home-muted); }
+    .workshop-keynotes { margin-top: 14px; padding-top: 12px; border-top: 1px solid var(--home-line); }
+    &.with-figure { display: grid; gap: 20px 26px; }
+    @media (min-width: 640px) { &.with-figure { grid-template-columns: 210px minmax(0, 1fr); } }
+    figure { margin: 0; }
+    img { display: block; width: 100%; height: auto; border-radius: 4px; }
+    figcaption { margin-top: 8px; color: var(--home-muted); font-size: 0.82rem; line-height: 1.45; }
+    @media (max-width: 639px) { figure { max-width: 260px; } }
   }
 }
 
