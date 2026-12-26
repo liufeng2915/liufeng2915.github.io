@@ -1767,14 +1767,26 @@ body.sticky-bottom-footer > .container {
 .home:not(.sub) .home-pub {
   gap: 10px 24px;
   padding: 13px 0;
+  position: relative;
 }
 .home:not(.sub) .home-pub img {
   width: 200px;
-  height: 118px;
-  padding: 4px;
+  height: 122px;
+  padding: 24px 5px 5px;
 }
 .home:not(.sub) .home-pub .home-pub-blank {
   flex-basis: 200px;
+}
+.home:not(.sub) .home-pub img ~ .home-pub-text .venue {
+  position: absolute;
+  top: 13px;
+  left: 0;
+  padding: 2px 8px;
+  border-radius: 4px 0 4px 0;
+  font-size: 0.78rem;
+}
+.home:not(.sub) .home-pub img ~ .home-pub-text h4 {
+  margin-top: -2px;
 }
 .home:not(.sub) .home-pub h4 {
   margin: 4px 0 2px;
