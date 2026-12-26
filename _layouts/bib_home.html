@@ -1,12 +1,12 @@
 ---
 ---
-{% comment %} Publication entry on the homepage. The Publications page uses bib.html. {% endcomment %}
+{% comment %} Publication entry on the homepage and the Publications page. {% endcomment %}
 {% assign teaser_src = entry.teaser | prepend: '/assets/teaser/' %}
 {% assign thumb_path = entry.teaser | split: '.' | first | prepend: '/assets/teaser/thumb/' | append: '.webp' %}
 {% assign thumb_file = site.static_files | where: "path", thumb_path | first %}
 {% if thumb_file %}{% assign teaser_src = thumb_path %}{% endif %}
 <article class="home-pub" id="{{ entry.key }}">
-  {% if entry.teaser %}<img src="{{ teaser_src | relative_url }}" alt="" loading="lazy">{% endif %}
+  {% if entry.teaser %}<img src="{{ teaser_src | relative_url }}" alt="" loading="lazy">{% else %}<div class="home-pub-blank"></div>{% endif %}
   <div class="home-pub-text">
     {% if entry.abbr %}<span class="venue{% if entry.abbr contains 'Oral' %} oral{% endif %}">{{ entry.abbr }}</span>{% endif %}
     <h4>{{ entry.title }}</h4>
@@ -36,6 +36,7 @@
       {% if entry.pdf and entry.pdf != "" %}<a href="{% if entry.pdf contains '://' %}{{ entry.pdf }}{% else %}{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}{% endif %}" target="_blank" rel="noopener">PDF</a>{% endif %}
       {% if entry.website and entry.website != "" %}<a href="{{ entry.website }}" target="_blank" rel="noopener">Project</a>{% endif %}
       {% if entry.code and entry.code != "" %}<a href="{{ entry.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
+      {% if entry.video and entry.video != "" %}<a href="{{ entry.video }}" target="_blank" rel="noopener">Video</a>{% endif %}
       {% if entry.html and entry.html != "" %}<a href="{{ entry.html }}" target="_blank" rel="noopener">Publisher</a>{% endif %}
     </div>
   </div>

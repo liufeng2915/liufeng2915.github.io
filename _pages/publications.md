@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: sub
 permalink: /publications/
 title: Publications
 description: 
@@ -8,11 +8,13 @@ nav: true
 importance: 1
 ---
 
-<div class="publications">
+<div class="pub-years">
 
 {% for y in page.years %}
-  <h2 class="year">{{y}}</h2>
-  {% bibliography -f papers -q @*[year={{y}}]* %}
+  <section>
+  <h2>{{ y }}</h2>
+  {% bibliography -f papers -T bib_home -q @*[year={{y}}]* %}
+  </section>
 {% endfor %}
 
 </div>

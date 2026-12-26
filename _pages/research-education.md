@@ -1,14 +1,16 @@
 ---
-layout: page
+layout: sub
 permalink: /research/ai-education-scientific-learning/
 title: AI for Education and Scientific Learning
 description:
 nav: false
+topics: true
 importance: 95
 ---
 
 <div class="research">
 
+  <div class="research-intro">
   <p class="research-problem">We develop multimodal AI systems that reason about student thinking,
   instructional practice, and the evidence educators use to make decisions.</p>
 
@@ -16,6 +18,7 @@ importance: 95
   evidence of learning &mdash; classroom video, student scientific drawings, and teacher
   decision-making &mdash; and on AI that does not merely recognize classroom activity but reasons
   about student understanding, instructional quality, and the evidence behind educational decisions.</p>
+  </div>
 
   <div class="research-section">
     <h2>What we work on</h2>
@@ -36,15 +39,15 @@ importance: 95
     <h2>Selected work</h2>
     <ul class="works">
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2602.18466" target="_blank">Can Multimodal LLMs See Science Instruction? Benchmarking Pedagogical Reasoning in K-12 Classroom Videos</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2602.18466" target="_blank">Can Multimodal LLMs See Science Instruction? Benchmarking Pedagogical Reasoning in K-12 Classroom Videos</a></span>
         <span class="work-venue">AIED 2026</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2602.01578" target="_blank">DrawSim-PD: Simulating Student Science Drawings to Support NGSS-Aligned Teacher Diagnostic Reasoning</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2602.01578" target="_blank">DrawSim-PD: Simulating Student Science Drawings to Support NGSS-Aligned Teacher Diagnostic Reasoning</a></span>
         <span class="work-venue">AIED 2026</span>
       </li>
       <li>
-        <span class="work-title">Automatically Assess Elementary Students' Hand-Drawn Scientific Models Using Deep Learning</span><br>
+        <span class="work-title">Automatically Assess Elementary Students' Hand-Drawn Scientific Models Using Deep Learning</span>
         <span class="work-venue">ICLS 2023</span>
       </li>
     </ul>
@@ -60,7 +63,5 @@ importance: 95
       <span class="tag">Learning analytics</span>
     </div>
   </div>
-
-  <a class="research-back" href="{{ '/research/' | relative_url }}">&larr; All research</a>
 
 </div>

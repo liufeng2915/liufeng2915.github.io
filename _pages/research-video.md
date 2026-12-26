@@ -1,14 +1,16 @@
 ---
-layout: page
+layout: sub
 permalink: /research/person-centric-video/
 title: Understanding People in Long, Real-World Video
 description:
 nav: false
+topics: true
 importance: 91
 ---
 
 <div class="research">
 
+  <div class="research-intro">
   <p class="research-problem">In long, multi-camera, real-world video, can we persistently understand
   who a person is, what they are doing, how they change over time, and which moments deserve
   attention?</p>
@@ -17,6 +19,7 @@ importance: 91
   people through long, unconstrained, multi-camera and aerial-ground footage: recognizing identity
   across time, clothing, and viewpoint, interpreting activities and motion, and deciding which
   evidence is reliable enough to act on and which needs a human's judgment.</p>
+  </div>
 
   <div class="research-section">
     <h2>What we work on</h2>
@@ -47,39 +50,39 @@ importance: 91
     <h2>Selected work</h2>
     <ul class="works">
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2508.05038" target="_blank">HAMoBE: Hierarchical and Adaptive Mixture of Biometric Experts for Video-based Person Re-ID</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2508.05038" target="_blank">HAMoBE: Hierarchical and Adaptive Mixture of Biometric Experts for Video-based Person Re-ID</a></span>
         <span class="work-venue">ICCV 2025</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2308.10658" target="_blank">Learning Clothing and Pose Invariant 3D Shape Representation for Long-Term Person Re-Identification</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2308.10658" target="_blank">Learning Clothing and Pose Invariant 3D Shape Representation for Long-Term Person Re-Identification</a></span>
         <span class="work-venue">ICCV 2023</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2306.17206" target="_blank">FarSight: A Physics-Driven Whole-Body Biometric System at Large Distance and Altitude</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2306.17206" target="_blank">FarSight: A Physics-Driven Whole-Body Biometric System at Large Distance and Altitude</a></span>
         <span class="work-venue">WACV 2024</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2504.04708" target="_blank">SapiensID: Foundation for Human Recognition</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2504.04708" target="_blank">SapiensID: Foundation for Human Recognition</a></span>
         <span class="work-venue">CVPR 2025</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2407.16133" target="_blank">Open-Set Biometrics: Beyond Good Closed-Set Models</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2407.16133" target="_blank">Open-Set Biometrics: Beyond Good Closed-Set Models</a></span>
         <span class="work-venue">ECCV 2024</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2503.08121" target="_blank">AG-VPReID: A Challenging Large-Scale Benchmark for Aerial-Ground Video-based Person Re-Identification</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2503.08121" target="_blank">AG-VPReID: A Challenging Large-Scale Benchmark for Aerial-Ground Video-based Person Re-Identification</a></span>
         <span class="work-venue">CVPR 2025</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2602.18990" target="_blank">IDSelect: A RL-Based Cost-Aware Selection Agent for Video-based Multi-Modal Person Recognition</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2602.18990" target="_blank">IDSelect: A RL-Based Cost-Aware Selection Agent for Video-based Multi-Modal Person Recognition</a></span>
         <span class="work-venue">2026</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2603.26938" target="_blank">From 3D Pose to Prose: Biomechanics-Grounded Vision&ndash;Language Coaching</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2603.26938" target="_blank">From 3D Pose to Prose: Biomechanics-Grounded Vision&ndash;Language Coaching</a></span>
         <span class="work-venue">CVPR 2026</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2511.17674" target="_blank">Person Recognition in Aerial Surveillance: A Decade Survey</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2511.17674" target="_blank">Person Recognition in Aerial Surveillance: A Decade Survey</a></span>
         <span class="work-venue">IEEE T-BIOM 2025</span>
       </li>
     </ul>
@@ -95,7 +98,5 @@ importance: 91
       <span class="tag">Smart infrastructure</span>
     </div>
   </div>
-
-  <a class="research-back" href="{{ '/research/' | relative_url }}">&larr; All research</a>
 
 </div>
