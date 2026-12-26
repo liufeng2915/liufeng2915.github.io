@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html>
+
+  <head>
+    <meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+<!-- Resource hints for external domains -->
+<link rel="preconnect" href="https://stackpath.bootstrapcdn.com" crossorigin>
+<link rel="preconnect" href="https://cdnjs.cloudflare.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
+<link rel="dns-prefetch" href="https://unpkg.com">
+
+<title>
+
+  Feng Liu
+
+
+  | Multimodal and Embodied AI
+
+</title>
+<meta name="description" content="Feng Liu is an Assistant Professor of Computer Science at Drexel University, leading the Visual Intelligence Lab. Research on 3D humans, long-form video understanding, biometrics, and generative and multimodal AI.">
+
+<!-- Open Graph -->
+
+
+<!-- Bootstrap & MDB -->
+<link href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" rel="stylesheet" integrity="sha512-MoRNloxbStBcD8z3M/2BmnT+rg4IsMxPkXaGh2zD6LGNNFE80W3onsAhRcMAMrSoyWL9xD7Ert0men7vR8LUZg==" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/mdbootstrap/4.19.1/css/mdb.min.css" integrity="sha512-RO38pBRxYH3SoOprtPTD86JFOclM51/XTIdEPh5j8sj4tp8jmQIx26twG52UaLi//hQldfrh7e51WzP9wuP32Q==" crossorigin="anonymous" />
+
+<!-- Fonts & Icons -->
+<link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog==" crossorigin="anonymous">
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog==" crossorigin="anonymous"></noscript>
+<link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.0/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" integrity="sha512-W4yqoT1+8NLkinBLBZko+dFB2ZbHsYLDdr50VElllRcNt2Q4/GSs6u71UHKxB7S6JEMCp5Ve4xjh3eGQl/HRvg==" crossorigin="anonymous">
+<noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.0/css/academicons.min.css" integrity="sha512-W4yqoT1+8NLkinBLBZko+dFB2ZbHsYLDdr50VElllRcNt2Q4/GSs6u71UHKxB7S6JEMCp5Ve4xjh3eGQl/HRvg==" crossorigin="anonymous"></noscript>
+<link rel="preload" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"></noscript>
+
+<!-- Code Syntax Highlighting -->
+<!-- <link rel="stylesheet" href="https://combinatronics.io/jwarby/pygments-css/master/github.css" />  -->
+<link rel="stylesheet" href="https://gitcdn.link/repo/jwarby/jekyll-pygments-themes/master/github.css" />
+
+<!-- Styles -->
+
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
+
+<link rel="stylesheet" href="/assets/css/main.css?v=1798288013">
+<link rel="canonical" href="https://liufeng2915.github.io/research/multimodal-embodied-ai/">
+
+<!-- Theming-->
+
+<script src="/assets/js/theme.js"></script>
+<script src="/assets/js/dark_mode.js"></script>
+
+
+
+
+
+
+    
+
+  </head>
+
+  <body class="fixed-top-nav sticky-bottom-footer">
+
+    <!-- Header -->
+
+    <header>
+
+    <!-- Nav Bar -->
+    <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top">
+    <div class="container">
+      <a class="navbar-brand" href="/">Feng Liu</a>
+      <!-- Navbar Toggle -->
+      <button class="navbar-toggler collapsed ml-auto" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="sr-only">Toggle navigation</span>
+        <span class="icon-bar top-bar"></span>
+        <span class="icon-bar middle-bar"></span>
+        <span class="icon-bar bottom-bar"></span>
+      </button>
+      <div class="collapse navbar-collapse text-right" id="navbarNav">
+        <ul class="navbar-nav ml-auto flex-nowrap">
+          
+          <!-- Other pages -->
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          <li class="nav-item active">
+              <a class="nav-link" href="/research/">
+                Research
+                
+              </a>
+          </li>
+          
+          
+          
+          
+          
+          
+          
+          <li class="nav-item ">
+              <a class="nav-link" href="/publications/">
+                Publications
+                
+              </a>
+          </li>
+          
+          
+          
+          
+          
+          <li class="nav-item ">
+              <a class="nav-link" href="/teaching/">
+                Teaching
+                
+              </a>
+          </li>
+          
+          
+          
+          
+          
+          
+          
+          <li class="nav-item ">
+              <a class="nav-link" href="/awards-services/">
+                Awards & Services
+                
+              </a>
+          </li>
+          
+          
+          
+          
+          
+          <li class="nav-item ">
+              <a class="nav-link" href="/lab/">
+                Visual Intelligence Lab
+                
+              </a>
+          </li>
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+          
+            <div class = "toggle-container">
+              <a id = "light-toggle">
+                  <i class="fas fa-moon"></i>
+                  <i class="fas fa-sun"></i>
+              </a>
+            </div>
+          
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+</header>
+
+
+    <!-- Content -->
+
+    <div class="container mt-5 container-wide">
+      
+
+<div class="home sub">
+
+  <aside class="sub-side">
+    <p class="sub-back"><a href="/research/">&larr; All research</a></p>
+    <h1>Multimodal and Embodied AI</h1>
+    
+    <nav class="sub-toc" aria-label="On this page">
+      
+      
+      
+      <a href="#s-research-vision"><span>Research Vision</span></a>
+      
+      
+      
+      <a href="#s-research-themes"><span>Research Themes</span></a>
+      
+      
+      
+      <a href="#s-featured-projects"><span>Featured Projects</span></a>
+      
+      
+      
+      <a href="#s-open-research-questions"><span>Open Research Questions</span></a>
+      
+      
+      
+      <a href="#s-selected-publications"><span>Selected Publications</span><span class="count">6</span></a>
+      
+    </nav>
+    
+  </aside>
+
+  <div class="home-main">
+    
+<div class="research-page">
+
+  <p class="lead-question">How can AI turn what it sees and knows into reliable action?</p>
+  <figure class="hero">
+    
+
+
+<div class="visual">
+  
+  <img src="/assets/img/research/robot-grasp.webp" alt="Four photos of a robot arm: approaching two tomatoes, grasping one, carrying it, and releasing it upright in a holder." width="1200" height="800" loading="lazy">
+  
+</div>
+
+    <figcaption>A robot finds, grasps, carries, and places a tomato upright (ROG-Grasp, CASE 2026).</figcaption>
+  </figure>
+
+  <h2 id="s-research-vision">Research Vision</h2>
+  <p class="prose">Seeing, reasoning, and acting are often studied apart. An agent in the real world needs all three at once. It must understand a scene from partial views, connect that understanding to language and knowledge, and choose actions that work.</p><p class="prose">We study where this chain breaks. Our work examines how well vision-language models ground what they see, how explicit structure such as geometry and formal planning makes decisions more reliable, and how agents can predict the results of their actions.</p><p class="prose">Our long-term goal is embodied AI that acts reliably around people, can explain its decisions, and can learn from human skill.</p>
+
+  <h2 id="s-research-themes">Research Themes</h2>
+  
+  <section class="theme">
+    <h3>Multimodal Physical Reasoning</h3>
+    
+    <p class="prose">We connect vision and language with physical knowledge. In coaching, for example, a language model reasons over joint angles and movement constraints, so its advice rests on how the body actually moved. We also study how visual models stay reliable when lighting, weather, or style changes.</p>
+    
+    
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener">BioCoach</a><a href="https://mingbohong.github.io/Bridge/" target="_blank" rel="noopener">Bridge</a></p>
+    
+  </section>
+  
+  <section class="theme">
+    <h3>Visual Grounding and Planning</h3>
+    <p class="theme-question">Does a plan fail because the model cannot reason, or because it did not see correctly?</p>
+    <p class="prose">We separate the two. Vision-language models plan far better when they describe the problem formally and leave the search to a solver. When objects hide one another, it helps further to let the model report only what each view shows, and to combine the views with an explicit method.</p>
+    
+    
+    <figure>
+      
+
+
+<div class="visual">
+  
+  <img src="/assets/img/research/blocks.webp" alt="Front and side photos of colored blocks in a starting arrangement and in a goal arrangement. Some blocks are hidden in each view." width="1465" height="560" loading="lazy">
+  
+</div>
+
+      <figcaption>A planning problem seen from the front and the side. Neither view alone shows how the blocks are stacked (EACL 2027).</figcaption>
+    </figure>
+    
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://arxiv.org/abs/2509.21576" target="_blank" rel="noopener">VLM Formalization</a><a href="https://arxiv.org/abs/2611.19179" target="_blank" rel="noopener">Isolating Perception</a></p>
+    
+  </section>
+  
+  <section class="theme">
+    <h3>Robotic Perception and Manipulation</h3>
+    
+    <p class="prose">Some tasks depend on orientation as well as position. We estimate how an object is oriented from its 3D surface, then plan a grasp and a motion that place it the right way up. We test this on a real robot with tomatoes and onions.</p>
+    
+    
+    <figure>
+      
+
+
+<div class="visual">
+  
+  <img src="/assets/img/research/robot-onion.webp" alt="Four photos of a robot arm: approaching an onion on a table, lifting it, turning it, and placing it in a holder." width="1200" height="676" loading="lazy">
+  
+</div>
+
+      <figcaption>The same method applied to an onion: approach, grasp, turn, and place (ROG-Grasp, CASE 2026).</figcaption>
+    </figure>
+    
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://arxiv.org/abs/2606.00449" target="_blank" rel="noopener">ROG-Grasp</a><a href="https://youtu.be/Ir2UtGODdMo" target="_blank" rel="noopener">Robot video</a></p>
+    
+  </section>
+  
+  <section class="theme">
+    <h3>Vision-Language-Action Models</h3>
+    
+    <p class="prose">Models that map images and instructions directly to actions are flexible, but they need data and can fail in clutter. In our grasping experiments, a geometry-based method was faster and more reliable than a learned policy trained on 50 demonstrations. When to rely on structure, and when to learn, is a question we continue to study.</p>
+    
+    
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://arxiv.org/abs/2606.00449" target="_blank" rel="noopener">ROG-Grasp</a><a href="https://arxiv.org/abs/2603.26741" target="_blank" rel="noopener">LCVN</a></p>
+    <p class="theme-projects"><strong>Ongoing research</strong></p>
+  </section>
+  
+  <section class="theme">
+    <h3>Human-Aware Robotics</h3>
+    
+    <p class="prose">People are both the partners of robots and a rich source of skill. We aim to connect our work on human movement with robot learning, so that robots can learn from how people act and respond safely to those around them.</p>
+    
+    
+    
+    
+    <p class="theme-projects"><strong>Future direction</strong></p>
+  </section>
+  
+
+  <h2 id="s-featured-projects">Featured Projects</h2>
+  <div class="featured">
+  
+  <article class="project main">
+    
+    <figure>
+      
+
+
+<div class="visual">
+  
+  <img src="/assets/img/research/world-model.webp" alt="A starting photo of a corridor and an instruction with four steps. Below, rows of predicted views are compared with the real views, next to a plot of predicted and true paths." width="1800" height="963" loading="lazy">
+  
+</div>
+
+      <figcaption>From one view and an instruction, two agents (blue and red) predict future views and a path. The middle row and the gray path are the ground truth.</figcaption>
+    </figure>
+    
+    <h3>LCVN</h3>
+    <p class="project-line">Following instructions by imagining what comes next <span>NeurIPS 2026 (Oral)</span></p>
+    <p class="prose">Given one starting view and an instruction in plain language, an agent predicts what it will see and how it should move. The work introduces a benchmark of 39,016 trajectories and 117,048 human-verified instructions, and compares two ways to join prediction with action.</p>
+    <p class="theme-projects"><a href="https://arxiv.org/abs/2603.26741" target="_blank" rel="noopener" aria-label="LCVN: Paper">Paper</a><a href="https://github.com/UWMILab/LCVN" target="_blank" rel="noopener" aria-label="LCVN: Code">Code</a></p>
+  </article>
+  
+  <article class="project">
+    
+    <h3>ROG-Grasp</h3>
+    <p class="project-line">Grasping and placing by surface geometry <span>CASE 2026</span></p>
+    <p class="prose">Finds the root of a fruit or vegetable, estimates its direction, and places it upright. It succeeded in 85% of tomato trials and 90% of onion trials with single objects, and in 80% with several objects.</p>
+    <p class="theme-projects"><a href="https://arxiv.org/abs/2606.00449" target="_blank" rel="noopener" aria-label="ROG-Grasp: Paper">Paper</a><a href="https://youtu.be/Ir2UtGODdMo" target="_blank" rel="noopener" aria-label="ROG-Grasp: Video">Video</a></p>
+  </article>
+  
+  <article class="project">
+    
+    <h3>VLM Formalization</h3>
+    <p class="project-line">Let the model describe, and let a solver plan <span>ECCV Workshop 2026 (Best Paper)</span></p>
+    <p class="prose">Five pipelines turn images and instructions into a formal planning problem. They greatly outperform asking the model for a plan directly.</p>
+    <p class="theme-projects"><a href="https://arxiv.org/abs/2509.21576" target="_blank" rel="noopener" aria-label="VLM Formalization: Paper">Paper</a><a href="https://github.com/RiddleHe/vlm-as-formalizer" target="_blank" rel="noopener" aria-label="VLM Formalization: Code">Code</a></p>
+  </article>
+  
+  <article class="project">
+    
+    <h3>Isolating Perception</h3>
+    <p class="project-line">Planning when objects hide one another <span>EACL 2027</span></p>
+    <p class="prose">The model reports what it sees in each view, and external solvers combine the views and plan. On hard cases chosen for each model, plan success rises from 1% to 97% for the best of three models.</p>
+    <p class="theme-projects"><a href="https://arxiv.org/abs/2611.19179" target="_blank" rel="noopener" aria-label="Isolating Perception: Paper">Paper</a><a href="https://github.com/kevinnguyen267/isolating-perception" target="_blank" rel="noopener" aria-label="Isolating Perception: Code">Code</a></p>
+  </article>
+  
+  <article class="project">
+    
+    <h3>BioCoach</h3>
+    <p class="project-line">Language feedback grounded in biomechanics <span>CVPR 2026</span></p>
+    <p class="prose">Combines video with 3D skeletal motion to give precise, personalized advice on how an exercise is performed.</p>
+    <p class="theme-projects"><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener" aria-label="BioCoach: Project">Project</a><a href="https://arxiv.org/abs/2603.26938" target="_blank" rel="noopener" aria-label="BioCoach: Paper">Paper</a><a href="https://github.com/VILab-Drexel/BioCoach" target="_blank" rel="noopener" aria-label="BioCoach: Code">Code</a></p>
+  </article>
+  
+  </div>
+
+  <h2 id="s-open-research-questions">Open Research Questions</h2>
+  <ol class="open-questions">
+    <li>How can an agent tell a failure of perception from a failure of reasoning?</li><li>What should be built in as geometry or rules, and what should be learned from data?</li><li>How can robots learn from human movement when their bodies differ from ours?</li><li>How can an agent know when it should ask for help instead of acting?</li>
+  </ol>
+
+  <h2 id="s-selected-publications">Selected Publications</h2>
+  <ol class="bibliography"><li>
+
+
+
+
+<article class="home-pub" id="nguyen2027isolating">
+  <img src="/assets/teaser/thumb/paper_eacl27.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">EACL</span>
+    <h4>Isolating Perception for Multi-View Planning under Occlusion-Induced Partial Observability</h4>
+    <p>Kevin Nguyen, Ceyhun Efe Kayan, <strong>Feng Liu</strong>, and Li Zhang</p>
+    <p><em>Conference of the European Chapter of the Association for Computational Linguistics</em>, 2027</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2611.19179" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2611.19179" target="_blank" rel="noopener">PDF</a>
+      
+      <a href="https://github.com/kevinnguyen267/isolating-perception" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="dong2026lcvn">
+  <img src="/assets/teaser/thumb/paper_neurips26_lcvn.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue oral">NeurIPS Oral</span>
+    <h4>Language-Conditioned World Modeling for Visual Navigation</h4>
+    <p>Yifei Dong*, Fengyi Wu*, Yilong Dai, Lingdong Kong, Guangyu Chen, Yetong Sha, Qiyu Hu, <strong>Feng Liu</strong>, <a href="https://siyuhuang.github.io/" target="_blank" rel="noopener">Siyu Huang</a>, <a href="https://daiqi1989.github.io/" target="_blank" rel="noopener">Qi Dai</a>, and <a href="https://faculty.washington.edu/zhiqics/" target="_blank" rel="noopener">Zhi-Qi Cheng</a></p>
+    <p><em>Advances in Neural Information Processing Systems</em>, 2026</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2603.26741" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2603.26741" target="_blank" rel="noopener">PDF</a>
+      
+      <a href="https://github.com/UWMILab/LCVN" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="ji2026biocoach">
+  <img src="/assets/teaser/thumb/biocoach.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">CVPR</span>
+    <h4>From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching</h4>
+    <p><a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji</a>, <a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://shngjz.github.io/" target="_blank" rel="noopener">Shengjie Zhu</a>, <a href="https://www.egr.msu.edu/~yukong/" target="_blank" rel="noopener">Yu Kong</a>, and <strong>Feng Liu</strong></p>
+    <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2026</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2603.26938" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Ji_From_3D_Pose_to_Prose_Biomechanics-Grounded_Vision-Language_Coaching_CVPR_2026_paper.pdf" target="_blank" rel="noopener">PDF</a>
+      <a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener">Project</a>
+      <a href="https://github.com/VILab-Drexel/BioCoach" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="hong2026bridge">
+  <img src="/assets/teaser/thumb/paper_cvpr26_bridge.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">CVPR</span>
+    <h4>Bridge: Basis-Driven Causal Inference Marries VFMs for Domain Generalization</h4>
+    <p><a href="https://mingbohong.github.io/" target="_blank" rel="noopener">Mingbo Hong</a>, <strong>Feng Liu</strong>, <a href="https://research.utwente.nl/en/persons/caroline-gevaert/" target="_blank" rel="noopener">Caroline Gevaert</a>, <a href="https://people.utwente.nl/george.vosselman" target="_blank" rel="noopener">George Vosselman</a>, and <a href="https://people.utwente.nl/h.cheng-2" target="_blank" rel="noopener">Hao Cheng</a></p>
+    <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2026</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2604.26820" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Hong_Bridge_Basis-Driven_Causal_Inference_Marries_VFMs_for_Domain_Generalization_CVPR_2026_paper.pdf" target="_blank" rel="noopener">PDF</a>
+      <a href="https://mingbohong.github.io/Bridge/" target="_blank" rel="noopener">Project</a>
+      
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="an2026roggrasp">
+  <img src="/assets/teaser/thumb/paper_case26.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">CASE</span>
+    <h4>ROG-Grasp: Root-Oriented Geometry for Robotic Grasping and Placement</h4>
+    <p>Zijian An, Augustus Sroka, Ran Yang, Bill Cai, Satoru Eto, Brian Poon, Kelvin Cai, Shijie Geng, <strong>Feng Liu</strong>, Yiming Feng, and <a href="https://lfzhou917.github.io/" target="_blank" rel="noopener">Lifeng Zhou</a></p>
+    <p><em>IEEE International Conference on Automation Science and Engineering</em>, 2026</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2606.00449" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2606.00449" target="_blank" rel="noopener">PDF</a>
+      
+      
+      <a href="https://youtu.be/Ir2UtGODdMo" target="_blank" rel="noopener">Video</a>
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="he2026vlm">
+  <img src="/assets/teaser/thumb/paper_eccvw26.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">ECCVW Best Paper</span>
+    <h4>Vision Language Models Cannot Plan, but Can They Formalize?</h4>
+    <p>Muyu He, Yuxi Zheng, Yuchen Liu, Zijian An, Bill Cai, Jiani Huang, <a href="https://lfzhou917.github.io/" target="_blank" rel="noopener">Lifeng Zhou</a>, <strong>Feng Liu</strong>, Ziyang Li, and Li Zhang</p>
+    <p><em>European Conference on Computer Vision Workshops</em>, 2026</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2509.21576" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2509.21576" target="_blank" rel="noopener">PDF</a>
+      
+      <a href="https://github.com/RiddleHe/vlm-as-formalizer" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li></ol>
+  <p class="all-papers"><a class="more" href="/publications/">All publications &rarr;</a></p>
+
+  
+
+
+</div>
+<script src="/assets/js/research.js" defer></script>
+</div>
+
+</div>
+
+    </div>
+
+    <!-- Footer -->
+
+    
+<footer class="sticky-bottom mt-5">
+  <div class="footer-bar">
+    <div class="container">
+      <span>&copy; 2026 Feng Liu. Last updated: December 26, 2026.</span>
+      
+      <a class="footer-map" href="https://mapmyvisitors.com/web/1c8i0" title="Visitor map" target="_blank" rel="noopener">
+        <img src="https://mapmyvisitors.com/map.png?d=yD_voZqnAan_EpoyXqPinc3gO7SDVOs_Jvi3nUr35WY&cl=5b7696&co=0b2545&w=600&t=n" alt="Visitor map" width="600" height="294" loading="lazy">
+      </a>
+      <span>Department of Computer Science, Drexel University</span>
+    </div>
+  </div>
+</footer>
+
+
+
+  </body>
+
+  <!-- jQuery -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js" integrity="sha512-bLT0Qm9VnAYZDflyKcBaQ2gg0hSYNQrJ8RilYldYQ1FxQYoCLtUjuuRuZo+fjqhx/qtq/1itJ0C2ejDxltZVFg==" crossorigin="anonymous"></script>
+
+  <!-- Bootsrap & MDB scripts -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/2.4.4/umd/popper.min.js" integrity="sha512-eUQ9hGdLjBjY3F41CScH3UX+4JDSI9zXeroz7hJ+RteoCaY+GP/LDoM8AO+Pt+DRFw3nXqsjh9Zsts8hnYv8/A==" crossorigin="anonymous"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha512-M5KW3ztuIICmVIhjSqXe01oV2bpe248gOxqmlcYrEzAvws7Pw3z6BK0iGbrwvdrUQUhi3eXgtxp5I8PDo9YfjQ==" crossorigin="anonymous"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mdbootstrap/4.19.1/js/mdb.min.js" integrity="sha512-Mug9KHKmroQFMLm93zGrjhibM2z2Obg9l6qFG2qKjXEXkMp/VDkI4uju9m4QKPjWSwQ6O2qzZEnJDEeCw0Blcw==" crossorigin="anonymous"></script>
+
+  
+<!-- Mansory & imagesLoaded -->
+<script defer src="https://unpkg.com/masonry-layout@4/dist/masonry.pkgd.min.js"></script>
+<script defer src="https://unpkg.com/imagesloaded@4/imagesloaded.pkgd.min.js"></script>
+<script defer src="/assets/js/mansory.js" type="text/javascript"></script>
+
+
+  
+
+
+<!-- Medium Zoom JS -->
+<script src="https://cdn.jsdelivr.net/npm/medium-zoom@1.0.6/dist/medium-zoom.min.js" integrity="sha256-EdPgYcPk/IIrw7FYeuJQexva49pVRZNmt3LculEr7zM=" crossorigin="anonymous"></script>
+<script src="/assets/js/zoom.js"></script>
+
+
+<!-- Load Common JS -->
+<script src="/assets/js/common.js"></script>
+
+  
+
+
+
+
+</html>
