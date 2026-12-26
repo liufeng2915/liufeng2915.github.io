@@ -748,9 +748,9 @@ d-appendix a:hover, d-appendix a.footnote-backlink:hover {
   line-height: 1.1;
 }
 .home.research-overview header p {
-  max-width: 860px;
   font-size: 1.19rem;
   line-height: 1.55;
+  text-wrap: pretty;
 }
 .home.research-overview .overview-section {
   padding: 28px 0 48px;
