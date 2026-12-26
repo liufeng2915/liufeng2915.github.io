@@ -88,4 +88,5 @@ applies:
   - Clinical trials
   - Sports medicine
   - Remote patient monitoring
+  - Defense medical and readiness
 ---
