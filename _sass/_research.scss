@@ -87,7 +87,7 @@
   header {
     margin-bottom: 32px;
     h1 { margin-bottom: 12px; font-size: 2.25rem; line-height: 1.1; }
-    p { max-width: 860px; font-size: 1.19rem; line-height: 1.55; }
+    p { font-size: 1.19rem; line-height: 1.55; text-wrap: pretty; }
   }
   .overview-section {
     padding: 28px 0 48px;
