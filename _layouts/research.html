@@ -13,16 +13,7 @@ layout: default
   {% for d in r.directions %}
   <section class="direction">
     <figure>
-      <div class="visual">
-        {% if d.video %}
-        <video muted loop playsinline preload="none" poster="{{ d.image | prepend: dir | relative_url }}" width="1200" height="800" aria-label="{{ d.alt | escape }}">
-          <source src="{{ d.video | prepend: dir | relative_url }}" type="video/mp4">
-        </video>
-        <button type="button" class="visual-toggle" hidden>Play</button>
-        {% else %}
-        <img src="{{ d.image | prepend: dir | relative_url }}" alt="{{ d.alt | escape }}" width="1200" height="800" loading="lazy">
-        {% endif %}
-      </div>
+      {% include research_visual.html item=d %}
       <figcaption>{{ d.caption }}</figcaption>
     </figure>
     <div class="direction-text">

@@ -1,8 +1,8 @@
-// Research overview: play clips only while they are on screen, with a
+// Research pages: play clips only while they are on screen, with a
 // play/pause button. Nothing starts by itself when reduced motion is set.
 (function () {
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  document.querySelectorAll('.research-overview video').forEach(function (video) {
+  document.querySelectorAll('.visual video').forEach(function (video) {
     var button = video.parentNode.querySelector('.visual-toggle');
     var wanted = !still;
     var visible = false;

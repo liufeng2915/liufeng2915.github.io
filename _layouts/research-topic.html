@@ -1,0 +1,77 @@
+---
+layout: sub
+---
+{% comment %}
+  Research direction page. All content is in the page's front matter; papers
+  are those tagged `research={<page.papers>}` in _bibliography/papers.bib.
+{% endcomment %}
+<div class="research-page">
+
+  <p class="lead-question">{{ page.question }}</p>
+  <figure class="hero">
+    {% include research_visual.html item=page.hero %}
+    <figcaption>{{ page.hero.caption }}</figcaption>
+  </figure>
+
+  <h2>Research Vision</h2>
+  {% for p in page.vision %}<p class="prose">{{ p }}</p>{% endfor %}
+
+  <h2>Research Themes</h2>
+  {% for t in page.themes %}
+  <section class="theme">
+    <h3>{{ t.title }}</h3>
+    {% if t.question %}<p class="theme-question">{{ t.question }}</p>{% endif %}
+    <p class="prose">{{ t.text }}</p>
+    {% if t.levels %}
+    <dl class="levels">
+      {% for l in t.levels %}<div><dt>{{ l.name }}</dt><dd>{{ l.text }}</dd></div>{% endfor %}
+    </dl>
+    {% endif %}
+    {% if t.figure %}
+    <figure>
+      {% include research_visual.html item=t.figure %}
+      <figcaption>{{ t.figure.caption }}</figcaption>
+    </figure>
+    {% endif %}
+    {% if t.quote %}
+    <figure class="output">
+      <blockquote>{{ t.quote.text }}</blockquote>
+      <figcaption>{{ t.quote.caption }}</figcaption>
+    </figure>
+    {% endif %}
+    {% if t.projects %}<p class="theme-projects"><strong>Related work</strong>{% for p in t.projects %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% endfor %}</p>{% endif %}
+    {% if t.status %}<p class="theme-projects"><strong>{{ t.status }}</strong></p>{% endif %}
+  </section>
+  {% endfor %}
+
+  <h2>Featured Projects</h2>
+  <div class="featured">
+  {% for p in page.featured %}
+  <article class="project{% if p.image %} main{% endif %}">
+    {% if p.image %}
+    <figure>
+      {% include research_visual.html item=p %}
+      <figcaption>{{ p.caption }}</figcaption>
+    </figure>
+    {% endif %}
+    <h3>{{ p.name }}</h3>
+    <p class="project-line">{{ p.tagline }} <span>{{ p.venue }}</span></p>
+    <p class="prose">{{ p.text }}</p>
+    <p class="theme-projects">{% for l in p.links %}<a href="{{ l.url }}" target="_blank" rel="noopener" aria-label="{{ p.name }}: {{ l.name }}">{{ l.name }}</a>{% endfor %}</p>
+  </article>
+  {% endfor %}
+  </div>
+
+  <h2>Open Research Questions</h2>
+  <ol class="open-questions">
+    {% for q in page.open_questions %}<li>{{ q }}</li>{% endfor %}
+  </ol>
+
+  <h2>Selected Publications</h2>
+  {% bibliography -f papers -T bib_home -q @*[research={{page.papers}}]* %}
+  <p class="all-papers"><a class="more" href="{{ '/publications/' | relative_url }}">All publications &rarr;</a></p>
+
+  {{ content }}
+
+</div>
+<script src="{{ '/assets/js/research.js' | relative_url }}" defer></script>

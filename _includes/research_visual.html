@@ -1,0 +1,13 @@
+{% comment %} Figure or looping clip of a research page: item = {image, video, alt, width, height}. {% endcomment %}
+{% assign dir = '/assets/img/research/' %}
+{% assign w = include.item.width | default: 1200 %}{% assign h = include.item.height | default: 800 %}
+<div class="visual">
+  {% if include.item.video %}
+  <video muted loop playsinline preload="none" poster="{{ include.item.image | prepend: dir | relative_url }}" width="{{ w }}" height="{{ h }}" aria-label="{{ include.item.alt | escape }}">
+    <source src="{{ include.item.video | prepend: dir | relative_url }}" type="video/mp4">
+  </video>
+  <button type="button" class="visual-toggle" hidden>Play</button>
+  {% else %}
+  <img src="{{ include.item.image | prepend: dir | relative_url }}" alt="{{ include.item.alt | escape }}" width="{{ w }}" height="{{ h }}" loading="lazy">
+  {% endif %}
+</div>

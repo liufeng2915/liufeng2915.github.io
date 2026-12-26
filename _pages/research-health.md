@@ -20,8 +20,8 @@ importance: 94
   language clinicians and patients can act on &mdash; for remote, unobtrusive, and longitudinal
   assessment.</p>
 
-  <p class="research-note"><strong>How this differs from Physical Human Intelligence:</strong>
-  Physical Human Intelligence asks <em>how</em> machines can understand human bodies and movement.
+  <p class="research-note"><strong>How this differs from 3D Human Modeling and Measurement:</strong>
+  That direction asks <em>how</em> machines can understand human bodies and movement.
   AI for Health and Human Performance <em>applies</em> those capabilities to mobility, rehabilitation,
   disease monitoring, coaching, and personalized assessment.</p>
   </div>
