@@ -4,7 +4,13 @@
 <div class="row">
   <div class="col-sm-3 abbr">
   {% if entry.teaser %}
-    <img src="../assets/teaser/{{entry.teaser}}" class="teaser img-fluid z-depth-1">
+    {% comment %} Use the small WebP in assets/teaser/thumb/ when there is one, otherwise the original image. {% endcomment %}
+    {% assign teaser_src = entry.teaser | prepend: '/assets/teaser/' %}
+    {% assign teaser_base = entry.teaser | split: '.' | first %}
+    {% assign thumb_path = teaser_base | prepend: '/assets/teaser/thumb/' | append: '.webp' %}
+    {% assign thumb_file = site.static_files | where: "path", thumb_path | first %}
+    {% if thumb_file %}{% assign teaser_src = thumb_path %}{% endif %}
+    <img src="{{ teaser_src | relative_url }}" class="teaser img-fluid z-depth-1" loading="lazy" alt="">
   {% endif %}
   {% if entry.abbr %}
         {% if site.data.venues[entry.abbr] %}
