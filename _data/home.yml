@@ -10,30 +10,38 @@ join:
 publications_url: https://vilab-group.com/#publication
 
 directions:
-  - title: Physical Human Intelligence
+  - title: 3D Human Modeling and Measurement
     url: /research/physical-human-intelligence/
-    text: Modeling, understanding, and generating the human body, motion, and its interaction with the physical world, from images and video.
-    tags: [3D human, biomechanics, motion & skill, embodied AI]
-  - title: Understanding People in Long, Real-World Video
+    text: We develop physically grounded 3D models to reconstruct the human body, infer the mechanics of movement, and quantify changes in physical function from video.
+  - title: Whole-Body Human Recognition
     url: /research/person-centric-video/
-    text: Persistently understanding who a person is, what they do, and how they change across long, multi-camera, real-world video.
-    tags: [video Re-ID, temporal reasoning, aerial-ground, anomaly discovery]
-  - title: Trustworthy Biometrics and Digital Identity
+    text: We investigate how facial appearance, body shape, and gait enable reliable recognition across changes in viewpoint, distance, clothing, and time.
+  - title: Digital Identity and Media Authenticity
     url: /research/biometrics-digital-identity/
-    text: Creating, recognizing, and protecting human identity in a world increasingly populated by synthetic people, avatars, and AI-generated media.
-    tags: [face / body / gait, deepfake detection, synthetic identity, open-set]
-  - title: Generative and Multimodal AI for the Physical World
-    url: /research/generative-multimodal-ai/
-    text: Geometry-consistent, physically plausible, and controllable generation and multimodal reasoning over 3D, video, and language.
-    tags: [3D generation, VLMs, simulation, domain generalization]
+    text: We study how to create distinct identities for digital humans and AI agents, detect manipulated media, and establish the provenance of human motion.
 
 impact:
   - title: AI for Health and Human Performance
     url: /research/ai-health-human-performance/
-    text: Interpretable, video-based digital biomarkers that quantify how a person moves, changes over time, and responds to intervention.
+    text: Video-based assessment of movement and physical function for clinical monitoring, rehabilitation, and performance coaching.
   - title: AI for Education and Scientific Learning
     url: /research/ai-education-scientific-learning/
-    text: Multimodal AI that reasons about student thinking, instructional practice, and the evidence educators use to make decisions.
+    text: Multimodal AI to interpret student reasoning, analyze classroom interactions, and support teaching and assessment.
+
+# Side menu of the research topic pages.
+topics:
+  - title: Physical Human Intelligence
+    url: /research/physical-human-intelligence/
+  - title: Understanding People in Long, Real-World Video
+    url: /research/person-centric-video/
+  - title: Trustworthy Biometrics and Digital Identity
+    url: /research/biometrics-digital-identity/
+  - title: Generative and Multimodal AI for the Physical World
+    url: /research/generative-multimodal-ai/
+  - title: AI for Health and Human Performance
+    url: /research/ai-health-human-performance/
+  - title: AI for Education and Scientific Learning
+    url: /research/ai-education-scientific-learning/
 
 # Left column, below the profile. HTML is allowed in items.
 sidebar:
