@@ -176,6 +176,20 @@ footer.sticky-bottom {
   h3 { color: var(--home-link); font-size: 1.06rem; line-height: 1.3; }
 }
 .home .home-subhead { margin-top: 24px; font-size: 1.25rem; line-height: 1.2; + .home-grid { margin-top: 12px; } }
+// Lab logo, to the right of the headline; above it on phones
+.home-lab-logo {
+  display: block;
+  width: 135px;
+  margin-bottom: 14px;
+  img { display: block; width: 100%; height: auto; }
+  .on-dark { display: none; }
+  @media (min-width: 600px) { float: right; margin: 0 0 12px 24px; }
+}
+html[data-theme="dark"] .home-lab-logo {
+  .on-light { display: none; }
+  .on-dark { display: block; }
+}
+
 .home .home-more-link { display: inline-block; margin-top: 18px; font-weight: 600; }
 
 .home-head {
