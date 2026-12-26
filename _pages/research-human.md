@@ -66,20 +66,26 @@ open_questions:
 
 <h2>Community</h2>
 <div class="research">
-    <div class="workshop">
-      <div class="workshop-title"><a href="https://physhuman.github.io/" target="_blank">1st PhysHuman Workshop @ CVPR 2026 &mdash; Physically Grounded Human Perception and Modeling</a></div>
-      <div class="workshop-meta">Denver, CO &middot; June 4, 2026 &middot; Co-organized by Feng Liu</div>
-      <p>Vision and generative models can reconstruct and synthesize humans with high visual fidelity,
-      but rarely model how bodies move under real-world physical constraints. This workshop brings
-      together computer vision, biomechanics, simulation, and XR researchers to make physical
-      quantities &mdash; ground reaction forces, center-of-mass dynamics, joint torques, and
-      contact/friction states &mdash; first-class targets for learning from video, IMU, and
-      multimodal data, and to benchmark the physical plausibility of human perception, modeling, and
-      generation. These physically grounded representations are increasingly central to
-      <b>embodied AI</b> and <b>humanoid robotics</b>, where agents must perceive, imitate, and act
-      with human-like contact and force.</p>
-      <p class="workshop-keynotes">Keynotes: Jiajun Wu (Stanford) &middot; Xin Li (Texas A&amp;M)
-      &middot; Christian Theobalt (MPI for Informatics) &middot; Ehsan Adeli (Stanford) &middot;
-      Dima Damen (Bristol &amp; Google DeepMind).</p>
+    <div class="workshop with-figure">
+      <figure>
+        <a href="https://physhuman.org/" target="_blank" rel="noopener"><img src="{{ '/assets/img/research/physhuman-2027.webp' | relative_url }}" alt="Side view of a figure lifting a 15 kg box. Arrows show the weight of the box and the ground reaction force of 834 N; labels give a hip moment of 190 N·m and a trunk lean of 42 degrees." width="810" height="942" loading="lazy"></a>
+        <figcaption>Simplified model from the workshop site. Change the load there and see how posture, ground force, and hip moment respond.</figcaption>
+      </figure>
+      <div>
+        <div class="workshop-title"><a href="https://physhuman.org/" target="_blank" rel="noopener">2nd PhysHuman Workshop @ CVPR 2027 &mdash; Physically Grounded Human Understanding in the Age of Embodied and Agentic AI</a></div>
+        <div class="workshop-meta">Seattle &middot; June 20 or 21, 2027 &middot; Lead organizers: Feng Liu, Youngjoong Kwon, Cheng Zhang, Chaitanya Patel</div>
+        <p>People adapt their contact, balance, and effort to what they handle, but video shows only the
+        visible motion. The second edition extends physical human perception and modeling to
+        human-to-robot learning, human-centered world models, and agentic reasoning. It asks what
+        physical knowledge we can extract from human behavior, what must stay valid when that behavior
+        is transferred to another body, and how an agent can detect that its physical explanation or plan is wrong.</p>
+        <p><b>Invited speakers:</b> Angjoo Kanazawa (UC Berkeley) &middot; Hanbyul Joo (Seoul National University)
+        &middot; Umar Iqbal (NVIDIA) &middot; Georgios Pavlakos (UT Austin)</p>
+        <p><b><a href="https://physhuman.org/#cfp" target="_blank" rel="noopener">Call for papers</a>:</b> submissions open January 15, 2027.
+        Full papers (8 pages, archival) are due March 1; short papers (4 pages, non-archival) are due April 12.</p>
+        <p class="workshop-keynotes"><a href="https://physhuman.org/2026/" target="_blank" rel="noopener">1st PhysHuman Workshop @ CVPR 2026</a>
+        &middot; Denver, June 4, 2026 &middot; 20 accepted papers &middot; Keynotes: Jiajun Wu, Xin Li,
+        Christian Theobalt, Ehsan Adeli, Dima Damen</p>
+      </div>
     </div>
 </div>

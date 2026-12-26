@@ -67,11 +67,11 @@ importance: 4
     <h2>Workshop Organization</h2>
     <ul class="works two-col">
       <li>
-        <span class="work-title"><a href="https://physhuman.github.io/" target="_blank">PhysHuman</a> Workshop @ CVPR 2027</span>
-        <span class="work-venue">Physically Grounded Human Perception and Modeling</span>
+        <span class="work-title"><a href="https://physhuman.org/" target="_blank">PhysHuman</a> Workshop @ CVPR 2027</span>
+        <span class="work-venue">Physically Grounded Human Understanding in the Age of Embodied and Agentic AI</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://physhuman.github.io/" target="_blank">PhysHuman</a> Workshop @ CVPR 2026</span>
+        <span class="work-title"><a href="https://physhuman.org/2026/" target="_blank">PhysHuman</a> Workshop @ CVPR 2026</span>
         <span class="work-venue">Physically Grounded Human Perception and Modeling</span>
       </li>
       <li>
