@@ -5,46 +5,33 @@ title: Generative AI for the Physical World
 description: "Generative models for crystal structures, 3D shapes, and controllable faces, and the question of whether generated parts fit together and move as intended."
 nav: false
 topics: true
+v2: true
 wide: true
 importance: 93
 papers: generative
 
 
-question: Can AI generate things that not only look right, but also hold together, fit together, and work?
-finding: "Crystal structures are a strict test for a generative model, because each prediction can be compared with a known structure. OrgFlow recovers far more reference structures than an earlier method adapted to the same data. Most are still missed, which shows how much room remains."
-hero:
+question: How can generative models account for geometric and physical constraints?
+finding: "A molecular graph specifies which atoms are bonded. The same molecule can form different crystal structures. OrgFlow predicts how molecules arrange in a periodic lattice from a molecular graph."
+overlay:
   image: crystals.webp
   width: 1800
   height: 600
-  alt: "Three molecules drawn as connected atoms. Predicted structures in green lie almost on top of the true structures in gray."
-  caption: "Three OrgFlow predictions drawn over their reference structures (arXiv preprint, 2026). The rings line up closely. The side groups, where green and gray separate, are harder to predict."
-  key:
-    - {name: Predicted, color: "#5fcf80", text: "Structure generated from the molecular graph"}
-    - {name: Reference, color: "#8a8a8a", text: "Known structure of the same crystal"}
-
-vision: We build generative models that take structure seriously. Our long-term goal is generative AI whose results can be tested and used in the physical world, not only viewed.
+  alt: "Three molecules drawn as connected atoms. Predicted structures in green lie almost on top of the reference structures in gray."
+  caption: "Three OrgFlow predictions (green) drawn over their reference structures (gray). The rings line up closely. The side groups, where green and gray separate, are harder to predict (arXiv preprint, 2026)."
 
 themes:
-  - title: Generative AI for Science
+  - title: Organic Crystal Structure Generation
     status: Preprint
-    question: How will an organic molecule pack into a crystal?
-    text: "Packing affects how pharmaceuticals and functional materials behave. OrgFlow starts from the molecular graph, respects the symmetry of crystals, and uses a loss that keeps bond lengths realistic."
-    result:
-      text: "Across the full dataset, OrgFlow matched 10.7% of reference structures under the study's matching criterion, compared with 0.4% for FlowMM."
-      table:
-        title: Reference structures matched
-        head: [Test set, FlowMM, OrgFlow]
-        rows:
-          - [Full dataset, "0.4%", "10.7%"]
-          - [Drug-like molecules, "0.1%", "21.94%"]
-          - [Small molecules, "0.43%", "17%"]
-      note: "FlowMM was designed for inorganic crystals and was retrained here on organic ones. A match means that a prediction agrees with a known structure within set tolerances. No predicted crystal was tested in a laboratory."
+    alias: [generative-ai-for-science]
+    text: "Packing affects the properties of pharmaceuticals and functional materials. OrgFlow is a flow-matching model that respects the symmetry of crystals and uses a loss that keeps bond lengths realistic."
+    custom: [fig-packing.html, chart-orgflow.html]
     source: OrgFlow
     links:
       - {name: Paper, url: "https://arxiv.org/abs/2602.20195"}
   - title: 3D Shape and Geometry
     question: How much 3D structure can a model learn from 2D images alone?
-    text: "An image generator can supply many views of an object. We train a 3D model on those views, and an uncertainty module marks the image regions that should not be trusted. TIGER takes a more direct route. It is a diffusion model that generates 3D point clouds, with a denoising network that changes over time."
+    text: "An image generator can supply many views of an object. We train a 3D model on those views, and an uncertainty module marks the image regions that should not be trusted. TIGER instead generates 3D point clouds directly, using a diffusion model whose denoising network changes over time."
     figure:
       image: photo-to-shape.webp
       width: 1012

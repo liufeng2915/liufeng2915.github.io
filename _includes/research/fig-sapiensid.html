@@ -1,0 +1,46 @@
+{% comment %} SapiensID 2.0, Fig. 1, recomposed; chart from its Table 1 (CCPG). {% endcomment %}
+<div class="models">
+  <div class="model">
+    <h3>SapiensID <span>CVPR 2025</span></h3>
+    <p>A single model learns to recognize people from faces and whole-body images across changes in pose and image scale.</p>
+    <p class="links"><a href="https://arxiv.org/abs/2504.04708" target="_blank" rel="noopener" aria-label="SapiensID: Paper">Paper</a><a href="https://github.com/mk-minchul/sapiensid" target="_blank" rel="noopener" aria-label="SapiensID: Code">Code</a><a class="zoom" href="{{ '/assets/img/research/sapiensid-original.webp' | relative_url }}" aria-label="SapiensID: View original figure">View original figure</a></p>
+  </div>
+  <div class="model next">
+    <h3>SapiensID 2.0 <span>NeurIPS 2026</span></h3>
+    <p>Semantic supervision helps the model distinguish identity from clothing cues. Temporal modeling extends recognition to gait.</p>
+    <p class="links"><a href="https://arxiv.org/abs/2608.10497" target="_blank" rel="noopener" aria-label="SapiensID 2.0: Paper">Paper</a></p>
+  </div>
+</div>
+<figure class="feature">
+  <div class="plate light cases">
+    <div class="case">
+      <div class="photos faces"><img src="{{ '/assets/img/research/sid2-face-1.webp' | relative_url }}" alt="Portrait of a woman with short dark hair." width="169" height="173" ><img src="{{ '/assets/img/research/sid2-face-2.webp' | relative_url }}" alt="Portrait of a man with short dark hair." width="169" height="173" ></div>
+      <h4>Two different faces</h4>
+      <dl><div><dt>SapiensID</dt><dd>High similarity</dd></div><div class="now"><dt>SapiensID 2.0</dt><dd>Low similarity</dd></div></dl>
+    </div>
+    <div class="case">
+      <div class="photos"><img src="{{ '/assets/img/research/sid2-body-1.webp' | relative_url }}" alt="A man in an olive jacket in a station." width="169" height="337" ><img src="{{ '/assets/img/research/sid2-body-2.webp' | relative_url }}" alt="A woman in an olive jacket in a street market." width="169" height="337" ></div>
+      <h4>Similar clothing</h4>
+      <dl><div><dt>SapiensID</dt><dd>High similarity</dd></div><div class="now"><dt>SapiensID 2.0</dt><dd>Low similarity</dd></div></dl>
+    </div>
+    <div class="case">
+      <div class="photos" role="img" aria-label="Three video frames of a person walking, seen from behind."><img src="{{ '/assets/img/research/sid2-gait-1.webp' | relative_url }}" alt="" width="153" height="319" ><img src="{{ '/assets/img/research/sid2-gait-2.webp' | relative_url }}" alt="" width="147" height="319" ><img src="{{ '/assets/img/research/sid2-gait-3.webp' | relative_url }}" alt="" width="147" height="319" ></div>
+      <h4>Gait across video frames</h4>
+      <dl><div><dt>SapiensID</dt><dd>Averages the frames</dd></div><div class="now"><dt>SapiensID 2.0</dt><dd>Models the motion between them</dd></div></dl>
+    </div>
+  </div>
+  <figcaption>The first two examples show how appearance can lead to false matches. The third shows how SapiensID 2.0 uses motion across video frames for gait recognition. Illustrative examples, adapted from Figure 1 of <a href="https://arxiv.org/abs/2608.10497" target="_blank" rel="noopener">SapiensID 2.0</a>. <a class="zoom" href="{{ '/assets/img/research/sapiensid2-original.webp' | relative_url }}" data-title="SapiensID 2.0">View original figure</a></figcaption>
+</figure>
+<div class="finding-row">
+  <div>
+    <h3>Gait recognition when clothing changes</h3>
+    <p>SapiensID 2.0 was trained on web images and tested on the CCPG gait benchmark without further training. Rank-1 accuracy rose in all four settings, most when the full outfit changed.</p>
+    <p class="fine">On CCVID, a video benchmark, the clothing-change result was mixed. Mean average precision rose from 72.2% to 78.0%, while Rank-1 accuracy stayed at about 88.7%.</p>
+  </div>
+  <div class="chart">
+    <p class="chart-title">Rank-1 accuracy on CCPG, by what changed (%)</p>
+    <p class="legend"><span class="a">SapiensID</span><span class="b">SapiensID 2.0</span></p>
+    <dl class="dumbbell"><div><dt>Full outfit</dt><dd style="--a: 33.9; --b: 60.8"><i class="span"></i><i class="dot a"></i><i class="dot b"></i><span class="va">33.9</span><span class="vb">60.8</span></dd></div><div><dt>Top only</dt><dd style="--a: 45.0; --b: 60.8"><i class="span"></i><i class="dot a"></i><i class="dot b"></i><span class="va">45.0</span><span class="vb">60.8</span></dd></div><div><dt>Trousers only</dt><dd style="--a: 75.2; --b: 86.4"><i class="span"></i><i class="dot a"></i><i class="dot b"></i><span class="va">75.2</span><span class="vb">86.4</span></dd></div><div class="tight"><dt>Bag only</dt><dd style="--a: 90.2; --b: 91.6"><i class="span"></i><i class="dot a"></i><i class="dot b"></i><span class="va">90.2</span><span class="vb">91.6</span></dd></div></dl>
+    <p class="axis"><span>0</span><span>50</span><span>100</span></p>
+  </div>
+</div>

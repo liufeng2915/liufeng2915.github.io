@@ -1,0 +1,20 @@
+{% comment %} OrgFlow, Table 1 (arXiv 2602.20195). Axis runs from 0 to 25%. {% endcomment %}
+<div class="finding-row">
+  <div>
+    <h3>More predictions match experiment</h3>
+    <p>Across the full dataset, 10.7% of OrgFlow predictions matched the experimental structure, compared with 0.4% for FlowMM.</p>
+    <p class="fine">A match means that the predicted lattice and atomic positions agree with the known structure within fixed tolerances (pymatgen StructureMatcher). Small and smallest molecules have fewer than 24 and 18 non-hydrogen atoms. FlowMM was designed for inorganic crystals and was retrained here on the same organic data. A match does not show that a crystal is stable or can be made. No prediction was tested in a laboratory.</p>
+  </div>
+  <div class="chart">
+    <p class="chart-title">Predictions that match experiment (%)</p>
+    <p class="legend bars-legend"><span class="a">FlowMM</span><span class="b">OrgFlow</span></p>
+    <dl class="twobars"><div class=first><dt>Full dataset</dt><dd><span class="t a" style="--v: 1.60%"><i></i>0.4</span><span class="t b" style="--v: 42.80%"><i></i>10.7</span></dd></div><div><dt>Drug-like</dt><dd><span class="t a" style="--v: 0.40%"><i></i>0.1</span><span class="t b" style="--v: 87.76%"><i></i>21.9</span></dd></div><div><dt>Not drug-like</dt><dd><span class="t a" style="--v: 0.60%"><i></i>0.15</span><span class="t b" style="--v: 61.72%"><i></i>15.4</span></dd></div><div><dt>Small molecules</dt><dd><span class="t a" style="--v: 1.72%"><i></i>0.43</span><span class="t b" style="--v: 68.00%"><i></i>17.0</span></dd></div><div><dt>Smallest molecules</dt><dd><span class="t a" style="--v: 2.00%"><i></i>0.5</span><span class="t b" style="--v: 98.20%"><i></i>24.6</span></dd></div></dl>
+  </div>
+</div>
+<details class="more-work">
+  <summary>Inspect predicted and reference structures</summary>
+  <figure>
+    {% include research_visual.html item=page.overlay %}
+    <figcaption>{{ page.overlay.caption }}</figcaption>
+  </figure>
+</details>

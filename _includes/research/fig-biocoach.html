@@ -1,0 +1,24 @@
+{% comment %} BioCoach, Fig. 1, recomposed. Quotations are verbatim from the figure. {% endcomment %}
+<figure class="feature" id="biocoach">
+  <h3>BioCoach <span>Exercise Feedback</span></h3>
+  <div class="plate light biocoach">
+    <div class="strip" role="img" aria-label="Four moments of a jumping jack over 30 seconds. Beside each video frame is the 3D skeleton estimated from it."><div class="frame"><img src="{{ '/assets/img/research/biocoach-video-1.webp' | relative_url }}" alt="" width="113" height="200" loading="lazy"><img src="{{ '/assets/img/research/biocoach-skeleton-1.webp' | relative_url }}" alt="" width="116" height="206" loading="lazy"></div><div class="frame"><img src="{{ '/assets/img/research/biocoach-video-2.webp' | relative_url }}" alt="" width="113" height="200" loading="lazy"><img src="{{ '/assets/img/research/biocoach-skeleton-2.webp' | relative_url }}" alt="" width="116" height="206" loading="lazy"></div><div class="frame"><img src="{{ '/assets/img/research/biocoach-video-3.webp' | relative_url }}" alt="" width="113" height="200" loading="lazy"><img src="{{ '/assets/img/research/biocoach-skeleton-3.webp' | relative_url }}" alt="" width="116" height="206" loading="lazy"></div><div class="frame"><img src="{{ '/assets/img/research/biocoach-video-4.webp' | relative_url }}" alt="" width="113" height="200" loading="lazy"><img src="{{ '/assets/img/research/biocoach-skeleton-4.webp' | relative_url }}" alt="" width="116" height="206" loading="lazy"></div></div>
+    <p class="time"><span>0 s</span><span>30 s</span></p>
+    <div class="lanes">
+      <div class="lane">
+        <p class="lane-name">Video alone <span>Existing vision–language models</span></p>
+        <ol><li>Looking good</li><li>Pay attention to the range of motion in your arms</li><li>Move your arms and legs together</li><li>Pay attention to the range of motion in your arms</li></ol>
+      </div>
+      <div class="lane ours">
+        <p class="lane-name">Video and joint motion <span>BioCoach</span></p>
+        <ol><li>Land softly; keep knees tracking toe; arms overhead &gt; 160 degree</li><li>Raise arms to at least 160–170° shoulder flexion; keep elbows &lt; 15° bend</li><li>Maintain hip–knee–ankle alignment within 5° during landing</li><li>Left–right arm elevation mismatch &gt; 15°, synchronize shoulder flexion</li></ol>
+      </div>
+    </div>
+  </div>
+  <figcaption>For the same jumping jack, BioCoach uses joint motion to give feedback on arm elevation and coordination. The upper row shows feedback from vision–language models using video alone. Comments run in time order and are quoted from Figure 1 of <a href="https://arxiv.org/abs/2603.26938" target="_blank" rel="noopener">BioCoach</a>, CVPR 2026. <a class="zoom" href="{{ '/assets/img/research/biocoach-original.webp' | relative_url }}">View original figure</a></figcaption>
+  <p class="links"><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener" aria-label="BioCoach: Project">Project</a><a href="https://arxiv.org/abs/2603.26938" target="_blank" rel="noopener" aria-label="BioCoach: Paper">Paper</a><a href="https://github.com/VILab-Drexel/BioCoach" target="_blank" rel="noopener" aria-label="BioCoach: Code">Code</a></p>
+  <details class="more-work">
+    <summary>Watch a coaching example</summary>
+    <div class="clip">{% include research_visual.html item=page.clip %}<p class="fine">{{ page.clip.caption }}</p></div>
+  </details>
+</figure>

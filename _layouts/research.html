@@ -13,7 +13,7 @@ layout: default
     <h2>Research Directions</h2>
     <div class="overview-grid">
       {% for d in r.directions %}
-      <article>
+      <article{% if d.still %} class="still"{% endif %}>
         <h3><a href="{{ d.url | relative_url }}">{{ d.title }}</a></h3>
         <figure>
           {% if forloop.index < 3 %}{% include research_visual.html item=d href=d.url eager=true %}{% else %}{% include research_visual.html item=d href=d.url %}{% endif %}

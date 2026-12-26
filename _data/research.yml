@@ -2,7 +2,7 @@
 # Images and videos are in assets/img/research/. Add `video:` next to `image:`
 # for a looping clip; the image is then its poster. List public work only.
 
-intro: A change in gait can complicate recognition, and it can reveal a change in physical function. We study which details a visual model must preserve for the task at hand. We also test what happens when AI uses those models to generate 3D structures or guide a robot's actions.
+intro: What should a visual model preserve, and what can it ignore? A change in gait may help clinicians assess physical function even as a recognition system needs to identify the same person. In crystal generation and robotic manipulation, we study how spatial relationships constrain molecular packing and grasping.
 
 directions:
   - title: 3D Human Modeling and Measurement
@@ -20,33 +20,34 @@ directions:
 
   - title: Human Recognition and Digital Identity
     question: Which cues still identify someone when their appearance changes?
-    text: We combine face, body shape, and gait for recognition across cameras and distances. We also study how to assign synthetic identities that remain distinct from enrolled people.
+    text: We develop foundation models that recognize people from faces, whole-body images, and gait across cameras and distances. We also study how to assign synthetic identities that remain distinct from enrolled people.
     url: /research/biometrics-digital-identity/
     image: recognition.webp
     alt: "Photo grid: a person from eight angles, frames of a person walking, and outdoor views from 100 meters to 1000 meters and from a drone."
     caption: "Views from close range to 1,000 m and from the air (IARPA BRIAR data, FarSight 2.0)."
     projects:
-      - {name: FarSight 2.0, url: "https://arxiv.org/abs/2505.04616"}
       - {name: SapiensID, url: "https://arxiv.org/abs/2504.04708"}
-      - {name: IDSelect, url: "https://vilab-group.com/project/idselect/"}
+      - {name: SapiensID 2.0, url: "https://arxiv.org/abs/2608.10497"}
+      - {name: FarSight 2.0, url: "https://arxiv.org/abs/2505.04616"}
       - {name: BIP, url: "https://vilab-group.com/project/bip/"}
 
   - title: Generative AI for the Physical World
     question: What makes a generated 3D structure physically plausible?
-    text: We study how geometry and domain constraints shape generated objects and molecular structures. A next question is whether generated parts fit and move as intended.
+    text: We develop generative models for 3D structures, from the arrangement of molecules in organic crystals to the geometry of objects.
     url: /research/generative-multimodal-ai/
-    image: generation.webp
-    alt: Ten colored 3D point clouds of everyday objects, including headphones, vases, a lamp, and a stool.
-    caption: "3D shapes from TIGER, a diffusion model for point clouds (CVPR 2024)."
+    image: crystal.webp
+    alt: "Aspirin molecules repeat in every direction around one unit cell, drawn as a slanted gold box. Carbon atoms are blue, oxygen atoms are orange, and hydrogen atoms are white."
+    caption: 'Aspirin form II · Experimental reference structure, <a href="https://www.crystallography.net/cod/2104857.html" target="_blank" rel="noopener">COD 2104857</a>.'
     projects:
+      - {name: OrgFlow, url: "https://arxiv.org/abs/2602.20195"}
       - {name: TIGER, url: "https://openaccess.thecvf.com/content/CVPR2024/papers/Ren_TIGER_Time-Varying_Denoising_Model_for_3D_Point_Cloud_Generation_with_CVPR_2024_paper.pdf"}
       - {name: DCFace, url: "https://arxiv.org/abs/2304.07060"}
-      - {name: OrgFlow, url: "https://arxiv.org/abs/2602.20195"}
 
   - title: Multimodal and Embodied AI
     question: When an agent fails, did it misread the scene or choose the wrong action?
     text: We connect visual observations and instructions to planning. We test these ideas in navigation and study how surface geometry guides robotic manipulation.
     url: /research/multimodal-embodied-ai/
+    still: true # no hover effects
     image: robot-grasp.webp
     alt: "Four photos of a robot arm: approaching two tomatoes, grasping one, carrying it, and releasing it upright in a holder."
     caption: "A robot finds, grasps, carries, and places a tomato upright (ROG-Grasp, CASE 2026)."
