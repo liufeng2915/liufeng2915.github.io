@@ -96,39 +96,41 @@
     h1 { margin-bottom: 14px; font-size: 2.25rem; line-height: 1.1; }
     p { max-width: 860px; font-size: 1.19rem; line-height: 1.6; }
   }
-  .direction {
-    display: grid;
-    gap: 22px 52px;
-    padding: 56px 0;
+  .overview-section {
+    padding: 40px 0 56px;
     border-top: 1px solid var(--home-line);
     h2 { font-size: 1.75rem; line-height: 1.2; }
-    .question { margin: 10px 0 14px; color: var(--home-ink); font-size: 1.25rem; font-style: italic; line-height: 1.45; }
+    h3 { margin: 18px 0 8px; font-size: 1.38rem; line-height: 1.3; }
+    .question { margin-bottom: 12px; color: var(--home-ink); font-size: 1.12rem; font-style: italic; line-height: 1.45; }
     .projects {
       display: flex;
       flex-wrap: wrap;
       gap: 2px 18px;
-      margin: 18px 0 14px;
+      margin-top: 16px;
       font-size: 1rem;
       span { flex: 0 0 100%; color: var(--home-ink); font-weight: 600; }
     }
-    @media (min-width: 860px) {
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      align-items: center;
-    }
+    .topics { margin-top: 12px; color: var(--home-ink); font-size: 0.94rem; font-weight: 600; }
+    .more { margin-top: 12px; }
   }
-
-  .impact {
-    padding: 56px 0;
-    border-top: 1px solid var(--home-line);
-    h2 { font-size: 1.75rem; line-height: 1.2; }
-    h3 { margin: 16px 0 8px; font-size: 1.31rem; line-height: 1.3; }
-    .topics { margin: 12px 0 10px; color: var(--home-ink); font-size: 0.94rem; font-weight: 600; }
-  }
-  .impact-grid {
+  // Two per row; the parts of neighboring cards line up
+  .overview-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
-    gap: 40px 52px;
+    gap: 52px;
     margin-top: 24px;
+    @media (min-width: 760px) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      row-gap: 0;
+      article {
+        display: grid;
+        grid-row: span 6;
+        grid-template-rows: subgrid;
+        align-content: start;
+        justify-items: start;
+        figure { width: 100%; }
+        &:nth-child(n + 3) { margin-top: 56px; }
+      }
+    }
   }
 
   .overview-end {
@@ -193,6 +195,15 @@
     .main h3 { margin-top: 18px; }
     .project-line { margin-top: 4px; color: var(--home-ink); }
     .project-line span { display: block; color: var(--home-muted); font-size: 0.94rem; }
+  }
+  .applies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 18px 0 0;
+    padding: 0;
+    list-style: none;
+    li { padding: 4px 12px; border: 1px solid var(--home-line); border-radius: 3px; background: var(--home-chip); color: var(--home-ink); font-size: 0.94rem; }
   }
   .open-questions {
     max-width: 760px;

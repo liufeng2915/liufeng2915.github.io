@@ -68,6 +68,13 @@ layout: sub
     {% for q in page.open_questions %}<li>{{ q }}</li>{% endfor %}
   </ol>
 
+  {% if page.applies %}
+  <h2>Where It Applies</h2>
+  <ul class="applies">
+    {% for a in page.applies %}<li>{{ a }}</li>{% endfor %}
+  </ul>
+  {% endif %}
+
   <h2>Selected Publications</h2>
   {% bibliography -f papers -T bib_home -q @*[research~={{page.papers}}]* %}
   <p class="all-papers"><a class="more" href="{{ '/publications/' | relative_url }}">All publications &rarr;</a></p>

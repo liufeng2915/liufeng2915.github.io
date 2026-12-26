@@ -60,13 +60,13 @@ impact:
     text: We develop video-based methods to quantify human movement, assess physical function, and monitor changes over time. Our research supports clinical assessment, rehabilitation, and personalized performance coaching.
     topics: [Clinical Gait Assessment, Rehabilitation, Human Performance]
     url: /research/ai-health-human-performance/
-    image: health.webp
-    alt: A clinic room with a long walking mat on the floor and treadmills behind it.
-    caption: "Gait recording setup in an outpatient clinic (BioGait-VLM)."
+    image: gait-analysis.webp
+    alt: A 3D body model with a visible skeleton walks along a mat in a clinic, in place of the recorded person.
+    caption: "A 3D body model fitted to a walking video in an outpatient clinic (BioGait-VLM, MICCAI 2026)."
   - title: AI for Education and Scientific Learning
     text: We investigate how multimodal AI can help educators understand student thinking through drawings, classroom interactions, and other learning artifacts. Our goal is to develop tools that support assessment, feedback, and instructional decision-making.
     topics: [Student Reasoning, Classroom Understanding, AI-Assisted Assessment]
     url: /research/ai-education-scientific-learning/
     image: education.webp
     alt: Twelve colorful science drawings of circuits, habitats, cells, photosynthesis, forces, and the carbon cycle.
-    caption: "Simulated student science drawings (DrawSim-PD)."
+    caption: "Simulated student science drawings (DrawSim-PD, AIED 2026)."
