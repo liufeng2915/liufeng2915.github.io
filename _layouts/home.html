@@ -66,7 +66,7 @@ layout: default
 
     <section>
       <div class="home-head"><h2>Selected publications</h2><a href="{{ home.publications_url }}" target="_blank" rel="noopener">Complete list</a></div>
-      {% for y in (2015..2040) reversed %}
+      {% for y in (home.publications_from..2040) reversed %}
       {% capture entries %}{% bibliography -f papers -T bib_home -q @*[selected=true && year={{y}}]* %}{% endcapture %}
       {% if entries contains "<li" %}
       <h3 class="home-year">{{ y }}</h3>
