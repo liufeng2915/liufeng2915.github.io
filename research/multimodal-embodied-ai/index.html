@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
   <head>
     <meta charset="utf-8">
@@ -14,17 +14,51 @@
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 <link rel="dns-prefetch" href="https://unpkg.com">
 
-<title>
+<title>Multimodal and Embodied AI | Feng Liu</title>
+<meta name="description" content="Vision-language models and agents that see, plan, and act: language-guided visual navigation, planning when objects are hidden, and robotic grasping guided by surface geometry.">
+<meta name="author" content="Feng Liu">
+<link rel="canonical" href="https://liufeng2915.github.io/research/multimodal-embodied-ai/">
 
-  Feng Liu
+<!-- Open Graph and Twitter Card -->
+<meta property="og:site_name" content="Feng Liu">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Multimodal and Embodied AI | Feng Liu">
+<meta property="og:description" content="Vision-language models and agents that see, plan, and act: language-guided visual navigation, planning when objects are hidden, and robotic grasping guided by surface geometry.">
+<meta property="og:url" content="https://liufeng2915.github.io/research/multimodal-embodied-ai/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://liufeng2915.github.io/assets/img/og/robot.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A robot arm grasps a tomato and places it upright in a holder.">
+<meta name="twitter:card" content="summary_large_image">
 
-
-  | Multimodal and Embodied AI
-
-</title>
-<meta name="description" content="Research on how AI agents see, plan, and act: language-guided navigation, planning when objects are hidden, and robotic grasping guided by surface geometry.">
-
-<!-- Open Graph -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://liufeng2915.github.io/research/multimodal-embodied-ai/#webpage",
+      "url": "https://liufeng2915.github.io/research/multimodal-embodied-ai/",
+      "name": "Multimodal and Embodied AI | Feng Liu",
+      "description": "Vision-language models and agents that see, plan, and act: language-guided visual navigation, planning when objects are hidden, and robotic grasping guided by surface geometry.",
+      "inLanguage": "en",
+      "isPartOf": {"@type": "WebSite", "@id": "https://liufeng2915.github.io/#website", "url": "https://liufeng2915.github.io/", "name": "Feng Liu"},
+      "author": {"@type": "Person", "@id": "https://liufeng2915.github.io/#person", "name": "Feng Liu", "url": "https://liufeng2915.github.io/"},
+      "breadcrumb": {"@id": "https://liufeng2915.github.io/research/multimodal-embodied-ai/#breadcrumb"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://liufeng2915.github.io/research/multimodal-embodied-ai/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Feng Liu", "item": "https://liufeng2915.github.io/"},
+        {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://liufeng2915.github.io/research/"},
+        {"@type": "ListItem", "position": 3, "name": "Multimodal and Embodied AI", "item": "https://liufeng2915.github.io/research/multimodal-embodied-ai/"}
+      ]
+    }
+  ]
+}
+</script>
 
 
 <!-- Bootstrap & MDB -->
@@ -36,19 +70,14 @@
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog==" crossorigin="anonymous"></noscript>
 <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.0/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" integrity="sha512-W4yqoT1+8NLkinBLBZko+dFB2ZbHsYLDdr50VElllRcNt2Q4/GSs6u71UHKxB7S6JEMCp5Ve4xjh3eGQl/HRvg==" crossorigin="anonymous">
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.0/css/academicons.min.css" integrity="sha512-W4yqoT1+8NLkinBLBZko+dFB2ZbHsYLDdr50VElllRcNt2Q4/GSs6u71UHKxB7S6JEMCp5Ve4xjh3eGQl/HRvg==" crossorigin="anonymous"></noscript>
-<link rel="preload" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"></noscript>
-
-<!-- Code Syntax Highlighting -->
-<!-- <link rel="stylesheet" href="https://combinatronics.io/jwarby/pygments-css/master/github.css" />  -->
-<link rel="stylesheet" href="https://gitcdn.link/repo/jwarby/jekyll-pygments-themes/master/github.css" />
+<link rel="preload" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600&display=swap"></noscript>
 
 <!-- Styles -->
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798298604">
-<link rel="canonical" href="https://liufeng2915.github.io/research/multimodal-embodied-ai/">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798299819">
 
 <!-- Theming-->
 
@@ -85,6 +114,10 @@
         <ul class="navbar-nav ml-auto flex-nowrap">
           
           <!-- Other pages -->
+          
+          
+          
+          
           
           
           
@@ -154,7 +187,7 @@
           
           
           <li class="nav-item ">
-              <a class="nav-link" href="/lab/">
+              <a class="nav-link" href="https://vilab-group.com/">
                 Visual Intelligence Lab
                 
               </a>
@@ -232,6 +265,7 @@
       
     </nav>
     </details>
+    
   </aside>
 
   <div class="home-main">
@@ -439,11 +473,12 @@
 
 
 
+
 <article class="home-pub" id="nguyen2027isolating">
-  <img src="/assets/teaser/thumb/paper_eacl27.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_eacl27.webp" alt="Diagram of colored block stacks seen from two views, comparing three ways to use a vision-language model for planning." width="560" height="229" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">EACL</span>
-    <h4>Isolating Perception for Multi-View Planning under Occlusion-Induced Partial Observability</h4>
+    <h3>Isolating Perception for Multi-View Planning under Occlusion-Induced Partial Observability</h3>
     <p>Kevin Nguyen, Ceyhun Efe Kayan, <strong>Feng Liu</strong>, and Li Zhang</p>
     <p><em>Conference of the European Chapter of the Association for Computational Linguistics</em>, 2027</p>
     <div class="home-pub-links">
@@ -462,11 +497,12 @@
 
 
 
+
 <article class="home-pub" id="dong2026lcvn">
-  <img src="/assets/teaser/thumb/paper_neurips26_lcvn.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_neurips26_lcvn.webp" alt="A navigation instruction, predicted and true camera views along a corridor, and the predicted path plotted against the true path." width="560" height="297" loading="lazy">
   <div class="home-pub-text">
     <span class="venue oral">NeurIPS Oral</span>
-    <h4>Language-Conditioned World Modeling for Visual Navigation</h4>
+    <h3>Language-Conditioned World Modeling for Visual Navigation</h3>
     <p>Yifei Dong*, Fengyi Wu*, Yilong Dai, Lingdong Kong, Guangyu Chen, Yetong Sha, Qiyu Hu, <strong>Feng Liu</strong>, <a href="https://siyuhuang.github.io/" target="_blank" rel="noopener">Siyu Huang</a>, <a href="https://daiqi1989.github.io/" target="_blank" rel="noopener">Qi Dai</a>, and <a href="https://faculty.washington.edu/zhiqics/" target="_blank" rel="noopener">Zhi-Qi Cheng</a></p>
     <p><em>Advances in Neural Information Processing Systems</em>, 2026</p>
     <div class="home-pub-links">
@@ -485,11 +521,12 @@
 
 
 
+
 <article class="home-pub" id="ji2026biocoach">
-  <img src="/assets/teaser/thumb/biocoach.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/biocoach.webp" alt="BioCoach logo: a person in a jumping-jack pose inside a triangle that links an eye, a speech bubble, and a knee joint." width="560" height="560" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">CVPR</span>
-    <h4>From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching</h4>
+    <h3>From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching</h3>
     <p><a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji</a>, <a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://shngjz.github.io/" target="_blank" rel="noopener">Shengjie Zhu</a>, <a href="https://www.egr.msu.edu/~yukong/" target="_blank" rel="noopener">Yu Kong</a>, and <strong>Feng Liu</strong></p>
     <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2026</p>
     <div class="home-pub-links">
@@ -508,11 +545,12 @@
 
 
 
+
 <article class="home-pub" id="hong2026bridge">
-  <img src="/assets/teaser/thumb/paper_cvpr26_bridge.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_cvpr26_bridge.webp" alt="Street scene in which the baseline mislabels a bicycle and Bridge labels it correctly, above the causal graph of each method." width="560" height="507" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">CVPR</span>
-    <h4>Bridge: Basis-Driven Causal Inference Marries VFMs for Domain Generalization</h4>
+    <h3>Bridge: Basis-Driven Causal Inference Marries VFMs for Domain Generalization</h3>
     <p><a href="https://mingbohong.github.io/" target="_blank" rel="noopener">Mingbo Hong</a>, <strong>Feng Liu</strong>, <a href="https://research.utwente.nl/en/persons/caroline-gevaert/" target="_blank" rel="noopener">Caroline Gevaert</a>, <a href="https://people.utwente.nl/george.vosselman" target="_blank" rel="noopener">George Vosselman</a>, and <a href="https://people.utwente.nl/h.cheng-2" target="_blank" rel="noopener">Hao Cheng</a></p>
     <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2026</p>
     <div class="home-pub-links">
@@ -531,11 +569,12 @@
 
 
 
+
 <article class="home-pub" id="an2026roggrasp">
-  <img src="/assets/teaser/thumb/paper_case26.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_case26.webp" alt="ROG-Grasp pipeline: a camera image is used to detect a tomato and estimate its root direction, and waypoints then guide grasping and placement." width="560" height="172" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">CASE</span>
-    <h4>ROG-Grasp: Root-Oriented Geometry for Robotic Grasping and Placement</h4>
+    <h3>ROG-Grasp: Root-Oriented Geometry for Robotic Grasping and Placement</h3>
     <p>Zijian An, Augustus Sroka, Ran Yang, Bill Cai, Satoru Eto, Brian Poon, Kelvin Cai, Shijie Geng, <strong>Feng Liu</strong>, Yiming Feng, and <a href="https://lfzhou917.github.io/" target="_blank" rel="noopener">Lifeng Zhou</a></p>
     <p><em>IEEE International Conference on Automation Science and Engineering</em>, 2026</p>
     <div class="home-pub-links">
@@ -554,11 +593,12 @@
 
 
 
+
 <article class="home-pub" id="he2026vlm">
-  <img src="/assets/teaser/thumb/paper_eccvw26.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_eccvw26.webp" alt="Pipeline: images and an instruction are turned into a formal planning problem, which a solver converts into a plan." width="560" height="221" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">ECCVW Best Paper</span>
-    <h4>Vision Language Models Cannot Plan, but Can They Formalize?</h4>
+    <h3>Vision Language Models Cannot Plan, but Can They Formalize?</h3>
     <p>Muyu He, Yuxi Zheng, Yuchen Liu, Zijian An, Bill Cai, Jiani Huang, <a href="https://lfzhou917.github.io/" target="_blank" rel="noopener">Lifeng Zhou</a>, <strong>Feng Liu</strong>, Ziyang Li, and Li Zhang</p>
     <p><em>European Conference on Computer Vision Workshops</em>, 2026</p>
     <div class="home-pub-links">

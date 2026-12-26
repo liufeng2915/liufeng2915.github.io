@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
   <head>
     <meta charset="utf-8">
@@ -14,17 +14,51 @@
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 <link rel="dns-prefetch" href="https://unpkg.com">
 
-<title>
+<title>Video-Based Gait Analysis and Human Performance | Feng Liu</title>
+<meta name="description" content="Gait assessment from ordinary clinic video with BioGait-VLM, which explains its classification in words, and exercise feedback based on joint motion with BioCoach.">
+<meta name="author" content="Feng Liu">
+<link rel="canonical" href="https://liufeng2915.github.io/research/ai-health-human-performance/">
 
-  Feng Liu
+<!-- Open Graph and Twitter Card -->
+<meta property="og:site_name" content="Feng Liu">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Video-Based Gait Analysis and Human Performance | Feng Liu">
+<meta property="og:description" content="Gait assessment from ordinary clinic video with BioGait-VLM, which explains its classification in words, and exercise feedback based on joint motion with BioCoach.">
+<meta property="og:url" content="https://liufeng2915.github.io/research/ai-health-human-performance/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://liufeng2915.github.io/assets/img/og/gait.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A 3D body model with a visible skeleton walks along a mat in a clinic.">
+<meta name="twitter:card" content="summary_large_image">
 
-
-  | AI for Health and Human Performance
-
-</title>
-<meta name="description" content="Video-based gait assessment that shows its evidence, a pilot study with expert raters, and feedback on exercise, from Feng Liu&#39;s group at Drexel University.">
-
-<!-- Open Graph -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://liufeng2915.github.io/research/ai-health-human-performance/#webpage",
+      "url": "https://liufeng2915.github.io/research/ai-health-human-performance/",
+      "name": "Video-Based Gait Analysis and Human Performance | Feng Liu",
+      "description": "Gait assessment from ordinary clinic video with BioGait-VLM, which explains its classification in words, and exercise feedback based on joint motion with BioCoach.",
+      "inLanguage": "en",
+      "isPartOf": {"@type": "WebSite", "@id": "https://liufeng2915.github.io/#website", "url": "https://liufeng2915.github.io/", "name": "Feng Liu"},
+      "author": {"@type": "Person", "@id": "https://liufeng2915.github.io/#person", "name": "Feng Liu", "url": "https://liufeng2915.github.io/"},
+      "breadcrumb": {"@id": "https://liufeng2915.github.io/research/ai-health-human-performance/#breadcrumb"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://liufeng2915.github.io/research/ai-health-human-performance/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Feng Liu", "item": "https://liufeng2915.github.io/"},
+        {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://liufeng2915.github.io/research/"},
+        {"@type": "ListItem", "position": 3, "name": "AI for Health and Human Performance", "item": "https://liufeng2915.github.io/research/ai-health-human-performance/"}
+      ]
+    }
+  ]
+}
+</script>
 
 
 <!-- Bootstrap & MDB -->
@@ -36,19 +70,14 @@
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog==" crossorigin="anonymous"></noscript>
 <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.0/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" integrity="sha512-W4yqoT1+8NLkinBLBZko+dFB2ZbHsYLDdr50VElllRcNt2Q4/GSs6u71UHKxB7S6JEMCp5Ve4xjh3eGQl/HRvg==" crossorigin="anonymous">
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.0/css/academicons.min.css" integrity="sha512-W4yqoT1+8NLkinBLBZko+dFB2ZbHsYLDdr50VElllRcNt2Q4/GSs6u71UHKxB7S6JEMCp5Ve4xjh3eGQl/HRvg==" crossorigin="anonymous"></noscript>
-<link rel="preload" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"></noscript>
-
-<!-- Code Syntax Highlighting -->
-<!-- <link rel="stylesheet" href="https://combinatronics.io/jwarby/pygments-css/master/github.css" />  -->
-<link rel="stylesheet" href="https://gitcdn.link/repo/jwarby/jekyll-pygments-themes/master/github.css" />
+<link rel="preload" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600&display=swap"></noscript>
 
 <!-- Styles -->
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798298604">
-<link rel="canonical" href="https://liufeng2915.github.io/research/ai-health-human-performance/">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798299819">
 
 <!-- Theming-->
 
@@ -85,6 +114,10 @@
         <ul class="navbar-nav ml-auto flex-nowrap">
           
           <!-- Other pages -->
+          
+          
+          
+          
           
           
           
@@ -154,7 +187,7 @@
           
           
           <li class="nav-item ">
-              <a class="nav-link" href="/lab/">
+              <a class="nav-link" href="https://vilab-group.com/">
                 Visual Intelligence Lab
                 
               </a>
@@ -236,6 +269,7 @@
       
     </nav>
     </details>
+    
   </aside>
 
   <div class="home-main">
@@ -397,11 +431,12 @@
 
 
 
+
 <article class="home-pub" id="chen2026biogait">
-  <img src="/assets/teaser/thumb/biogait.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/biogait.webp" alt="BioGait-VLM logo: a walking figure with a highlighted knee inside a triangle that links an eye, a speech bubble, and a knee joint." width="560" height="560" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">MICCAI</span>
-    <h4>BioGait-VLM: A Tri-Modal Vision-Language-Biomechanics Framework for Interpretable Clinical Gait Assessment</h4>
+    <h3>BioGait-VLM: A Tri-Modal Vision-Language-Biomechanics Framework for Interpretable Clinical Gait Assessment</h3>
     <p><a href="https://www.chenerdong.com/" target="_blank" rel="noopener">Erdong Chen*</a>, <a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji*</a>, <a href="https://neurosurgery.wustl.edu/people/jacob-greenberg-md-ms/" target="_blank" rel="noopener">Jacob K. Greenberg</a>, <a href="https://sites.wustl.edu/greenberglab/people/benjamin-steel-bs/" target="_blank" rel="noopener">Benjamin Steel</a>, Faraz Arkam, <a href="https://datasciences.wustl.edu/people/abigail-lewis/" target="_blank" rel="noopener">Abigail Lewis</a>, <a href="https://sites.wustl.edu/greenberglab/people/pranay-singh/" target="_blank" rel="noopener">Pranay Singh</a>, and <strong>Feng Liu</strong></p>
     <p><em>International Conference on Medical Image Computing and Computer Assisted Intervention</em>, 2026</p>
     <div class="home-pub-links">
@@ -420,11 +455,12 @@
 
 
 
+
 <article class="home-pub" id="ji2026biocoach">
-  <img src="/assets/teaser/thumb/biocoach.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/biocoach.webp" alt="BioCoach logo: a person in a jumping-jack pose inside a triangle that links an eye, a speech bubble, and a knee joint." width="560" height="560" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">CVPR</span>
-    <h4>From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching</h4>
+    <h3>From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching</h3>
     <p><a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji</a>, <a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://shngjz.github.io/" target="_blank" rel="noopener">Shengjie Zhu</a>, <a href="https://www.egr.msu.edu/~yukong/" target="_blank" rel="noopener">Yu Kong</a>, and <strong>Feng Liu</strong></p>
     <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2026</p>
     <div class="home-pub-links">

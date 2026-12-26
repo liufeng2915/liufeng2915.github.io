@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
   <head>
     <meta charset="utf-8">
@@ -14,17 +14,51 @@
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 <link rel="dns-prefetch" href="https://unpkg.com">
 
-<title>
+<title>Human Recognition, Biometrics and Digital Identity | Feng Liu</title>
+<meta name="description" content="Foundation models that recognize people by face, body, and gait, from SapiensID to person re-identification at long range, with work on synthetic identities and altered media.">
+<meta name="author" content="Feng Liu">
+<link rel="canonical" href="https://liufeng2915.github.io/research/biometrics-digital-identity/">
 
-  Feng Liu
+<!-- Open Graph and Twitter Card -->
+<meta property="og:site_name" content="Feng Liu">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Human Recognition, Biometrics and Digital Identity | Feng Liu">
+<meta property="og:description" content="Foundation models that recognize people by face, body, and gait, from SapiensID to person re-identification at long range, with work on synthetic identities and altered media.">
+<meta property="og:url" content="https://liufeng2915.github.io/research/biometrics-digital-identity/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://liufeng2915.github.io/assets/img/og/recognition.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The word SapiensID formed by a mosaic of thousands of small images.">
+<meta name="twitter:card" content="summary_large_image">
 
-
-  | Human Recognition and Digital Identity
-
-</title>
-<meta name="description" content="Research on recognizing people by face, body shape, and gait across distance and clothing, on synthetic identities kept distinct from real people, and on detecting altered media.">
-
-<!-- Open Graph -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://liufeng2915.github.io/research/biometrics-digital-identity/#webpage",
+      "url": "https://liufeng2915.github.io/research/biometrics-digital-identity/",
+      "name": "Human Recognition, Biometrics and Digital Identity | Feng Liu",
+      "description": "Foundation models that recognize people by face, body, and gait, from SapiensID to person re-identification at long range, with work on synthetic identities and altered media.",
+      "inLanguage": "en",
+      "isPartOf": {"@type": "WebSite", "@id": "https://liufeng2915.github.io/#website", "url": "https://liufeng2915.github.io/", "name": "Feng Liu"},
+      "author": {"@type": "Person", "@id": "https://liufeng2915.github.io/#person", "name": "Feng Liu", "url": "https://liufeng2915.github.io/"},
+      "breadcrumb": {"@id": "https://liufeng2915.github.io/research/biometrics-digital-identity/#breadcrumb"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://liufeng2915.github.io/research/biometrics-digital-identity/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Feng Liu", "item": "https://liufeng2915.github.io/"},
+        {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://liufeng2915.github.io/research/"},
+        {"@type": "ListItem", "position": 3, "name": "Human Recognition and Digital Identity", "item": "https://liufeng2915.github.io/research/biometrics-digital-identity/"}
+      ]
+    }
+  ]
+}
+</script>
 
 
 <!-- Bootstrap & MDB -->
@@ -36,19 +70,14 @@
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog==" crossorigin="anonymous"></noscript>
 <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.0/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" integrity="sha512-W4yqoT1+8NLkinBLBZko+dFB2ZbHsYLDdr50VElllRcNt2Q4/GSs6u71UHKxB7S6JEMCp5Ve4xjh3eGQl/HRvg==" crossorigin="anonymous">
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.0/css/academicons.min.css" integrity="sha512-W4yqoT1+8NLkinBLBZko+dFB2ZbHsYLDdr50VElllRcNt2Q4/GSs6u71UHKxB7S6JEMCp5Ve4xjh3eGQl/HRvg==" crossorigin="anonymous"></noscript>
-<link rel="preload" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"></noscript>
-
-<!-- Code Syntax Highlighting -->
-<!-- <link rel="stylesheet" href="https://combinatronics.io/jwarby/pygments-css/master/github.css" />  -->
-<link rel="stylesheet" href="https://gitcdn.link/repo/jwarby/jekyll-pygments-themes/master/github.css" />
+<link rel="preload" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600&display=swap"></noscript>
 
 <!-- Styles -->
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798298604">
-<link rel="canonical" href="https://liufeng2915.github.io/research/biometrics-digital-identity/">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798299819">
 
 <!-- Theming-->
 
@@ -85,6 +114,10 @@
         <ul class="navbar-nav ml-auto flex-nowrap">
           
           <!-- Other pages -->
+          
+          
+          
+          
           
           
           
@@ -154,7 +187,7 @@
           
           
           <li class="nav-item ">
-              <a class="nav-link" href="/lab/">
+              <a class="nav-link" href="https://vilab-group.com/">
                 Visual Intelligence Lab
                 
               </a>
@@ -236,6 +269,7 @@
       
     </nav>
     </details>
+    
   </aside>
 
   <div class="home-main">
@@ -469,11 +503,12 @@
 
 
 
+
 <article class="home-pub" id="msu2027farsight">
-  <img src="/assets/teaser/thumb/paper_pami25.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_pami25.webp" alt="Photos and videos used to enroll and recognize people, from indoor views to outdoor views at up to 1,000 meters and from a drone." width="560" height="234" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">TPAMI</span>
-    <h4>Person Recognition at Altitude and Range: Fusion of Face, Body Shape and Gait</h4>
+    <h3>Person Recognition at Altitude and Range: Fusion of Face, Body Shape and Gait</h3>
     <p><strong>Feng Liu</strong>, <a href="https://nchimitt.github.io/" target="_blank" rel="noopener">Nicholas Chimitt</a>, <a href="https://guolanqing.github.io/" target="_blank" rel="noopener">Lanqing Guo</a>, <a href="https://praeclarumjj3.github.io/" target="_blank" rel="noopener">Jitesh Jain</a>, <a href="https://adityakane2001.github.io/" target="_blank" rel="noopener">Aditya Kane</a>, <a href="https://mckim.dev/" target="_blank" rel="noopener">Minchul Kim</a>, <a href="https://wes-robbins.xyz/" target="_blank" rel="noopener">Wes Robbins</a>, <a href="https://cse.msu.edu/~suyiyan1/" target="_blank" rel="noopener">Yiyang Su</a>, <a href="https://bugjudger.github.io/" target="_blank" rel="noopener">Dingqiang Ye</a>, <a href="https://xg416.github.io/" target="_blank" rel="noopener">Xingguang Zhang</a>, Jie Zhu, Siddharth Satyakam, Christopher Perry, <a href="https://engineering.purdue.edu/ChanGroup/stanleychan.html" target="_blank" rel="noopener">Stanley Chan</a>, <a href="https://rossarun.wixsite.com/arun-ross" target="_blank" rel="noopener">Arun Ross</a>, <a href="https://www.humphreyshi.com/" target="_blank" rel="noopener">Humphrey Shi</a>, <a href="https://ece.utexas.edu/people/faculty/atlas-wang" target="_blank" rel="noopener">Zhangyang Wang</a>, <a href="https://www.cse.msu.edu/~jain/" target="_blank" rel="noopener">Anil Jain</a>, and <a href="https://cs.unc.edu/person/xiaoming-liu/" target="_blank" rel="noopener">Xiaoming Liu</a></p>
     <p><em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, 2027</p>
     <div class="home-pub-links">
@@ -492,11 +527,12 @@
 
 
 
+
 <article class="home-pub" id="ji2027idselect">
-  <img src="/assets/teaser/thumb/idselect.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/idselect.webp" alt="Diagram comparing a fixed combination of face, body, and gait models with IDSelect, where an agent picks models from a pool for each video." width="560" height="223" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">WACV</span>
-    <h4>IDSelect: An RL-based Cost-Aware Selection Agent for Video-based Person Recognition</h4>
+    <h3>IDSelect: An RL-based Cost-Aware Selection Agent for Video-based Person Recognition</h3>
     <p><a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji</a>, <a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://research.qut.edu.au/saivt/staff/kien-nguyen-thanh/" target="_blank" rel="noopener">Kien Nguyen</a>, <a href="https://lfzhou917.github.io/" target="_blank" rel="noopener">Lifeng Zhou</a>, and <strong>Feng Liu</strong></p>
     <p><em>IEEE/CVF Winter Conference on Applications of Computer Vision</em>, 2027</p>
     <div class="home-pub-links">
@@ -515,11 +551,12 @@
 
 
 
+
 <article class="home-pub" id="ji2026bip">
-  <img src="/assets/teaser/thumb/bip.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/bip.webp" alt="Diagram: an AI agent, a humanoid robot, and a digital employee each receive a virtual identity that must not collide with a gallery of real biometric identities." width="560" height="470" loading="lazy">
   <div class="home-pub-text">
     <span class="venue oral">NeurIPS Oral</span>
-    <h4>Non-Colliding Biometric Identities for Digital Entities: Geometry, Capacity, and Million-Scale Virtual Identity Provisioning</h4>
+    <h3>Non-Colliding Biometric Identities for Digital Entities: Geometry, Capacity, and Million-Scale Virtual Identity Provisioning</h3>
     <p><a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji</a>, <a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://www.cse.msu.edu/~jain/" target="_blank" rel="noopener">Anil Jain</a>, <a href="https://cs.unc.edu/person/xiaoming-liu/" target="_blank" rel="noopener">Xiaoming Liu</a>, and <strong>Feng Liu</strong></p>
     <p><em>Advances in Neural Information Processing Systems</em>, 2026</p>
     <div class="home-pub-links">
@@ -538,11 +575,12 @@
 
 
 
+
 <article class="home-pub" id="su2026sapiensid2">
-  <img src="/assets/teaser/thumb/paper_neurips26_sapiensid2.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_neurips26_sapiensid2.webp" alt="Examples comparing SapiensID and SapiensID 2.0 on face pairs, people in similar clothing, and gait." width="560" height="131" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">NeurIPS</span>
-    <h4>SapiensID 2.0: Aligning Human Recognition Foundation Models with Human Perception</h4>
+    <h3>SapiensID 2.0: Aligning Human Recognition Foundation Models with Human Perception</h3>
     <p><a href="https://cse.msu.edu/~suyiyan1/" target="_blank" rel="noopener">Yiyang Su</a>, Jie Zhu, <strong>Feng Liu</strong>, <a href="https://www.cse.msu.edu/~jain/" target="_blank" rel="noopener">Anil Jain</a>, and <a href="https://cs.unc.edu/person/xiaoming-liu/" target="_blank" rel="noopener">Xiaoming Liu</a></p>
     <p><em>Advances in Neural Information Processing Systems</em>, 2026</p>
     <div class="home-pub-links">
@@ -561,11 +599,12 @@
 
 
 
+
 <article class="home-pub" id="Sam2026audit">
-  <img src="/assets/teaser/thumb/audit.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/audit.webp" alt="Dataset browser with sample frames of real videos and videos made by different AI generators." width="522" height="560" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">arXiv</span>
-    <h4>What Do Deepfake Benchmarks Measure? An Audit Using Frozen Self-Supervised Representations</h4>
+    <h3>What Do Deepfake Benchmarks Measure? An Audit Using Frozen Self-Supervised Representations</h3>
     <p>Samuel Pagon, <a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://vishal3477.github.io/" target="_blank" rel="noopener">Vishal Asnani</a>, and <strong>Feng Liu</strong></p>
     <p><em>arXiv preprint</em>, 2026</p>
     <div class="home-pub-links">
@@ -584,11 +623,12 @@
 
 
 
+
 <article class="home-pub" id="nguyen2026decade">
-  <img src="/assets/teaser/thumb/paper_tbiom26.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_tbiom26.webp" alt="Aerial platforms and the images they capture at different altitudes, with a close-up of one person seen from above." width="560" height="274" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">T-BIOM</span>
-    <h4>Person Recognition in Aerial Surveillance: A Decade Survey</h4>
+    <h3>Person Recognition in Aerial Surveillance: A Decade Survey</h3>
     <p><a href="https://research.qut.edu.au/saivt/staff/kien-nguyen-thanh/" target="_blank" rel="noopener">Kien Nguyen</a>, <strong>Feng Liu</strong>, <a href="https://www.qut.edu.au/about/our-people/academic-profiles/c.fookes" target="_blank" rel="noopener">Clinton Fookes</a>, <a href="https://www.qut.edu.au/about/our-people/academic-profiles/s.sridharan" target="_blank" rel="noopener">Sridha Sridharan</a>, <a href="https://cs.unc.edu/person/xiaoming-liu/" target="_blank" rel="noopener">Xiaoming Liu</a>, and <a href="https://rossarun.wixsite.com/arun-ross" target="_blank" rel="noopener">Arun Ross</a></p>
     <p><em>IEEE Transactions on Biometrics, Behavior, and Identity Science</em>, 2026</p>
     <div class="home-pub-links">
@@ -607,11 +647,12 @@
 
 
 
+
 <article class="home-pub" id="shi2025hamobe">
-  <img src="/assets/teaser/thumb/paper_iccv25.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_iccv25.webp" alt="Walking and standing videos of one person, with expert weights that change for each pair of videos." width="560" height="360" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">ICCV</span>
-    <h4>HAMoBE: Hierarchical and Adaptive Mixture of Biometric Experts for Video-based Person ReID</h4>
+    <h3>HAMoBE: Hierarchical and Adaptive Mixture of Biometric Experts for Video-based Person ReID</h3>
     <p><a href="https://cse.msu.edu/~suyiyan1/" target="_blank" rel="noopener">Yiyang Su*</a>, Yunping Shi*, <strong>Feng Liu</strong>, and <a href="https://cs.unc.edu/person/xiaoming-liu/" target="_blank" rel="noopener">Xiaoming Liu</a></p>
     <p><em>IEEE/CVF International Conference on Computer Vision</em>, 2025</p>
     <div class="home-pub-links">
@@ -630,11 +671,12 @@
 
 
 
+
 <article class="home-pub" id="nguyen2025agvpreid">
-  <img src="/assets/teaser/thumb/paper_cvpr25_agvpreid.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_cvpr25_agvpreid.webp" alt="Pie chart of the most common value for each person attribute in the AG-VPReID dataset." width="560" height="407" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">CVPR</span>
-    <h4>AG-VPReID: A Challenging Large-Scale Benchmark for Aerial-Ground Video-based Person Re-Identification</h4>
+    <h3>AG-VPReID: A Challenging Large-Scale Benchmark for Aerial-Ground Video-based Person Re-Identification</h3>
     <p>Huy Nguyen, <a href="https://research.qut.edu.au/saivt/staff/kien-nguyen-thanh/" target="_blank" rel="noopener">Kien Nguyen</a>, <a href="https://www.qut.edu.au/about/our-people/academic-profiles/a.thondilege" target="_blank" rel="noopener">Akila Pemasiri</a>, <strong>Feng Liu</strong>, <a href="https://www.qut.edu.au/about/our-people/academic-profiles/s.sridharan" target="_blank" rel="noopener">Sridha Sridharan</a>, and <a href="https://www.qut.edu.au/about/our-people/academic-profiles/c.fookes" target="_blank" rel="noopener">Clinton Fookes</a></p>
     <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2025</p>
     <div class="home-pub-links">
@@ -653,11 +695,12 @@
 
 
 
+
 <article class="home-pub" id="kim2025sapiensid">
-  <img src="/assets/teaser/thumb/paper_cvpr25_sapiensid.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_cvpr25_sapiensid.webp" alt="The word SapiensID formed by a mosaic of thousands of small images." width="560" height="203" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">CVPR</span>
-    <h4>SapiensID: Foundation for Human Recognition</h4>
+    <h3>SapiensID: Foundation for Human Recognition</h3>
     <p><a href="https://mckim.dev/" target="_blank" rel="noopener">Minchul Kim</a>, <a href="https://bugjudger.github.io/" target="_blank" rel="noopener">Dingqiang Ye</a>, <a href="https://cse.msu.edu/~suyiyan1/" target="_blank" rel="noopener">Yiyang Su</a>, <strong>Feng Liu</strong>, and <a href="https://cs.unc.edu/person/xiaoming-liu/" target="_blank" rel="noopener">Xiaoming Liu</a></p>
     <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2025</p>
     <div class="home-pub-links">
@@ -676,11 +719,12 @@
 
 
 
+
 <article class="home-pub" id="fang2025trace">
-  <img src="/assets/teaser/thumb/paper_arxiv25_trace.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_arxiv25_trace.webp" alt="Heat map of a confusion matrix for five image generators: Midjourney, DALL-E, Stable Diffusion, SDXL, and Flux." width="560" height="414" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">arXiv</span>
-    <h4>Could AI Trace and Explain the Origins of AI-Generated Images and Text?</h4>
+    <h3>Could AI Trace and Explain the Origins of AI-Generated Images and Text?</h3>
     <p>Hongchao Fang, Yixin Liu, Jiangshu Du, Can Qin, Ran Xu, <strong>Feng Liu</strong>, Lichao Sun, Dongwon Lee, Lifu Huang, and Wenpeng Yin</p>
     <p><em>arXiv preprint</em>, 2025</p>
     <div class="home-pub-links">
@@ -699,11 +743,12 @@
 
 
 
+
 <article class="home-pub" id="su2024openset">
-  <img src="/assets/teaser/thumb/paper_eccv24_openset.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_eccv24_openset.webp" alt="Heat maps showing which gallery and probe samples the open-set loss emphasizes." width="560" height="417" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">ECCV</span>
-    <h4>Open-Set Biometrics: Beyond Good Closed-Set Models</h4>
+    <h3>Open-Set Biometrics: Beyond Good Closed-Set Models</h3>
     <p>Yiyang Su, Minchul Kim, <strong>Feng Liu</strong>, Anil Jain, and Xiaoming Liu</p>
     <p><em>European Conference on Computer Vision</em>, 2024</p>
     <div class="home-pub-links">
@@ -722,11 +767,12 @@
 
 
 
+
 <article class="home-pub" id="liu2024clip3dreid">
-  <img src="/assets/teaser/thumb/paper_cvpr24_clip3dreid.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_cvpr24_clip3dreid.webp" alt="Diagram: text descriptions of body shape and rendered body images guide an encoder for person images through CLIP distillation." width="560" height="448" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">CVPR</span>
-    <h4>Distilling CLIP with Dual Guidance for Learning Discriminative Human Body Shape Representation</h4>
+    <h3>Distilling CLIP with Dual Guidance for Learning Discriminative Human Body Shape Representation</h3>
     <p><strong>Feng Liu</strong>, Minchul Kim, Zhiyuan Ren, and Xiaoming Liu</p>
     <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2024</p>
     <div class="home-pub-links">
@@ -745,11 +791,12 @@
 
 
 
+
 <article class="home-pub" id="msu2023farsight">
-  <img src="/assets/teaser/thumb/paper_wacv24.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_wacv24.webp" alt="Diagram of FarSight: a person seen from over 1,000 meters or at a steep angle is matched by face, gait, and body shape." width="560" height="302" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">WACV</span>
-    <h4>FarSight: A Physics-Driven Whole-Body Biometric System at Large Distance and Altitude</h4>
+    <h3>FarSight: A Physics-Driven Whole-Body Biometric System at Large Distance and Altitude</h3>
     <p><strong>Feng Liu</strong>, Ryan Ashbaugh, Nicholas Chimitt, Najmul Hassan, Ali Hassani, Ajay Jaiswal, Minchul Kim, Zhiyuan Mao, Christopher Perry, Zhiyuan Ren, Yiyang Su, Pegah Varghaei, Kai Wang, Xingguang Zhang, Stanley Chan, Arun Ross, Humphrey Shi, Zhangyang Wang, Anil Jain, and Xiaoming Liu</p>
     <p><em>IEEE/CVF Winter Conference on Applications of Computer Vision</em>, 2024</p>
     <div class="home-pub-links">
@@ -768,11 +815,12 @@
 
 
 
+
 <article class="home-pub" id="liu2024learning">
-  <img src="/assets/teaser/thumb/paper_iccv23.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_iccv23.webp" alt="Diagram of a model that estimates pose, clothing texture, and naked body shape from one image of a person." width="560" height="235" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">ICCV</span>
-    <h4>Learning Clothing and Pose Invariant 3D Shape Representation for Long-Term Person Re-Identification</h4>
+    <h3>Learning Clothing and Pose Invariant 3D Shape Representation for Long-Term Person Re-Identification</h3>
     <p><strong>Feng Liu</strong>, Minchul Kim, ZiAng Gu, Anil Jain, and Xiaoming Liu</p>
     <p><em>IEEE/CVF International Conference on Computer Vision</em>, 2023</p>
     <div class="home-pub-links">
@@ -791,11 +839,12 @@
 
 
 
+
 <article class="home-pub" id="kim2023dcface">
-  <img src="/assets/teaser/thumb/paper_cvpr23.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_cvpr23.webp" alt="Grid of synthetic face images: each row keeps one subject while the capture style changes across columns." width="560" height="217" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">CVPR</span>
-    <h4>DCFace: Synthetic Face Generation with Dual Condition Diffusion Model</h4>
+    <h3>DCFace: Synthetic Face Generation with Dual Condition Diffusion Model</h3>
     <p>Minchul Kim, <strong>Feng Liu</strong>, Anil Jain, and Xiaoming Liu</p>
     <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2023</p>
     <div class="home-pub-links">
@@ -814,11 +863,12 @@
 
 
 
+
 <article class="home-pub" id="dang2020detection">
-  <img src="/assets/teaser/thumb/paper_cvpr20.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_cvpr20.webp" alt="Real and manipulated face images above attention maps that highlight the altered regions." width="560" height="254" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">CVPR</span>
-    <h4>On the Detection of Digital Face Manipulation</h4>
+    <h3>On the Detection of Digital Face Manipulation</h3>
     <p>Hao Dang*, Feng Liu*, Joel Stehouwer*, Xiaoming Liu, and Anil Jain</p>
     <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2020</p>
     <div class="home-pub-links">

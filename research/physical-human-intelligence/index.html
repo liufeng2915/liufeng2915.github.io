@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
   <head>
     <meta charset="utf-8">
@@ -14,17 +14,51 @@
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 <link rel="dns-prefetch" href="https://unpkg.com">
 
-<title>
+<title>3D Human Modeling and Biomechanics | Feng Liu</title>
+<meta name="description" content="3D human modeling and motion analysis from images and video: MyoFLAME estimates facial muscle activation, and BioCoach and BioGait-VLM ground vision-language models in joint motion.">
+<meta name="author" content="Feng Liu">
+<link rel="canonical" href="https://liufeng2915.github.io/research/physical-human-intelligence/">
 
-  Feng Liu
+<!-- Open Graph and Twitter Card -->
+<meta property="og:site_name" content="Feng Liu">
+<meta property="og:type" content="website">
+<meta property="og:title" content="3D Human Modeling and Biomechanics | Feng Liu">
+<meta property="og:description" content="3D human modeling and motion analysis from images and video: MyoFLAME estimates facial muscle activation, and BioCoach and BioGait-VLM ground vision-language models in joint motion.">
+<meta property="og:url" content="https://liufeng2915.github.io/research/physical-human-intelligence/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://liufeng2915.github.io/assets/img/og/modeling.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A fitted 3D face beside its predicted skull and colored facial muscles.">
+<meta name="twitter:card" content="summary_large_image">
 
-
-  | 3D Human Modeling and Measurement
-
-</title>
-<meta name="description" content="How Feng Liu&#39;s group measures the human body from images and video: anatomical face models, joint motion, muscle activation, and feedback on exercise.">
-
-<!-- Open Graph -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://liufeng2915.github.io/research/physical-human-intelligence/#webpage",
+      "url": "https://liufeng2915.github.io/research/physical-human-intelligence/",
+      "name": "3D Human Modeling and Biomechanics | Feng Liu",
+      "description": "3D human modeling and motion analysis from images and video: MyoFLAME estimates facial muscle activation, and BioCoach and BioGait-VLM ground vision-language models in joint motion.",
+      "inLanguage": "en",
+      "isPartOf": {"@type": "WebSite", "@id": "https://liufeng2915.github.io/#website", "url": "https://liufeng2915.github.io/", "name": "Feng Liu"},
+      "author": {"@type": "Person", "@id": "https://liufeng2915.github.io/#person", "name": "Feng Liu", "url": "https://liufeng2915.github.io/"},
+      "breadcrumb": {"@id": "https://liufeng2915.github.io/research/physical-human-intelligence/#breadcrumb"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://liufeng2915.github.io/research/physical-human-intelligence/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Feng Liu", "item": "https://liufeng2915.github.io/"},
+        {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://liufeng2915.github.io/research/"},
+        {"@type": "ListItem", "position": 3, "name": "3D Human Modeling and Measurement", "item": "https://liufeng2915.github.io/research/physical-human-intelligence/"}
+      ]
+    }
+  ]
+}
+</script>
 
 
 <!-- Bootstrap & MDB -->
@@ -36,19 +70,14 @@
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog==" crossorigin="anonymous"></noscript>
 <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.0/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" integrity="sha512-W4yqoT1+8NLkinBLBZko+dFB2ZbHsYLDdr50VElllRcNt2Q4/GSs6u71UHKxB7S6JEMCp5Ve4xjh3eGQl/HRvg==" crossorigin="anonymous">
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.0/css/academicons.min.css" integrity="sha512-W4yqoT1+8NLkinBLBZko+dFB2ZbHsYLDdr50VElllRcNt2Q4/GSs6u71UHKxB7S6JEMCp5Ve4xjh3eGQl/HRvg==" crossorigin="anonymous"></noscript>
-<link rel="preload" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"></noscript>
-
-<!-- Code Syntax Highlighting -->
-<!-- <link rel="stylesheet" href="https://combinatronics.io/jwarby/pygments-css/master/github.css" />  -->
-<link rel="stylesheet" href="https://gitcdn.link/repo/jwarby/jekyll-pygments-themes/master/github.css" />
+<link rel="preload" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600&display=swap"></noscript>
 
 <!-- Styles -->
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798298604">
-<link rel="canonical" href="https://liufeng2915.github.io/research/physical-human-intelligence/">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798299819">
 
 <!-- Theming-->
 
@@ -85,6 +114,10 @@
         <ul class="navbar-nav ml-auto flex-nowrap">
           
           <!-- Other pages -->
+          
+          
+          
+          
           
           
           
@@ -154,7 +187,7 @@
           
           
           <li class="nav-item ">
-              <a class="nav-link" href="/lab/">
+              <a class="nav-link" href="https://vilab-group.com/">
                 Visual Intelligence Lab
                 
               </a>
@@ -232,6 +265,7 @@
       
     </nav>
     </details>
+    
   </aside>
 
   <div class="home-main">
@@ -424,11 +458,12 @@
 
 
 
+
 <article class="home-pub" id="Shen2026siggraphA">
-  <img src="/assets/teaser/thumb/paper_siggraphA26.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_siggraphA26.webp" alt="A 3D skull beside a face model whose muscles are colored by name." width="560" height="253" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">SIGGRAPH Asia</span>
-    <h4>MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models</h4>
+    <h3>MyoFLAME: Inverse-Physics Muscle Activation for Statistical 3D Face Models</h3>
     <p><a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji</a>, <a href="https://wangren09.github.io/" target="_blank" rel="noopener">Ren Wang</a>, <a href="https://kaidixu.com/" target="_blank" rel="noopener">Kaidi Xu</a>, and <strong>Feng Liu</strong></p>
     <p><em>ACM SIGGRAPH Asia Conference on Computer Graphics and Interactive Techniques</em>, 2026</p>
     <div class="home-pub-links">
@@ -447,11 +482,12 @@
 
 
 
+
 <article class="home-pub" id="chen2026biogait">
-  <img src="/assets/teaser/thumb/biogait.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/biogait.webp" alt="BioGait-VLM logo: a walking figure with a highlighted knee inside a triangle that links an eye, a speech bubble, and a knee joint." width="560" height="560" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">MICCAI</span>
-    <h4>BioGait-VLM: A Tri-Modal Vision-Language-Biomechanics Framework for Interpretable Clinical Gait Assessment</h4>
+    <h3>BioGait-VLM: A Tri-Modal Vision-Language-Biomechanics Framework for Interpretable Clinical Gait Assessment</h3>
     <p><a href="https://www.chenerdong.com/" target="_blank" rel="noopener">Erdong Chen*</a>, <a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji*</a>, <a href="https://neurosurgery.wustl.edu/people/jacob-greenberg-md-ms/" target="_blank" rel="noopener">Jacob K. Greenberg</a>, <a href="https://sites.wustl.edu/greenberglab/people/benjamin-steel-bs/" target="_blank" rel="noopener">Benjamin Steel</a>, Faraz Arkam, <a href="https://datasciences.wustl.edu/people/abigail-lewis/" target="_blank" rel="noopener">Abigail Lewis</a>, <a href="https://sites.wustl.edu/greenberglab/people/pranay-singh/" target="_blank" rel="noopener">Pranay Singh</a>, and <strong>Feng Liu</strong></p>
     <p><em>International Conference on Medical Image Computing and Computer Assisted Intervention</em>, 2026</p>
     <div class="home-pub-links">
@@ -470,11 +506,12 @@
 
 
 
+
 <article class="home-pub" id="ji2026biocoach">
-  <img src="/assets/teaser/thumb/biocoach.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/biocoach.webp" alt="BioCoach logo: a person in a jumping-jack pose inside a triangle that links an eye, a speech bubble, and a knee joint." width="560" height="560" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">CVPR</span>
-    <h4>From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching</h4>
+    <h3>From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching</h3>
     <p><a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji</a>, <a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://shngjz.github.io/" target="_blank" rel="noopener">Shengjie Zhu</a>, <a href="https://www.egr.msu.edu/~yukong/" target="_blank" rel="noopener">Yu Kong</a>, and <strong>Feng Liu</strong></p>
     <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2026</p>
     <div class="home-pub-links">
@@ -493,11 +530,12 @@
 
 
 
+
 <article class="home-pub" id="liu2024learning">
-  <img src="/assets/teaser/thumb/paper_iccv23.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_iccv23.webp" alt="Diagram of a model that estimates pose, clothing texture, and naked body shape from one image of a person." width="560" height="235" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">ICCV</span>
-    <h4>Learning Clothing and Pose Invariant 3D Shape Representation for Long-Term Person Re-Identification</h4>
+    <h3>Learning Clothing and Pose Invariant 3D Shape Representation for Long-Term Person Re-Identification</h3>
     <p><strong>Feng Liu</strong>, Minchul Kim, ZiAng Gu, Anil Jain, and Xiaoming Liu</p>
     <p><em>IEEE/CVF International Conference on Computer Vision</em>, 2023</p>
     <div class="home-pub-links">
@@ -516,11 +554,12 @@
 
 
 
+
 <article class="home-pub" id="bahri2021shape">
-  <img src="/assets/teaser/thumb/paper_ijcv21.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_ijcv21.webp" alt="Two raw 3D face scans, their sampled points, the registered meshes, and color maps of surface error in millimeters." width="560" height="376" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">IJCV</span>
-    <h4>Shape My Face: Registering 3D Face Scans by Surface-To-Surface Translation</h4>
+    <h3>Shape My Face: Registering 3D Face Scans by Surface-To-Surface Translation</h3>
     <p>Mehdi Bahri, Eimear O’Sullivan, Shunwang Gong, <strong>Feng Liu</strong>, Xiaoming Liu, Michael M Bronstein, and Stefanos Zafeiriou</p>
     <p><em>International Journal of Computer Vision</em>, 2021</p>
     <div class="home-pub-links">
@@ -539,11 +578,12 @@
 
 
 
+
 <article class="home-pub" id="liu2018joint">
-  <img src="/assets/teaser/thumb/paper_tpami20.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_tpami20.webp" alt="Diagram linking a 2D photo and its facial landmarks to 3D face shapes with neutral expression, expression, and pose." width="560" height="367" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">TPAMI</span>
-    <h4>Joint Face Alignment and 3D Face Reconstruction with Application to Face Recognition</h4>
+    <h3>Joint Face Alignment and 3D Face Reconstruction with Application to Face Recognition</h3>
     <p><strong>Feng Liu</strong>, Qijun Zhao, Xiaoming Liu, and Dan Zeng</p>
     <p><em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, 2020</p>
     <div class="home-pub-links">
@@ -562,11 +602,12 @@
 
 
 
+
 <article class="home-pub" id="liu20193d">
-  <img src="/assets/teaser/thumb/paper_iccv19.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_iccv19.webp" alt="Diagram of a network that separates 3D face scans into identity and expression shape, with an example of dense correspondence and face reconstruction." width="560" height="277" loading="lazy">
   <div class="home-pub-text">
     <span class="venue oral">ICCV Oral</span>
-    <h4>3D Face Modeling from Diverse Raw Scan Data</h4>
+    <h3>3D Face Modeling from Diverse Raw Scan Data</h3>
     <p><strong>Feng Liu</strong>, Luan Tran, and Xiaoming Liu</p>
     <p><em>IEEE/CVF International Conference on Computer Vision</em>, 2019</p>
     <div class="home-pub-links">
@@ -585,11 +626,12 @@
 
 
 
+
 <article class="home-pub" id="tran2019towards">
-  <img src="/assets/teaser/thumb/paper_cvpr19.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_cvpr19.webp" alt="Two 3D face reconstructions of one photo, with close-ups of the estimated albedo and shape." width="560" height="208" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">CVPR</span>
-    <h4>Towards High-fidelity Nonlinear 3D Face Morphable Model</h4>
+    <h3>Towards High-fidelity Nonlinear 3D Face Morphable Model</h3>
     <p>Luan Tran, <strong>Feng Liu</strong>, and Xiaoming Liu</p>
     <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2019</p>
     <div class="home-pub-links">

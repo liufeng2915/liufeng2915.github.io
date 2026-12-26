@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 
   <head>
     <meta charset="utf-8">
@@ -14,17 +14,51 @@
 <link rel="dns-prefetch" href="https://cdn.jsdelivr.net">
 <link rel="dns-prefetch" href="https://unpkg.com">
 
-<title>
+<title>Generative AI for Science and 3D Modeling | Feng Liu</title>
+<meta name="description" content="Generative models for physical structure: OrgFlow for organic crystal structure prediction, TIGER for 3D point clouds, and DCFace for controllable face synthesis.">
+<meta name="author" content="Feng Liu">
+<link rel="canonical" href="https://liufeng2915.github.io/research/generative-multimodal-ai/">
 
-  Feng Liu
+<!-- Open Graph and Twitter Card -->
+<meta property="og:site_name" content="Feng Liu">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Generative AI for Science and 3D Modeling | Feng Liu">
+<meta property="og:description" content="Generative models for physical structure: OrgFlow for organic crystal structure prediction, TIGER for 3D point clouds, and DCFace for controllable face synthesis.">
+<meta property="og:url" content="https://liufeng2915.github.io/research/generative-multimodal-ai/">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://liufeng2915.github.io/assets/img/og/crystal.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Aspirin molecules in a crystal, with one unit cell outlined in gold.">
+<meta name="twitter:card" content="summary_large_image">
 
-
-  | Generative AI for the Physical World
-
-</title>
-<meta name="description" content="Generative models for crystal structures, 3D shapes, and controllable faces, and the question of whether generated parts fit together and move as intended.">
-
-<!-- Open Graph -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://liufeng2915.github.io/research/generative-multimodal-ai/#webpage",
+      "url": "https://liufeng2915.github.io/research/generative-multimodal-ai/",
+      "name": "Generative AI for Science and 3D Modeling | Feng Liu",
+      "description": "Generative models for physical structure: OrgFlow for organic crystal structure prediction, TIGER for 3D point clouds, and DCFace for controllable face synthesis.",
+      "inLanguage": "en",
+      "isPartOf": {"@type": "WebSite", "@id": "https://liufeng2915.github.io/#website", "url": "https://liufeng2915.github.io/", "name": "Feng Liu"},
+      "author": {"@type": "Person", "@id": "https://liufeng2915.github.io/#person", "name": "Feng Liu", "url": "https://liufeng2915.github.io/"},
+      "breadcrumb": {"@id": "https://liufeng2915.github.io/research/generative-multimodal-ai/#breadcrumb"}
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://liufeng2915.github.io/research/generative-multimodal-ai/#breadcrumb",
+      "itemListElement": [
+        {"@type": "ListItem", "position": 1, "name": "Feng Liu", "item": "https://liufeng2915.github.io/"},
+        {"@type": "ListItem", "position": 2, "name": "Research", "item": "https://liufeng2915.github.io/research/"},
+        {"@type": "ListItem", "position": 3, "name": "Generative AI for the Physical World", "item": "https://liufeng2915.github.io/research/generative-multimodal-ai/"}
+      ]
+    }
+  ]
+}
+</script>
 
 
 <!-- Bootstrap & MDB -->
@@ -36,19 +70,14 @@
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css" integrity="sha512-1PKOgIY59xJ8Co8+NE6FZ+LOAZKjy+KY8iq0G4B3CyeY6wYHN3yt9PW0XpSriVlkMXe40PTKnXrLnZ9+fkDaog==" crossorigin="anonymous"></noscript>
 <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.0/css/academicons.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'" integrity="sha512-W4yqoT1+8NLkinBLBZko+dFB2ZbHsYLDdr50VElllRcNt2Q4/GSs6u71UHKxB7S6JEMCp5Ve4xjh3eGQl/HRvg==" crossorigin="anonymous">
 <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/academicons/1.9.0/css/academicons.min.css" integrity="sha512-W4yqoT1+8NLkinBLBZko+dFB2ZbHsYLDdr50VElllRcNt2Q4/GSs6u71UHKxB7S6JEMCp5Ve4xjh3eGQl/HRvg==" crossorigin="anonymous"></noscript>
-<link rel="preload" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
-<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600|Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&display=swap"></noscript>
-
-<!-- Code Syntax Highlighting -->
-<!-- <link rel="stylesheet" href="https://combinatronics.io/jwarby/pygments-css/master/github.css" />  -->
-<link rel="stylesheet" href="https://gitcdn.link/repo/jwarby/jekyll-pygments-themes/master/github.css" />
+<link rel="preload" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600&display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+<noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css?family=IBM+Plex+Sans:300,400,400i,600&display=swap"></noscript>
 
 <!-- Styles -->
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798298604">
-<link rel="canonical" href="https://liufeng2915.github.io/research/generative-multimodal-ai/">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798299819">
 
 <!-- Theming-->
 
@@ -85,6 +114,10 @@
         <ul class="navbar-nav ml-auto flex-nowrap">
           
           <!-- Other pages -->
+          
+          
+          
+          
           
           
           
@@ -154,7 +187,7 @@
           
           
           <li class="nav-item ">
-              <a class="nav-link" href="/lab/">
+              <a class="nav-link" href="https://vilab-group.com/">
                 Visual Intelligence Lab
                 
               </a>
@@ -232,6 +265,7 @@
       
     </nav>
     </details>
+    
   </aside>
 
   <div class="home-main">
@@ -418,11 +452,12 @@
 
 
 
+
 <article class="home-pub" id="dong2026lcvn">
-  <img src="/assets/teaser/thumb/paper_neurips26_lcvn.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_neurips26_lcvn.webp" alt="A navigation instruction, predicted and true camera views along a corridor, and the predicted path plotted against the true path." width="560" height="297" loading="lazy">
   <div class="home-pub-text">
     <span class="venue oral">NeurIPS Oral</span>
-    <h4>Language-Conditioned World Modeling for Visual Navigation</h4>
+    <h3>Language-Conditioned World Modeling for Visual Navigation</h3>
     <p>Yifei Dong*, Fengyi Wu*, Yilong Dai, Lingdong Kong, Guangyu Chen, Yetong Sha, Qiyu Hu, <strong>Feng Liu</strong>, <a href="https://siyuhuang.github.io/" target="_blank" rel="noopener">Siyu Huang</a>, <a href="https://daiqi1989.github.io/" target="_blank" rel="noopener">Qi Dai</a>, and <a href="https://faculty.washington.edu/zhiqics/" target="_blank" rel="noopener">Zhi-Qi Cheng</a></p>
     <p><em>Advances in Neural Information Processing Systems</em>, 2026</p>
     <div class="home-pub-links">
@@ -441,11 +476,12 @@
 
 
 
+
 <article class="home-pub" id="vahediahmar2026orgflow">
-  <img src="/assets/teaser/thumb/paper_arxiv26_orgflow.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_arxiv26_orgflow.webp" alt="Overview of OrgFlow: a molecular graph is preprocessed, and the model generates a periodic organic crystal." width="560" height="303" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">arXiv</span>
-    <h4>OrgFlow: Generative Modeling of Organic Crystal Structures from Molecular Graphs</h4>
+    <h3>OrgFlow: Generative Modeling of Organic Crystal Structures from Molecular Graphs</h3>
     <p>Mohammadmahdi Vahediahmar, Matthew A. McDonald, and <strong>Feng Liu</strong></p>
     <p><em>arXiv preprint</em>, 2026</p>
     <div class="home-pub-links">
@@ -464,11 +500,12 @@
 
 
 
+
 <article class="home-pub" id="ren2024tiger">
-  <img src="/assets/teaser/thumb/paper_cvpr24_tiger.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_cvpr24_tiger.webp" alt="Ten generated 3D point clouds, including headphones, a vase, a bowl, a faucet, and a stool." width="560" height="316" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">CVPR</span>
-    <h4>TIGER: Time-Varying Denoising Model for 3D Point Cloud Generation with Diffusion Process</h4>
+    <h3>TIGER: Time-Varying Denoising Model for 3D Point Cloud Generation with Diffusion Process</h3>
     <p>Zhiyuan Ren, Minchul Kim, <strong>Feng Liu</strong>, and Xiaoming Liu</p>
     <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2024</p>
     <div class="home-pub-links">
@@ -487,11 +524,12 @@
 
 
 
+
 <article class="home-pub" id="kim2023dcface">
-  <img src="/assets/teaser/thumb/paper_cvpr23.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_cvpr23.webp" alt="Grid of synthetic face images: each row keeps one subject while the capture style changes across columns." width="560" height="217" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">CVPR</span>
-    <h4>DCFace: Synthetic Face Generation with Dual Condition Diffusion Model</h4>
+    <h3>DCFace: Synthetic Face Generation with Dual Condition Diffusion Model</h3>
     <p>Minchul Kim, <strong>Feng Liu</strong>, Anil Jain, and Xiaoming Liu</p>
     <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2023</p>
     <div class="home-pub-links">
@@ -510,11 +548,12 @@
 
 
 
+
 <article class="home-pub" id="liu2023learning">
-  <img src="/assets/teaser/thumb/paper_tpami23.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_tpami23.webp" alt="Two chairs whose points map to a shared semantic space, with deterministic and probabilistic versions of the embedding." width="560" height="458" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">TPAMI</span>
-    <h4>Learning Implicit Functions for Dense 3D Shape Correspondence of Generic Objects</h4>
+    <h3>Learning Implicit Functions for Dense 3D Shape Correspondence of Generic Objects</h3>
     <p><strong>Feng Liu</strong>, and Xiaoming Liu</p>
     <p><em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, 2023</p>
     <div class="home-pub-links">
@@ -533,11 +572,12 @@
 
 
 
+
 <article class="home-pub" id="liu20222d">
-  <img src="/assets/teaser/thumb/paper3d_eccv22.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper3d_eccv22.webp" alt="Photos of horses, motorcycles, and potted plants, each above the gray 3D shape reconstructed from it." width="560" height="402" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">ECCV</span>
-    <h4>2D GANs Meet Unsupervised Single-View 3D Reconstruction</h4>
+    <h3>2D GANs Meet Unsupervised Single-View 3D Reconstruction</h3>
     <p><strong>Feng Liu</strong>, and Xiaoming Liu</p>
     <p><em>European Conference on Computer Vision</em>, 2022</p>
     <div class="home-pub-links">
@@ -556,11 +596,12 @@
 
 
 
+
 <article class="home-pub" id="liu2022controllable">
-  <img src="/assets/teaser/thumb/paperface_eccv22.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paperface_eccv22.webp" alt="Rows of synthesized face images whose capture style changes more strongly from left to right." width="560" height="341" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">ECCV</span>
-    <h4>Controllable and Guided Face Synthesis for Unconstrained Face Recognition</h4>
+    <h3>Controllable and Guided Face Synthesis for Unconstrained Face Recognition</h3>
     <p><strong>Feng Liu</strong>, Minchul Kim, Anil Jain, and Xiaoming Liu</p>
     <p><em>European Conference on Computer Vision</em>, 2022</p>
     <div class="home-pub-links">
@@ -579,11 +620,12 @@
 
 
 
+
 <article class="home-pub" id="liu2021fully">
-  <img src="/assets/teaser/thumb/paper_cvpr21.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_cvpr21.webp" alt="Photos of an airplane, a car, a chair, a sofa, and a table, each decomposed into albedo, 3D shape, and illumination." width="560" height="413" loading="lazy">
   <div class="home-pub-text">
     <span class="venue">CVPR</span>
-    <h4>Fully Understanding Generic Objects: Modeling, Segmentation, and Reconstruction</h4>
+    <h3>Fully Understanding Generic Objects: Modeling, Segmentation, and Reconstruction</h3>
     <p><strong>Feng Liu</strong>, Luan Tran, and Xiaoming Liu</p>
     <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2021</p>
     <div class="home-pub-links">
@@ -602,11 +644,12 @@
 
 
 
+
 <article class="home-pub" id="liu2020learning">
-  <img src="/assets/teaser/thumb/paper_nips20.webp" alt="" loading="lazy">
+  <img src="/assets/teaser/thumb/paper_nips20.webp" alt="3D airplanes, bicycles, chairs, and helicopters in which matching colors mark corresponding points." width="560" height="286" loading="lazy">
   <div class="home-pub-text">
     <span class="venue oral">NeurIPS Oral</span>
-    <h4>Learning Implicit Functions for Topology-Varying Dense 3D Shape Correspondence</h4>
+    <h3>Learning Implicit Functions for Topology-Varying Dense 3D Shape Correspondence</h3>
     <p><strong>Feng Liu</strong>, and Xiaoming Liu</p>
     <p><em>Advances in Neural Information Processing Systems</em>, 2020</p>
     <div class="home-pub-links">
