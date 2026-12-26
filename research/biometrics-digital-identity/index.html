@@ -47,7 +47,7 @@
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798293066">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798295117">
 <link rel="canonical" href="https://liufeng2915.github.io/research/biometrics-digital-identity/">
 
 <!-- Theming-->
@@ -208,6 +208,10 @@
       
       
       
+      <a href="#s-foundation-models-for-human-recognition"><span>Foundation Models for Human Recognition</span></a>
+      
+      
+      
       <a href="#s-recognition-across-observations"><span>Recognition Across Observations</span></a>
       
       
@@ -236,65 +240,110 @@
 
   <div class="home-main">
     
-<div class="research-page">
+<div class="research-page v2">
 
   <header class="topic-head">
     <h1>Human Recognition and Digital Identity</h1>
-    <p class="lead-question">What makes a person recognizable, and how should identity be protected when people can be synthesized?</p>
-    <p class="finding">A face matcher accepts two images as the same person when their similarity passes a threshold. We work on both sides of that line. We recognize people across distance, clothing, and viewpoint, and we give synthetic faces identities that stay clear of the people enrolled in a gallery.</p>
+    <p class="lead-question">How can a model recognize the same person across changes in appearance, viewpoint and motion?</p>
+    <p class="finding">We develop foundation models that recognize people from faces, whole-body images, and gait. We also study synthetic identities that stay distinct from enrolled people, and methods that detect altered media.</p>
   </header>
 
-  <figure class="hero">
-    
-
-
-
-<p class="swipe">Swipe the figure sideways to see all of it</p><div class="visual wide" tabindex="0" role="group" aria-label="Figure, scrolls sideways on small screens">
-  
-  
-  <img src="/assets/img/research/bip.webp" alt="Left: AI agents, humanoid robots, and digital employees receive virtual IDs that must not collide with a gallery of real IDs. Right: a map where virtual identities sit in the gaps between real identities." width="1800" height="760">
-  
-  
-</div>
-
-    
-    <dl class="figure-key">
-      <div><dt><i style="background: #1f4fd8"></i>Enrolled people</dt><dd>Real identities in the gallery, marked R</dd></div><div><dt><i style="background: #2e8b2e"></i>Virtual identities</dt><dd>New identities, placed outside every circle</dd></div>
-    </dl>
-    
-    <figcaption>Biometric Identity Provisioning (BIP, NeurIPS 2026 Oral). In the map on the right, the dashed circle around each enrolled person is the matching threshold. A face that falls inside it would be accepted as that person, so virtual identities are placed only in the gaps. <a href="/assets/img/research/bip.webp" target="_blank" rel="noopener">View full size</a></figcaption>
-
-  </figure>
-
   <span class="anchor" id="s-research-vision"></span>
-  <p class="prose vision">Our long-term goal is recognition that is accurate in realistic conditions, open about its uncertainty, and able to protect identity in a world shared by real and synthetic people.</p>
 
   <span class="anchor" id="s-research-themes"></span>
   <span class="anchor" id="s-featured-projects"></span>
   
   <section class="theme">
-    <div class="theme-head"><h2 id="s-recognition-across-observations">Recognition Across Observations</h2></div>
-    <p class="theme-question">Which cues still identify someone when distance, viewpoint, or clothing changes?</p>
-    <p class="prose">Face, body shape, and gait each carry identity, and each can fail. FarSight 2.0 combines all three to recognize people in long-range video, at distances up to 1,000 m. SapiensID uses one model for everything from a close-up face to a full body.</p>
+    <div class="theme-head"><h2 id="s-foundation-models-for-human-recognition">Foundation Models for Human Recognition</h2></div>
     
-    
-    
-    <figure>
-      
-
-
-
-<p class="swipe">Swipe the figure sideways to see all of it</p><div class="visual wide" tabindex="0" role="group" aria-label="Figure, scrolls sideways on small screens">
-  
-  
-  <img src="/assets/img/research/clothing-change.webp" alt="Frames from three videos of the same man: walking in a blue shirt, standing in a white shirt, and walking in the white shirt." width="1600" height="454" loading="lazy">
-  
-  
+<div class="models">
+  <div class="model">
+    <h3>SapiensID <span>CVPR 2025</span></h3>
+    <p>A single model learns to recognize people from faces and whole-body images across changes in pose and image scale.</p>
+    <p class="links"><a href="https://arxiv.org/abs/2504.04708" target="_blank" rel="noopener" aria-label="SapiensID: Paper">Paper</a><a href="https://github.com/mk-minchul/sapiensid" target="_blank" rel="noopener" aria-label="SapiensID: Code">Code</a><a class="zoom" href="/assets/img/research/sapiensid-original.webp" aria-label="SapiensID: View original figure">View original figure</a></p>
+  </div>
+  <div class="model next">
+    <h3>SapiensID 2.0 <span>NeurIPS 2026</span></h3>
+    <p>Semantic supervision helps the model distinguish identity from clothing cues. Temporal modeling extends recognition to gait.</p>
+    <p class="links"><a href="https://arxiv.org/abs/2608.10497" target="_blank" rel="noopener" aria-label="SapiensID 2.0: Paper">Paper</a></p>
+  </div>
+</div>
+<figure class="feature">
+  <div class="plate light cases">
+    <div class="case">
+      <div class="photos faces"><img src="/assets/img/research/sid2-face-1.webp" alt="Portrait of a woman with short dark hair." width="169" height="173" ><img src="/assets/img/research/sid2-face-2.webp" alt="Portrait of a man with short dark hair." width="169" height="173" ></div>
+      <h4>Two different faces</h4>
+      <dl><div><dt>SapiensID</dt><dd>High similarity</dd></div><div class="now"><dt>SapiensID 2.0</dt><dd>Low similarity</dd></div></dl>
+    </div>
+    <div class="case">
+      <div class="photos"><img src="/assets/img/research/sid2-body-1.webp" alt="A man in an olive jacket in a station." width="169" height="337" ><img src="/assets/img/research/sid2-body-2.webp" alt="A woman in an olive jacket in a street market." width="169" height="337" ></div>
+      <h4>Similar clothing</h4>
+      <dl><div><dt>SapiensID</dt><dd>High similarity</dd></div><div class="now"><dt>SapiensID 2.0</dt><dd>Low similarity</dd></div></dl>
+    </div>
+    <div class="case">
+      <div class="photos" role="img" aria-label="Three video frames of a person walking, seen from behind."><img src="/assets/img/research/sid2-gait-1.webp" alt="" width="153" height="319" ><img src="/assets/img/research/sid2-gait-2.webp" alt="" width="147" height="319" ><img src="/assets/img/research/sid2-gait-3.webp" alt="" width="147" height="319" ></div>
+      <h4>Gait across video frames</h4>
+      <dl><div><dt>SapiensID</dt><dd>Averages the frames</dd></div><div class="now"><dt>SapiensID 2.0</dt><dd>Models the motion between them</dd></div></dl>
+    </div>
+  </div>
+  <figcaption>The first two examples show how appearance can lead to false matches. The third shows how SapiensID 2.0 uses motion across video frames for gait recognition. Illustrative examples, adapted from Figure 1 of <a href="https://arxiv.org/abs/2608.10497" target="_blank" rel="noopener">SapiensID 2.0</a>. <a class="zoom" href="/assets/img/research/sapiensid2-original.webp" data-title="SapiensID 2.0">View original figure</a></figcaption>
+</figure>
+<div class="finding-row">
+  <div>
+    <h3>Gait recognition when clothing changes</h3>
+    <p>SapiensID 2.0 was trained on web images and tested on the CCPG gait benchmark without further training. Rank-1 accuracy rose in all four settings, most when the full outfit changed.</p>
+    <p class="fine">On CCVID, a video benchmark, the clothing-change result was mixed. Mean average precision rose from 72.2% to 78.0%, while Rank-1 accuracy stayed at about 88.7%.</p>
+  </div>
+  <div class="chart">
+    <p class="chart-title">Rank-1 accuracy on CCPG, by what changed (%)</p>
+    <p class="legend"><span class="a">SapiensID</span><span class="b">SapiensID 2.0</span></p>
+    <dl class="dumbbell"><div><dt>Full outfit</dt><dd style="--a: 33.9; --b: 60.8"><i class="span"></i><i class="dot a"></i><i class="dot b"></i><span class="va">33.9</span><span class="vb">60.8</span></dd></div><div><dt>Top only</dt><dd style="--a: 45.0; --b: 60.8"><i class="span"></i><i class="dot a"></i><i class="dot b"></i><span class="va">45.0</span><span class="vb">60.8</span></dd></div><div><dt>Trousers only</dt><dd style="--a: 75.2; --b: 86.4"><i class="span"></i><i class="dot a"></i><i class="dot b"></i><span class="va">75.2</span><span class="vb">86.4</span></dd></div><div class="tight"><dt>Bag only</dt><dd style="--a: 90.2; --b: 91.6"><i class="span"></i><i class="dot a"></i><i class="dot b"></i><span class="va">90.2</span><span class="vb">91.6</span></dd></div></dl>
+    <p class="axis"><span>0</span><span>50</span><span>100</span></p>
+  </div>
 </div>
 
-      <figcaption>Three videos of one person. The blue shirt separates the first video from the others, although the person is the same (HAMoBE, ICCV 2025). <a href="/assets/img/research/clothing-change.webp" target="_blank" rel="noopener">View full size</a></figcaption>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </section>
+  
+  <section class="theme">
+    <div class="theme-head"><h2 id="s-recognition-across-observations">Recognition Across Observations</h2></div>
+    <p class="theme-question">Which cues still identify someone when distance, viewpoint, or clothing changes?</p>
+    <p class="prose"><a href='https://arxiv.org/abs/2505.04616' target='_blank' rel='noopener'>FarSight 2.0</a> combines face, body shape, and gait to recognize people in long-range outdoor video, at distances up to 1,000 m and from the air. Its test data also include people who are not in the gallery.</p>
+    
+<figure>
+  <div class="range" role="group" aria-label="Eight outdoor views of people, labeled by distance">
+    <div><img src="/assets/img/research/distance-1.webp" alt="" width="292" height="146" loading="lazy"><p>100 m</p></div>
+    <div><img src="/assets/img/research/distance-2.webp" alt="" width="292" height="146" loading="lazy"><p>270 m</p></div>
+    <div><img src="/assets/img/research/distance-3.webp" alt="" width="292" height="146" loading="lazy"><p>370 m</p></div>
+    <div><img src="/assets/img/research/distance-4.webp" alt="" width="292" height="146" loading="lazy"><p>600 m</p></div>
+    <div><img src="/assets/img/research/distance-5.webp" alt="" width="292" height="146" loading="lazy"><p>800 m</p></div>
+    <div><img src="/assets/img/research/distance-6.webp" alt="" width="292" height="146" loading="lazy"><p>1,000 m</p></div>
+    <div><img src="/assets/img/research/distance-7.webp" alt="" width="292" height="146" loading="lazy"><p>Close range</p></div>
+    <div><img src="/assets/img/research/distance-8.webp" alt="" width="292" height="146" loading="lazy"><p>Drone</p></div>
+  </div>
+  <figcaption>Outdoor views from close range to 1,000 m and from a drone, in the IARPA BRIAR data used to test <a href="https://arxiv.org/abs/2505.04616" target="_blank" rel="noopener">FarSight 2.0</a>.</figcaption>
+</figure>
+<figure class="feature">
+  <div class="plate light trio">
+    <div><img src="/assets/img/research/clothing-1.webp" alt="Three frames of a man walking in a blue shirt." width="484" height="336" loading="lazy"><p>Video 1, walking<span>Blue shirt</span></p></div>
+    <div><img src="/assets/img/research/clothing-2.webp" alt="Three frames of the same man standing in a white shirt." width="484" height="336" loading="lazy"><p>Video 2, standing<span>White shirt</span></p></div>
+    <div><img src="/assets/img/research/clothing-3.webp" alt="Three frames of the same man walking in the white shirt." width="484" height="336" loading="lazy"><p>Video 3, walking<span>White shirt</span></p></div>
+  </div>
+  <figcaption>Three videos of one person. The blue shirt separates the first video from the others, although the person is the same (<a href="https://arxiv.org/abs/2508.05038" target="_blank" rel="noopener">HAMoBE</a>, ICCV 2025). <a class="zoom" href="/assets/img/research/clothing-change.webp" data-title="HAMoBE">View original figure</a></figcaption>
+</figure>
 
-    </figure>
+    
+    
     
     
     
@@ -327,13 +376,22 @@
     </div>
     
     <p class="links"><strong>IDSelect</strong><a href="https://vilab-group.com/project/idselect/" target="_blank" rel="noopener" aria-label="IDSelect: Project">Project</a><a href="https://arxiv.org/abs/2602.18990" target="_blank" rel="noopener" aria-label="IDSelect: Paper">Paper</a><a href="https://github.com/VILab-Drexel/IDSelect" target="_blank" rel="noopener" aria-label="IDSelect: Code">Code</a></p>
-    <p class="links"><strong>Related</strong><a href="https://arxiv.org/abs/2505.04616" target="_blank" rel="noopener">FarSight 2.0</a><a href="https://arxiv.org/abs/2504.04708" target="_blank" rel="noopener">SapiensID</a><a href="https://arxiv.org/abs/2608.10497" target="_blank" rel="noopener">SapiensID 2.0</a></p>
+    
   </section>
   
   <section class="theme">
     <div class="theme-head"><h2 id="s-synthetic-identity">Synthetic Identity</h2></div>
     <p class="theme-question">Can a synthetic face have an identity of its own without matching an enrolled person?</p>
-    <p class="prose">AI agents and robots may one day need faces of their own, and generated faces already serve as training data for recognition. BIP reserves an identity first and renders the face second, so the check against real people comes before any image exists.</p>
+    <p class="prose">Generated faces already serve as training data for recognition, and AI agents and robots may need faces of their own. Biometric Identity Provisioning (BIP) reserves an identity first and renders the face second, so the check against enrolled people comes before any image exists.</p>
+    
+<figure>
+  <div class="visual pair">
+    <img src="/assets/img/research/bip-task.webp" alt="AI agents, humanoid robots, and digital employees receive virtual IDs that must not collide with a gallery of real IDs." width="830" height="664" loading="lazy">
+    <img src="/assets/img/research/bip-map.webp" alt="A map where virtual identities, drawn as green stars, sit in the gaps between dashed circles around real identities." width="754" height="560" loading="lazy">
+  </div>
+  <figcaption>In the map, the dashed circle around each enrolled person (R) is the matching threshold. A face inside it would be accepted as that person, so virtual identities (green) are placed only in the gaps (BIP, NeurIPS 2026 Oral). <a class="zoom" href="/assets/img/research/bip.webp" data-title="BIP">View original figure</a></figcaption>
+</figure>
+
     
     
     
@@ -358,24 +416,18 @@
     <p class="theme-question">Has this face been altered, and what has a detector really learned?</p>
     <p class="prose">We develop methods that detect altered faces, show where the change was made, and ask which model produced a given image or text. We also examine the benchmarks used to judge such detectors.</p>
     
+<figure>
+  <div class="plate light quad">
+    <div><p>Real face</p><img src="/assets/img/research/forgery-1.webp" alt="A man, unaltered. The map below is black." width="227" height="454" loading="lazy"><p class="verdict">Real</p></div>
+    <div><p>Expression swap</p><img src="/assets/img/research/forgery-2.webp" alt="The same man with a different expression. The map highlights the mouth and eyes." width="227" height="454" loading="lazy"><p class="verdict">Altered</p></div>
+    <div><p>Identity swap</p><img src="/assets/img/research/forgery-3.webp" alt="The same man with another face. The map highlights the whole face." width="227" height="454" loading="lazy"><p class="verdict">Altered</p></div>
+    <div><p>Changed attributes</p><img src="/assets/img/research/forgery-4.webp" alt="The same man with dark hair and glasses. The map highlights the hair and glasses." width="227" height="454" loading="lazy"><p class="verdict">Altered</p></div>
+  </div>
+  <figcaption>A real face and three manipulations of it. Below each face, the detector’s attention map shows in white the regions it marks as altered (<a href="https://arxiv.org/abs/1910.01717" target="_blank" rel="noopener">Digital Face Manipulation</a>, CVPR 2020). <a class="zoom" href="/assets/img/research/face-forgery.webp" data-title="Digital Face Manipulation">View original figure</a></figcaption>
+</figure>
+
     
     
-    <figure>
-      
-
-
-
-<div class="visual">
-  
-  
-  <img src="/assets/img/research/face-forgery.webp" alt="A real face and three altered versions with a swapped expression, a swapped identity, and changed attributes. Below each, a map highlights the altered region." width="1288" height="697" loading="lazy">
-  
-  
-</div>
-
-      <figcaption>A real face, three manipulations of it, and the regions the detector marks as altered (CVPR 2020).</figcaption>
-
-    </figure>
     
     
     

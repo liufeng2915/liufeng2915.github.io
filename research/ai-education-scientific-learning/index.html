@@ -47,7 +47,7 @@
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798293066">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798295117">
 <link rel="canonical" href="https://liufeng2915.github.io/research/ai-education-scientific-learning/">
 
 <!-- Theming-->
@@ -236,38 +236,28 @@
 
   <div class="home-main">
     
-<div class="research-page">
+<div class="research-page v2">
 
   <header class="topic-head">
     <h1>AI for Education and Scientific Learning</h1>
-    <p class="lead-question">Can AI help teachers see how students think, not only whether an answer is right?</p>
-    <p class="finding">We generate simulated student work that teachers can practice on, and we test whether AI can follow what happens in a science lesson. In both, the evidence stays visible so that a teacher can check it.</p>
+    <p class="lead-question">What can drawings and classroom videos reveal about how students reason about science?</p>
+    <p class="finding">We generate simulated student work for teacher practice and test whether AI can follow a science lesson on video. In both, the evidence stays visible so that a teacher can check it.</p>
   </header>
-
-  <figure class="hero">
-    
-
-
-
-<p class="swipe">Swipe the figure sideways to see all of it</p><div class="visual wide" tabindex="0" role="group" aria-label="Figure, scrolls sideways on small screens">
   
-  
-  <img src="/assets/img/research/drawing-diagnosis.webp" alt="An example for grade 3: a drawing of two sunflowers, one watered and one wilting, a concept map that links features of the drawing to understanding, and a list of evidence statements." width="1800" height="944">
-  
-  
-</div>
-
-    
-    <dl class="figure-key">
-      <div><dt>(a) The drawing</dt><dd>Look at the second plant. It is shorter and wilting.</dd></div><div><dt>(b) The reasoning</dt><dd>The map records that feature and links it to an understanding that plants need water.</dd></div><div><dt>(c) The teacher's evidence</dt><dd>The matching statement is that differences in watering cause visible differences.</dd></div>
+<figure class="hero drawing">
+  <div class="drawing-grid">
+    <div class="visual"><img src="/assets/img/research/drawing-plants.webp" alt="Crayon drawing. A watering can pours water beside a tall sunflower. A second, shorter sunflower droops next to a watering can that stands on the ground." width="1600" height="1054" ></div>
+    <dl class="notes">
+      <div><dt>Visible evidence</dt><dd>The second plant is shorter and wilting.</dd></div>
+      <div><dt>Possible interpretation</dt><dd>The student understands that plants need enough water to grow tall.</dd></div>
+      <div><dt>Question for the student</dt><dd>What made the second plant look different?</dd></div>
     </dl>
-    
-    <figcaption>A simulated third-grade drawing about watering plants (DrawSim-PD, AIED 2026). No real student's work is shown. <a href="/assets/img/research/drawing-diagnosis.webp" target="_blank" rel="noopener">View full size</a></figcaption>
+  </div>
+  <figcaption>A simulated third-grade drawing, not a real student’s work. Evidence and interpretation follow the concept map published with it. The question is an example written for this page. From <a href="https://arxiv.org/abs/2602.01578" target="_blank" rel="noopener">DrawSim-PD</a>, AIED 2026. <a class="zoom" data-title="DrawSim-PD" href="/assets/img/research/drawing-diagnosis.webp">View complete figure</a></figcaption>
+</figure>
 
-  </figure>
 
   <span class="anchor" id="s-research-vision"></span>
-  <p class="prose vision">Teachers read student thinking every day, but time is short and good examples are hard to share. Our long-term goal is AI that supports the judgment of educators and does not replace it.</p>
 
   <span class="anchor" id="s-research-themes"></span>
   <span class="anchor" id="s-featured-projects"></span>
@@ -285,21 +275,15 @@
     
     
     
-    <div class="result">
-      <p class="result-text"><strong>Result</strong> The collection has 10,000 artifacts on 100 science topics, from kindergarten to grade 12, at four levels of performance. Teachers found the science topics well aligned. They were less sure that a drawing looked right for its grade.</p>
-      
-
-<div class="result-table" tabindex="0" role="group" aria-label="Table: Teacher ratings of 480 artifacts">
-<table>
-  <caption>Teacher ratings of 480 artifacts</caption>
-  <thead><tr><th scope="col">Question</th><th scope="col">Yes</th><th scope="col">Partly</th><th scope="col">No</th></tr></thead>
-  <tbody><tr><th scope="row">Does the topic match the science standard?</th><td>89.6%</td><td>8.8%</td><td>1.7%</td></tr><tr><th scope="row">Does the drawing show the core idea?</th><td>84.2%</td><td>13.8%</td><td>2.1%</td></tr><tr><th scope="row">Does it match the assigned performance level?</th><td>73.8%</td><td>19.2%</td><td>7.1%</td></tr><tr><th scope="row">Does it look plausible for the grade?</th><td>60.4%</td><td>32.9%</td><td>6.7%</td></tr></tbody>
-</table>
+    <p class="prose">The collection has 10,000 artifacts on 100 science topics, from kindergarten to grade 12, at four levels of performance. Teachers found the topics well aligned with the standards. They were less sure that a drawing looked right for its grade.</p>
+    
+<div class="chart wide-chart">
+  <p class="chart-title">Teacher ratings of 480 simulated artifacts (%)</p>
+  <p class="legend stack"><span class="b">Yes</span><span class="a">Partly</span><span class="c">No</span></p>
+  <dl class="stacked"><div><dt>Topic matches the science standard</dt><dd><i class="b" style="flex-grow: 89.6"><span>89.6</span></i><i class="a" style="flex-grow: 8.8"><span>8.8</span></i><i class="c" style="flex-grow: 1.7"><span>1.7</span></i></dd></div><div><dt>Drawing shows the core idea</dt><dd><i class="b" style="flex-grow: 84.2"><span>84.2</span></i><i class="a" style="flex-grow: 13.8"><span>13.8</span></i><i class="c" style="flex-grow: 2.1"><span>2.1</span></i></dd></div><div><dt>Drawing fits the assigned performance level</dt><dd><i class="b" style="flex-grow: 73.8"><span>73.8</span></i><i class="a" style="flex-grow: 19.2"><span>19.2</span></i><i class="c" style="flex-grow: 7.1"><span>7.1</span></i></dd></div><div><dt>Drawing looks plausible for the grade</dt><dd><i class="b" style="flex-grow: 60.4"><span>60.4</span></i><i class="a" style="flex-grow: 32.9"><span>32.9</span></i><i class="c" style="flex-grow: 6.7"><span>6.7</span></i></dd></div></dl>
+  <p class="fine">Feasibility study with six current and former science teachers and one rating per artifact. The ratings describe the artifacts. They do not show that teachers or students learned more.</p>
 </div>
 
-      <p class="result-note">Feasibility study with six current and former science teachers, one rating per artifact. The ratings describe the artifacts. They do not show that teachers or students learned more.</p>
-    </div>
-    
     <p class="links"><strong>DrawSim-PD</strong><a href="https://vilab-group.com/project/drawsim-pd/" target="_blank" rel="noopener" aria-label="DrawSim-PD: Project">Project</a><a href="https://arxiv.org/abs/2602.01578" target="_blank" rel="noopener" aria-label="DrawSim-PD: Paper">Paper</a></p>
     <p class="links"><strong>Related</strong><a href="https://researchdiscovery.drexel.edu/esploro/outputs/conferencePoster/Automatically-Assess-Elementary-Students-Hand-Drawn-Scientific/991022092222604721" target="_blank" rel="noopener">Scoring hand-drawn models by elementary students (ICLS 2023 poster)</a></p>
   </section>

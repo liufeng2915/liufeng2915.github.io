@@ -47,7 +47,7 @@
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798293066">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798295117">
 <link rel="canonical" href="https://liufeng2915.github.io/research/physical-human-intelligence/">
 
 <!-- Theming-->
@@ -216,7 +216,7 @@
       
       
       
-      <a href="#s-skill-and-physical-function"><span>Skill and Physical Function</span></a>
+      <a href="#s-biomechanics-grounded-vision-language-models"><span>Biomechanics-Grounded Vision–Language Models</span></a>
       
       
       
@@ -236,51 +236,59 @@
 
   <div class="home-main">
     
-<div class="research-page">
+<div class="research-page v2">
 
   <header class="topic-head">
     <h1>3D Human Modeling and Measurement</h1>
-    <p class="lead-question">How much can we learn about the human body from visual observations alone?</p>
-    <p class="finding">A camera records the surface of a moving body. From that surface we can estimate 3D shape, and with an anatomical model we can infer which muscles would explain an expression. We keep these levels apart, because only the first is observed.</p>
+    <p class="lead-question">How accurately can 3D models capture the way a person moves?</p>
+    <p class="finding">We reconstruct human shape and motion from images and video and study how errors in reconstruction affect measurements of physical function.</p>
   </header>
-
-  <figure class="hero">
-    
-
-
-
-<p class="swipe">Swipe the figure sideways to see all of it</p><div class="visual wide" tabindex="0" role="group" aria-label="Figure, scrolls sideways on small screens">
   
-  
-  <img src="/assets/img/research/myoflame.webp" alt="A gray 3D face with an open mouth is turned into a skull, a face with colored muscles, and a bar chart of the most active muscles." width="1800" height="506">
-  
-  
-</div>
+<figure class="hero">
+  <div class="plate myoflame">
+    <div class="layers">
+      <div class="layer in"><p class="tag">Input</p><img src="/assets/img/research/myoflame-skin.webp" alt="Gray 3D face with an open mouth, fitted with FLAME." width="560" height="640" ><p>Fitted geometry<span>Estimated from the face</span></p></div>
+      <div class="layer"><p class="tag">MyoFLAME output</p><img src="/assets/img/research/myoflame-skull.webp" alt="Matching skull with an open jaw." width="560" height="640" ><p>Skull<span>Predicted from face shape</span></p></div>
+      <div class="layer"><p class="tag">&nbsp;</p><img src="/assets/img/research/myoflame-muscle.webp" alt="Face with its muscles exposed. Each muscle has its own color." width="560" height="640" ><p>Muscles<span>Colors identify each muscle</span></p></div>
+    </div>
+    <div class="activation">
+      <p class="tag">Estimated activation</p>
+      <dl class="hbars">
+        <div><dt>Nasalis, transverse</dt><dd><i style="width: 100%"></i></dd></div>
+        <div><dt>Frontalis, inner</dt><dd><i style="width: 74%"></i></dd></div>
+        <div><dt>Frontalis, outer</dt><dd><i style="width: 67%"></i></dd></div>
+      </dl>
+      <p class="fine">The three strongest pairs for this expression, relative to the first. Left and right are nearly equal.</p>
+    </div>
+  </div>
+  <figcaption>MyoFLAME estimates muscle activation from facial geometry using a biomechanical model. Bar length shows a model estimate, not a direct muscle recording. Adapted from <a href="https://arxiv.org/abs/2612.18467" target="_blank" rel="noopener">MyoFLAME</a>, SIGGRAPH Asia 2026. <a class="zoom" data-title="MyoFLAME" href="/assets/img/research/myoflame.webp">View original figure</a></figcaption>
+</figure>
 
-    
-    <dl class="figure-key">
-      <div><dt>Observed</dt><dd>The moving surface of the face, as a camera or scanner sees it</dd></div><div><dt>Estimated</dt><dd>The gray 3D face on the left, fitted to that surface</dd></div><div><dt>Inferred</dt><dd>The skull and the muscle activation, from an anatomical model</dd></div>
-    </dl>
-    
-    <figcaption>MyoFLAME (SIGGRAPH Asia 2026) starts from a fitted 3D face (left) and returns a skull, a muscle layer, and a ranking of the muscles that best explain the expression (right). The bars are model estimates, not recordings of muscle activity. <a href="/assets/img/research/myoflame.webp" target="_blank" rel="noopener">View full size</a></figcaption>
-
-  </figure>
 
   <span class="anchor" id="s-research-vision"></span>
-  <p class="prose vision">Our long-term goal is to make computer vision a reliable scientific instrument for studying movement in everyday settings. That requires knowing which quantities a video can give us, how accurate they are, and when they support a conclusion about physical function.</p>
 
   <span class="anchor" id="s-research-themes"></span>
   <span class="anchor" id="s-featured-projects"></span>
   
   <section class="theme">
     <div class="theme-head"><h2 id="s-human-geometry-and-anatomy">Human Geometry and Anatomy</h2></div>
-    <p class="theme-question">What can the shape of a surface tell us about what lies beneath it?</p>
-    <p class="prose">We build statistical and neural models of the face and body, reconstruct them from images, and find matching points across raw scans. MyoFLAME adds anatomy to this work. It links the skin to the skull and facial muscles through inverse physics.</p>
+    <p class="prose">We build statistical and neural models of the face and body, fit them to images, and register raw 3D scans. MyoFLAME adds anatomy to a fitted face. For any FLAME face, it returns 42 named muscle coordinates with a matching skull and skin surface.</p>
     
     
     
-    <figure>
+    
+    
+    
+    
+    
+    
+    <p class="fine">The training data contain no electrical recordings of muscle activity (EMG). Reading the coordinates as physiological effort would first require calibration against such recordings.</p>
+    <p class="links"><strong>MyoFLAME</strong><a href="https://vilab-group.com/project/myoflame/" target="_blank" rel="noopener" aria-label="MyoFLAME: Project">Project</a><a href="https://arxiv.org/abs/2612.18467" target="_blank" rel="noopener" aria-label="MyoFLAME: Paper">Paper</a><a href="https://github.com/VILab-Drexel/MyoFLAME" target="_blank" rel="noopener" aria-label="MyoFLAME: Code">Code</a></p>
+    <p class="links"><strong>Related</strong><a href="https://arxiv.org/abs/1902.04943" target="_blank" rel="noopener">3D face models from raw scans</a><a href="https://arxiv.org/abs/2010.12320" target="_blank" rel="noopener">Dense shape correspondence</a></p>
+    <details class="more-work">
+      <summary>From a raw face scan to a registered mesh</summary>
       
+      <figure style="max-width: 820px">
 
 
 
@@ -291,31 +299,16 @@
   
   
 </div>
-
-      <figcaption>From a raw face scan to a registered 3D mesh. The color map shows where the mesh departs from the scan, in millimeters (Shape My Face, IJCV 2021).</figcaption>
-
-    </figure>
-    
-    
-    
-    
-    
-    
-    
-    <div class="result">
-      <p class="result-text"><strong>Result</strong> For any face fitted with the widely used FLAME model, MyoFLAME returns 42 named muscle coordinates with a matching skull and skin surface.</p>
-      
-      <p class="result-note">The training data contain no electrical recordings of muscle activity (EMG). Reading the coordinates as physiological effort would first require calibration against such recordings.</p>
-    </div>
-    
-    <p class="links"><strong>MyoFLAME</strong><a href="https://vilab-group.com/project/myoflame/" target="_blank" rel="noopener" aria-label="MyoFLAME: Project">Project</a><a href="https://arxiv.org/abs/2612.18467" target="_blank" rel="noopener" aria-label="MyoFLAME: Paper">Paper</a><a href="https://github.com/VILab-Drexel/MyoFLAME" target="_blank" rel="noopener" aria-label="MyoFLAME: Code">Code</a></p>
-    <p class="links"><strong>Related</strong><a href="https://arxiv.org/abs/2012.09235" target="_blank" rel="noopener">Shape My Face</a><a href="https://arxiv.org/abs/1902.04943" target="_blank" rel="noopener">3D face models from raw scans</a><a href="https://arxiv.org/abs/2010.12320" target="_blank" rel="noopener">Dense shape correspondence</a></p>
+<figcaption>The color map shows where the registered mesh departs from the raw scan, in millimeters (Shape My Face, IJCV 2021).</figcaption>
+</figure>
+      <p class="links"><a href="https://arxiv.org/abs/2012.09235" target="_blank" rel="noopener">Shape My Face paper</a></p>
+    </details>
   </section>
   
   <section class="theme">
     <div class="theme-head"><h2 id="s-measurement-fidelity">Measurement Fidelity</h2><span class="status">Ongoing research</span></div>
     <p class="theme-question">Two reconstructions of the same walk can look nearly identical. Does the knee bend through the same range, and does each foot land at the same moment?</p>
-    <p class="prose">A realistic reconstruction can still give a wrong measurement. We study which biomechanical quantities survive when motion is reconstructed, compressed, or generated. Two quantities show why looking is not enough.</p>
+    <p class="prose">A realistic reconstruction can still give a wrong measurement. We study which biomechanical quantities are preserved when motion is reconstructed, compressed, or generated.</p>
     
     <dl class="levels">
       <div><dt>Knee excursion</dt><dd>The difference between the largest and smallest knee angle in a stride. Smoothing can lower the peak while the skeleton still looks right.</dd></div><div><dt>Step timing</dt><dd>The interval between one foot landing and the next. At 30 frames per second, an error of one frame already moves it by about 0.03 seconds.</dd></div>
@@ -334,14 +327,31 @@
   </section>
   
   <section class="theme">
-    <div class="theme-head"><h2 id="s-skill-and-physical-function">Skill and Physical Function</h2></div>
-    <p class="theme-question">Can a measurement become advice that a person can check?</p>
-    <p class="prose">BioCoach reads joint angles and movement cycles from streaming video. It selects the joints that matter for the exercise, tests them against biomechanical constraints, and writes the feedback in plain language.</p>
+    <span class="anchor" id="s-skill-and-physical-function"></span>
+    <div class="theme-head"><h2 id="s-biomechanics-grounded-vision-language-models">Biomechanics-Grounded Vision–Language Models</h2></div>
+    <p class="prose">We give vision–language models explicit estimates of joint motion, so that their feedback and explanations can refer to how the body moves and not only to how the video looks.</p>
     
-    <div class="beside">
-    
-    <figure>
-      
+<figure class="feature" id="biocoach">
+  <h3>BioCoach <span>Exercise Feedback</span></h3>
+  <div class="plate light biocoach">
+    <div class="strip" role="img" aria-label="Four moments of a jumping jack over 30 seconds. Beside each video frame is the 3D skeleton estimated from it."><div class="frame"><img src="/assets/img/research/biocoach-video-1.webp" alt="" width="113" height="200" loading="lazy"><img src="/assets/img/research/biocoach-skeleton-1.webp" alt="" width="116" height="206" loading="lazy"></div><div class="frame"><img src="/assets/img/research/biocoach-video-2.webp" alt="" width="113" height="200" loading="lazy"><img src="/assets/img/research/biocoach-skeleton-2.webp" alt="" width="116" height="206" loading="lazy"></div><div class="frame"><img src="/assets/img/research/biocoach-video-3.webp" alt="" width="113" height="200" loading="lazy"><img src="/assets/img/research/biocoach-skeleton-3.webp" alt="" width="116" height="206" loading="lazy"></div><div class="frame"><img src="/assets/img/research/biocoach-video-4.webp" alt="" width="113" height="200" loading="lazy"><img src="/assets/img/research/biocoach-skeleton-4.webp" alt="" width="116" height="206" loading="lazy"></div></div>
+    <p class="time"><span>0 s</span><span>30 s</span></p>
+    <div class="lanes">
+      <div class="lane">
+        <p class="lane-name">Video alone <span>Existing vision–language models</span></p>
+        <ol><li>Looking good</li><li>Pay attention to the range of motion in your arms</li><li>Move your arms and legs together</li><li>Pay attention to the range of motion in your arms</li></ol>
+      </div>
+      <div class="lane ours">
+        <p class="lane-name">Video and joint motion <span>BioCoach</span></p>
+        <ol><li>Land softly; keep knees tracking toe; arms overhead &gt; 160 degree</li><li>Raise arms to at least 160–170° shoulder flexion; keep elbows &lt; 15° bend</li><li>Maintain hip–knee–ankle alignment within 5° during landing</li><li>Left–right arm elevation mismatch &gt; 15°, synchronize shoulder flexion</li></ol>
+      </div>
+    </div>
+  </div>
+  <figcaption>For the same jumping jack, BioCoach uses joint motion to give feedback on arm elevation and coordination. The upper row shows feedback from vision–language models using video alone. Comments run in time order and are quoted from Figure 1 of <a href="https://arxiv.org/abs/2603.26938" target="_blank" rel="noopener">BioCoach</a>, CVPR 2026. <a class="zoom" href="/assets/img/research/biocoach-original.webp">View original figure</a></figcaption>
+  <p class="links"><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener" aria-label="BioCoach: Project">Project</a><a href="https://arxiv.org/abs/2603.26938" target="_blank" rel="noopener" aria-label="BioCoach: Paper">Paper</a><a href="https://github.com/VILab-Drexel/BioCoach" target="_blank" rel="noopener" aria-label="BioCoach: Code">Code</a></p>
+  <details class="more-work">
+    <summary>Watch a coaching example</summary>
+    <div class="clip">
 
 
 
@@ -353,29 +363,40 @@
   <button type="button" class="visual-toggle" hidden>Play</button>
   
 </div>
+<p class="fine">A different exercise from the figure above: exercise video, 3D skeleton, and the joint angles estimated from each frame. For this clip, BioCoach reported too much pelvis movement and suggested keeping the pelvis steadier (paraphrased model output, not advice from a trainer).</p></div>
+  </details>
+</figure>
 
-      <figcaption>Exercise video, 3D skeleton, and the joint angles estimated from each frame (BioCoach, CVPR 2026).</figcaption>
-
-    </figure>
     
-    
-    <figure>
-
-<div class="example">
-  
-  <dl class="cells">
-    <div><dt>What the model flags</dt><dd>The pelvis moves too much during the squat and punch sequence.</dd></div><div><dt>What it suggests</dt><dd>Keep the pelvis steadier throughout the movement.</dd></div><div><dt>What a person can check</dt><dd>The skeleton and the joint angles, frame by frame, against the video.</dd></div>
-  </dl>
-</div>
-<figcaption>Paraphrased from feedback that BioCoach generated for this video. It is model output, not advice from a trainer.</figcaption></figure>
-    
+<figure class="feature" id="biogait-vlm">
+  <h3>BioGait-VLM <span>Clinical Gait Assessment</span></h3>
+  <div class="plate light biogait">
+    <div class="inputs">
+      <div class="input"><p class="lane-name">Video</p><div class="one"><img src="/assets/img/research/biogait-video-2.webp" alt="Side view of a person walking past a plain wall." width="240" height="135" loading="lazy"></div><p>What the walk looks like in each frame</p></div>
+      <div class="input"><p class="lane-name">Timing</p><div class="seq" role="img" aria-label="Three frames of the same walk in time order."><img src="/assets/img/research/biogait-video-1.webp" alt="" width="240" height="135" loading="lazy"><img src="/assets/img/research/biogait-video-2.webp" alt="" width="240" height="135" loading="lazy"><img src="/assets/img/research/biogait-video-3.webp" alt="" width="240" height="135" loading="lazy"></div><p>How the walk changes from frame to frame</p></div>
+      <div class="input"><p class="lane-name">Joint motion</p><div class="bones" role="img" aria-label="Three frames with an estimated 3D skeleton drawn over the person."><img src="/assets/img/research/biogait-skeleton-1.webp" alt="" width="128" height="314" loading="lazy"><img src="/assets/img/research/biogait-skeleton-2.webp" alt="" width="128" height="314" loading="lazy"><img src="/assets/img/research/biogait-skeleton-3.webp" alt="" width="128" height="314" loading="lazy"></div><p>Estimated 3D angles, such as pelvis tilt, written as text the model can read</p></div>
     </div>
+    <p class="fuse"><span>BioGait-VLM</span></p>
+    <div class="outputs">
+      <div><p class="lane-name">Gait class</p><p class="big">Normal</p><p>One of eight classes, including Parkinsonian, myopathic, and cerebral palsy gait</p></div>
+      <div><p class="lane-name">Written explanation</p><blockquote>“Spatiotemporal symmetry preserved; posture stable. Smooth, coordinated gait without observable deviations.”</blockquote></div>
+    </div>
+  </div>
+  <figcaption>BioGait-VLM combines video, temporal information, and estimates of joint motion to classify gait patterns and explain its predictions. This is a simplified view of the method diagram, and the output shown is the diagram’s example. Adapted from Figure 1 of <a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener">BioGait-VLM</a>, MICCAI 2026. <a class="zoom" href="/assets/img/research/gait-pipeline.webp">View full architecture</a></figcaption>
+  <p class="links"><a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener" aria-label="BioGait-VLM: Project">Project</a><a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener" aria-label="BioGait-VLM: Paper">Paper</a><a href="/research/ai-health-human-performance/">Clinical example and evaluation</a></p>
+</figure>
+
     
     
     
     
-    <p class="links"><strong>BioCoach</strong><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener" aria-label="BioCoach: Project">Project</a><a href="https://arxiv.org/abs/2603.26938" target="_blank" rel="noopener" aria-label="BioCoach: Paper">Paper</a><a href="https://github.com/VILab-Drexel/BioCoach" target="_blank" rel="noopener" aria-label="BioCoach: Code">Code</a></p>
-    <p class="links"><strong>Related</strong><a href="/research/ai-health-human-performance/">Clinical gait assessment with BioGait-VLM</a></p>
+    
+    
+    
+    
+    
+    
+    
   </section>
   
 

@@ -66,8 +66,49 @@
   function reveal() {
     var target = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1)));
     var list = target && target.closest('details.papers');
-    if (list) { list.open = true; target.scrollIntoView(); }
+    if (list) { list.classList.add('at-once'); list.open = true; target.scrollIntoView(); }
   }
   window.addEventListener('hashchange', reveal);
   reveal();
+})();
+
+// Full-size view of a figure. Without script, or with a modifier key, the
+// link opens the image file itself.
+(function () {
+  if (!window.HTMLDialogElement) return;
+  var view, opener;
+  function build() {
+    view = document.createElement('dialog');
+    view.className = 'figure-view';
+    view.innerHTML = '<div class="bar"><p id="figure-view-title"></p><button type="button" class="size" aria-pressed="false">Actual size</button>' +
+      '<a target="_blank" rel="noopener">Open image file</a><button type="button" class="close-view">Close</button></div>' +
+      '<div class="scroll" tabindex="0"><img alt=""></div>';
+    view.setAttribute('aria-labelledby', 'figure-view-title');
+    document.body.appendChild(view);
+    view.querySelector('.close-view').addEventListener('click', function () { view.close(); });
+    view.querySelector('.size').addEventListener('click', function () {
+      this.setAttribute('aria-pressed', String(view.classList.toggle('actual')));
+    });
+    view.addEventListener('click', function (e) { if (e.target === view) view.close(); });
+    view.addEventListener('close', function () { if (opener) opener.focus(); });
+  }
+  document.querySelectorAll('.v2 a.zoom').forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
+      e.preventDefault();
+      if (!view) build();
+      opener = a;
+      view.classList.remove('actual');
+      view.querySelector('.size').setAttribute('aria-pressed', 'false');
+      var box = a.closest('figure, .model, .theme');
+      var head = box && box.querySelector('h3');
+      var name = a.dataset.title || (head && head.firstChild.textContent.trim()) || document.querySelector('h1').textContent.trim();
+      view.querySelector('p').textContent = name + ': original figure';
+      var img = view.querySelector('img');
+      img.src = a.href;
+      img.alt = name + ', original figure from the paper';
+      view.querySelector('.bar a').href = a.href;
+      view.showModal();
+    });
+  });
 })();

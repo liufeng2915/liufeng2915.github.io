@@ -47,7 +47,7 @@
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798293066">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798295117">
 <link rel="canonical" href="https://liufeng2915.github.io/research/generative-multimodal-ai/">
 
 <!-- Theming-->
@@ -208,7 +208,7 @@
       
       
       
-      <a href="#s-generative-ai-for-science"><span>Generative AI for Science</span></a>
+      <a href="#s-organic-crystal-structure-generation"><span>Organic Crystal Structure Generation</span></a>
       
       
       
@@ -236,15 +236,49 @@
 
   <div class="home-main">
     
-<div class="research-page">
+<div class="research-page v2">
 
   <header class="topic-head">
     <h1>Generative AI for the Physical World</h1>
-    <p class="lead-question">Can AI generate things that not only look right, but also hold together, fit together, and work?</p>
-    <p class="finding">Crystal structures are a strict test for a generative model, because each prediction can be compared with a known structure. OrgFlow recovers far more reference structures than an earlier method adapted to the same data. Most are still missed, which shows how much room remains.</p>
+    <p class="lead-question">How can generative models account for geometric and physical constraints?</p>
+    <p class="finding">A molecular graph specifies which atoms are bonded. The same molecule can form different crystal structures. OrgFlow predicts how molecules arrange in a periodic lattice from a molecular graph.</p>
   </header>
 
-  <figure class="hero">
+  <span class="anchor" id="s-research-vision"></span>
+
+  <span class="anchor" id="s-research-themes"></span>
+  <span class="anchor" id="s-featured-projects"></span>
+  
+  <section class="theme">
+    <span class="anchor" id="s-generative-ai-for-science"></span>
+    <div class="theme-head"><h2 id="s-organic-crystal-structure-generation">Organic Crystal Structure Generation</h2><span class="status">Preprint</span></div>
+    <p class="prose">Packing affects the properties of pharmaceuticals and functional materials. OrgFlow is a flow-matching model that respects the symmetry of crystals and uses a loss that keeps bond lengths realistic.</p>
+    
+<figure class="feature">
+  <div class="plate packing">
+    <div><img src="/assets/img/research/crystal-molecule.webp" alt="One aspirin molecule. Carbon atoms are pale blue, oxygen atoms orange, and hydrogen atoms white." width="900" height="675"><p>Molecule<span>The graph gives atoms and bonds.</span></p></div>
+    <div><img src="/assets/img/research/crystal-cell.webp" alt="Four aspirin molecules inside a slanted box drawn in gold." width="900" height="675"><p>Unit cell<span>The model places atoms in a repeating box.</span></p></div>
+    <div><img src="/assets/img/research/crystal-lattice.webp" alt="The same box surrounded by many copies of its molecules in every direction." width="900" height="675"><p>Crystal<span>The box repeats in three dimensions.</span></p></div>
+  </div>
+  <figcaption>The prediction task, illustrated with aspirin form II. This is an <a href="https://www.crystallography.net/cod/2104857.html" target="_blank" rel="noopener">experimental reference structure, COD 2104857</a> (<a href="https://doi.org/10.1107/S0108768110037055" target="_blank" rel="noopener">Chan et al., 2010</a>), not a model prediction.</figcaption>
+</figure>
+
+    
+<div class="finding-row">
+  <div>
+    <h3>More predictions match experiment</h3>
+    <p>Across the full dataset, 10.7% of OrgFlow predictions matched the experimental structure, compared with 0.4% for FlowMM.</p>
+    <p class="fine">A match means that the predicted lattice and atomic positions agree with the known structure within fixed tolerances (pymatgen StructureMatcher). Small and smallest molecules have fewer than 24 and 18 non-hydrogen atoms. FlowMM was designed for inorganic crystals and was retrained here on the same organic data. A match does not show that a crystal is stable or can be made. No prediction was tested in a laboratory.</p>
+  </div>
+  <div class="chart">
+    <p class="chart-title">Predictions that match experiment (%)</p>
+    <p class="legend bars-legend"><span class="a">FlowMM</span><span class="b">OrgFlow</span></p>
+    <dl class="twobars"><div class=first><dt>Full dataset</dt><dd><span class="t a" style="--v: 1.60%"><i></i>0.4</span><span class="t b" style="--v: 42.80%"><i></i>10.7</span></dd></div><div><dt>Drug-like</dt><dd><span class="t a" style="--v: 0.40%"><i></i>0.1</span><span class="t b" style="--v: 87.76%"><i></i>21.9</span></dd></div><div><dt>Not drug-like</dt><dd><span class="t a" style="--v: 0.60%"><i></i>0.15</span><span class="t b" style="--v: 61.72%"><i></i>15.4</span></dd></div><div><dt>Small molecules</dt><dd><span class="t a" style="--v: 1.72%"><i></i>0.43</span><span class="t b" style="--v: 68.00%"><i></i>17.0</span></dd></div><div><dt>Smallest molecules</dt><dd><span class="t a" style="--v: 2.00%"><i></i>0.5</span><span class="t b" style="--v: 98.20%"><i></i>24.6</span></dd></div></dl>
+  </div>
+</div>
+<details class="more-work">
+  <summary>Inspect predicted and reference structures</summary>
+  <figure>
     
 
 
@@ -252,30 +286,15 @@
 <div class="visual">
   
   
-  <img src="/assets/img/research/crystals.webp" alt="Three molecules drawn as connected atoms. Predicted structures in green lie almost on top of the true structures in gray." width="1800" height="600">
+  <img src="/assets/img/research/crystals.webp" alt="Three molecules drawn as connected atoms. Predicted structures in green lie almost on top of the reference structures in gray." width="1800" height="600" loading="lazy">
   
   
 </div>
 
-    
-    <dl class="figure-key">
-      <div><dt><i style="background: #5fcf80"></i>Predicted</dt><dd>Structure generated from the molecular graph</dd></div><div><dt><i style="background: #8a8a8a"></i>Reference</dt><dd>Known structure of the same crystal</dd></div>
-    </dl>
-    
-    <figcaption>Three OrgFlow predictions drawn over their reference structures (arXiv preprint, 2026). The rings line up closely. The side groups, where green and gray separate, are harder to predict.</figcaption>
-
+    <figcaption>Three OrgFlow predictions (green) drawn over their reference structures (gray). The rings line up closely. The side groups, where green and gray separate, are harder to predict (arXiv preprint, 2026).</figcaption>
   </figure>
+</details>
 
-  <span class="anchor" id="s-research-vision"></span>
-  <p class="prose vision">We build generative models that take structure seriously. Our long-term goal is generative AI whose results can be tested and used in the physical world, not only viewed.</p>
-
-  <span class="anchor" id="s-research-themes"></span>
-  <span class="anchor" id="s-featured-projects"></span>
-  
-  <section class="theme">
-    <div class="theme-head"><h2 id="s-generative-ai-for-science">Generative AI for Science</h2><span class="status">Preprint</span></div>
-    <p class="theme-question">How will an organic molecule pack into a crystal?</p>
-    <p class="prose">Packing affects how pharmaceuticals and functional materials behave. OrgFlow starts from the molecular graph, respects the symmetry of crystals, and uses a loss that keeps bond lengths realistic.</p>
     
     
     
@@ -284,21 +303,6 @@
     
     
     
-    
-    <div class="result">
-      <p class="result-text"><strong>Result</strong> Across the full dataset, OrgFlow matched 10.7% of reference structures under the study's matching criterion, compared with 0.4% for FlowMM.</p>
-      
-
-<div class="result-table" tabindex="0" role="group" aria-label="Table: Reference structures matched">
-<table>
-  <caption>Reference structures matched</caption>
-  <thead><tr><th scope="col">Test set</th><th scope="col">FlowMM</th><th scope="col">OrgFlow</th></tr></thead>
-  <tbody><tr><th scope="row">Full dataset</th><td>0.4%</td><td>10.7%</td></tr><tr><th scope="row">Drug-like molecules</th><td>0.1%</td><td>21.94%</td></tr><tr><th scope="row">Small molecules</th><td>0.43%</td><td>17%</td></tr></tbody>
-</table>
-</div>
-
-      <p class="result-note">FlowMM was designed for inorganic crystals and was retrained here on organic ones. A match means that a prediction agrees with a known structure within set tolerances. No predicted crystal was tested in a laboratory.</p>
-    </div>
     
     <p class="links"><strong>OrgFlow</strong><a href="https://arxiv.org/abs/2602.20195" target="_blank" rel="noopener" aria-label="OrgFlow: Paper">Paper</a></p>
     
@@ -307,7 +311,7 @@
   <section class="theme">
     <div class="theme-head"><h2 id="s-3d-shape-and-geometry">3D Shape and Geometry</h2></div>
     <p class="theme-question">How much 3D structure can a model learn from 2D images alone?</p>
-    <p class="prose">An image generator can supply many views of an object. We train a 3D model on those views, and an uncertainty module marks the image regions that should not be trusted. TIGER takes a more direct route. It is a diffusion model that generates 3D point clouds, with a denoising network that changes over time.</p>
+    <p class="prose">An image generator can supply many views of an object. We train a 3D model on those views, and an uncertainty module marks the image regions that should not be trusted. TIGER instead generates 3D point clouds directly, using a diffusion model whose denoising network changes over time.</p>
     
     
     
@@ -381,7 +385,7 @@
   
 </div>
 
-      <figcaption>Matching colors mark matching parts. Red marks parts, such as armrests, that the reference chair on the left does not have (NeurIPS 2020 Oral). <a href="/assets/img/research/correspondence.webp" target="_blank" rel="noopener">View full size</a></figcaption>
+      <figcaption>Matching colors mark matching parts. Red marks parts, such as armrests, that the reference chair on the left does not have (NeurIPS 2020 Oral). <a href="/assets/img/research/correspondence.webp" class="zoom" target="_blank" rel="noopener">View full size</a></figcaption>
 
     </figure>
     

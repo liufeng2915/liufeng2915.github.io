@@ -47,7 +47,7 @@
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798293066">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798295117">
 <link rel="canonical" href="https://liufeng2915.github.io/research/ai-health-human-performance/">
 
 <!-- Theming-->
@@ -240,36 +240,32 @@
 
   <div class="home-main">
     
-<div class="research-page">
+<div class="research-page v2">
 
   <header class="topic-head">
     <h1>AI for Health and Human Performance</h1>
-    <p class="lead-question">Can an ordinary video describe how a person moves in terms a clinician can check?</p>
-    <p class="finding">BioGait-VLM states the evidence behind its reading of a walk, such as the timing of each step, so that an expert can agree or disagree. In a small blinded pilot, experts rated its explanations as better grounded in evidence than those of a general model.</p>
+    <p class="lead-question">Which features of gait can clinicians verify in a video-based assessment?</p>
+    <p class="finding">BioGait-VLM classifies gait from video and explains its result with quantities a clinician can check, such as the timing of each step. We evaluate the classification and the explanations separately.</p>
   </header>
-
   <figure class="hero">
     
 
-<div class="example">
+
+
+<div class="visual">
   
-  <p class="example-title">Step time reported by the model</p>
-  <dl class="bars">
-    <div><dt>Left step</dt><dd><i style="width: 62%"></i><span>0.50 s</span></dd></div><div><dt>Right step</dt><dd><i style="width: 100%"></i><span>0.81 s</span></dd></div>
-  </dl>
   
-  <dl class="cells">
-    <div><dt>What the model reports</dt><dd>The left step takes 0.50 s and the right step takes 0.81 s.</dd></div><div><dt>What a clinician can check</dt><dd>The timing of each step, against the video.</dd></div><div><dt>What stays uncertain</dt><dd>The cause of the difference. The timing alone does not explain it.</dd></div>
-  </dl>
+  <img src="/assets/img/research/gait-analysis.webp" alt="A 3D body model with a visible skeleton walks along a mat in a clinic, in place of the recorded person." width="1200" height="600">
+  
+  
 </div>
 
     
-    <figcaption>Paraphrased from an explanation that BioGait-VLM generated for one gait video (Fig. 3 of the paper, MICCAI 2026). This is research output, not a medical diagnosis.</figcaption>
+    <figcaption>A 3D body model fitted to a walking video in an outpatient clinic (BioGait-VLM, MICCAI 2026).</figcaption>
 
   </figure>
 
   <span class="anchor" id="s-research-vision"></span>
-  <p class="prose vision">Many assessments of movement rely on a short visit, a subjective score, or special equipment. Our long-term goal is assessment that is easy to repeat, respects privacy, and supports the judgment of experts.</p>
 
   <span class="anchor" id="s-research-themes"></span>
   <span class="anchor" id="s-featured-projects"></span>
@@ -279,24 +275,18 @@
     <p class="theme-question">Is the model looking at the way a person walks, or at the room?</p>
     <p class="prose">Video models can learn shortcuts from the background. BioGait-VLM adds explicit information about joint motion and is tested on people it has never seen. The study includes patients with degenerative cervical myelopathy (DCM), a spinal cord condition that affects walking.</p>
     
-    
-    
-    <figure>
-      
-
-
-
-<p class="swipe">Swipe the figure sideways to see all of it</p><div class="visual wide" tabindex="0" role="group" aria-label="Figure, scrolls sideways on small screens">
-  
-  
-  <img src="/assets/img/research/gait-pipeline.webp" alt="Diagram: gait videos pass through a temporal branch, a visual branch, and a biomechanical branch. The combined result gives a gait class and a written clinical rationale." width="1800" height="770" loading="lazy">
-  
-  
+<div class="finding-row">
+  <div>
+    <h3>Accuracy on people the model has not seen</h3>
+    <p>BioGait-VLM classified 68.1% of test videos correctly across eight gait classes. TSN, the strongest fine-tuned video model in the study, reached 37.1%.</p>
+    <p class="fine">No participant appears in both training and test data. Classes were uneven in size, and macro F1, the average over classes, was 52.9%.</p>
+  </div>
+  <div class="chart">
+    <p class="chart-title">Accuracy, eight gait classes (%)</p>
+    <dl class="hbars val"><div><dt>TSN</dt><dd><i style="width: 37.1%"></i><span>37.1</span></dd></div><div><dt>BioGait-VLM without joint motion</dt><dd><i style="width: 64.3%"></i><span>64.3</span></dd></div><div class="ours"><dt>BioGait-VLM</dt><dd><i style="width: 68.1%"></i><span>68.1</span></dd></div></dl>
+  </div>
 </div>
 
-      <figcaption>The green branch turns 3D skeletal motion into tokens that the language model reads alongside the video. The output is a gait class and a written explanation. <a href="/assets/img/research/gait-pipeline.webp" target="_blank" rel="noopener">View full size</a></figcaption>
-
-    </figure>
     
     
     
@@ -304,45 +294,48 @@
     
     
     
-    <div class="result">
-      <p class="result-text"><strong>Result</strong> Across eight gait classes, BioGait-VLM reached 68.1% accuracy, compared with 37.1% for the best standard video model in the study.</p>
-      
-      <p class="result-note">Tested on people who were not in the training data. Classes were uneven in size and some remain hard to recognize. The average F1 score over all classes was 52.9%. Without the joint-motion branch, accuracy was 64.3%.</p>
-    </div>
+    
     
     <p class="links"><strong>BioGait-VLM</strong><a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener" aria-label="BioGait-VLM: Project">Project</a><a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener" aria-label="BioGait-VLM: Paper">Paper</a></p>
-    
+    <p class="links"><strong>Related</strong><a href="/research/physical-human-intelligence/#biogait-vlm">How the model works</a></p>
   </section>
   
   <section class="theme">
     <div class="theme-head"><h2 id="s-explanations-clinicians-can-check">Explanations Clinicians Can Check</h2></div>
     <p class="theme-question">Does an explanation cite evidence, or does it only sound right?</p>
-    <p class="prose">We asked experts in DCM to rate explanations without knowing which model wrote them. They compared the full model with a general model and with a version that lacked the joint-motion branch.</p>
     
-    
-    
-    
-    
-    
-    
-    
-    
-    <div class="result">
-      <p class="result-text"><strong>Result</strong> Evidence grounding was rated 4.23 out of 5 for the full model and 2.31 for the general model. Without the joint-motion branch it fell to 1.98.</p>
-      
+<figure class="feature">
+  <div class="plate light steptime">
+    <p class="chart-title">Step time reported by BioGait-VLM for one video</p>
+    <dl>
+      <div><dt>Left step</dt><dd style="--v: 50%"><i></i><span>0.50 s</span></dd></div>
+      <div><dt>Right step</dt><dd style="--v: 80.8%"><i></i><span>0.81 s</span></dd></div>
+    </dl>
+    <p class="axis"><span>0</span><span>0.5</span><span>1 s</span></p>
+  </div>
+  <figcaption>The video allows a clinician to check the timing of each step. Timing alone cannot establish why the two steps differ. Values from a model explanation in Figure 3 of <a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener">BioGait-VLM</a>, MICCAI 2026. Research output, not a medical diagnosis.</figcaption>
+</figure>
 
-<div class="result-table" tabindex="0" role="group" aria-label="Table: Average expert rating, from 1 to 5">
-<table>
-  <caption>Average expert rating, from 1 to 5</caption>
-  <thead><tr><th scope="col">Quality rated</th><th scope="col">General model</th><th scope="col">Without joint motion</th><th scope="col">Full model</th></tr></thead>
-  <tbody><tr><th scope="row">Evidence grounding</th><td>2.31</td><td>1.98</td><td>4.23</td></tr><tr><th scope="row">Explainability</th><td>2.98</td><td>2.12</td><td>3.98</td></tr><tr><th scope="row">Clinical usefulness</th><td>2.46</td><td>1.83</td><td>3.69</td></tr><tr><th scope="row">Consistency</th><td>3.85</td><td>2.13</td><td>4.15</td></tr></tbody>
-</table>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <p class="prose">We asked experts in DCM to rate written explanations. On evidence grounding, they gave the full model 4.23 out of 5 and the general model 2.31. Without the joint-motion input, the rating fell to 1.98.</p>
+    
+<div class="chart wide-chart">
+  <p class="chart-title">Average expert rating, from 1 to 5</p>
+  <p class="legend"><span class="c">Without joint motion</span><span class="a">General model</span><span class="b">Full model</span></p>
+  <dl class="dumbbell rating"><div><dt>Evidence grounding</dt><dd style="--a: 32.8; --b: 80.8; --c: 24.5"><i class="span"></i><i class="dot c"></i><i class="dot a"></i><i class="dot b"></i><span class="sr">Without joint motion 1.98, general model 2.31, full model </span><span class="vb">4.23</span></dd></div><div><dt>Explainability</dt><dd style="--a: 49.5; --b: 74.5; --c: 28.0"><i class="span"></i><i class="dot c"></i><i class="dot a"></i><i class="dot b"></i><span class="sr">Without joint motion 2.12, general model 2.98, full model </span><span class="vb">3.98</span></dd></div><div><dt>Clinical usefulness</dt><dd style="--a: 36.5; --b: 67.2; --c: 20.8"><i class="span"></i><i class="dot c"></i><i class="dot a"></i><i class="dot b"></i><span class="sr">Without joint motion 1.83, general model 2.46, full model </span><span class="vb">3.69</span></dd></div><div><dt>Consistency</dt><dd style="--a: 71.2; --b: 78.8; --c: 28.2"><i class="span"></i><i class="dot c"></i><i class="dot a"></i><i class="dot b"></i><span class="sr">Without joint motion 2.13, general model 3.85, full model </span><span class="vb">4.15</span></dd></div></dl>
+  <p class="axis five"><span>1</span><span>2</span><span>3</span><span>4</span><span>5</span></p>
+  <p class="fine">Pilot study with 52 recordings from six patients and four evaluators. Each evaluator rated 13 different recordings without knowing which model wrote each explanation. No recording was rated twice. The general model is InternVL3.5-1B without further training. The ratings describe the explanations. They do not validate the method for clinical use.</p>
 </div>
 
-      <p class="result-note">Pilot study with 52 recordings from six patients. Each of four evaluators reviewed 13 different recordings, so no recording was rated twice. The general model is InternVL3.5-1B without further training. The ratings describe the explanations. They do not measure diagnostic accuracy or patient outcomes.</p>
-    </div>
-    
-    <p class="links"><strong>BioGait-VLM</strong><a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener" aria-label="BioGait-VLM: Paper, Table 2">Paper, Table 2</a></p>
+    <p class="links"><strong>BioGait-VLM</strong><a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener" aria-label="BioGait-VLM: Paper, Figure 3 and Table 2">Paper, Figure 3 and Table 2</a></p>
     
   </section>
   
@@ -360,7 +353,7 @@
     
     
     <p class="links"><strong>BioCoach</strong><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener" aria-label="BioCoach: Project">Project</a><a href="https://arxiv.org/abs/2603.26938" target="_blank" rel="noopener" aria-label="BioCoach: Paper">Paper</a><a href="https://github.com/VILab-Drexel/BioCoach" target="_blank" rel="noopener" aria-label="BioCoach: Code">Code</a></p>
-    <p class="links"><strong>Related</strong><a href="/research/physical-human-intelligence/#s-skill-and-physical-function">See the video and an example of its feedback</a></p>
+    <p class="links"><strong>Related</strong><a href="/research/physical-human-intelligence/#biocoach">See an example of its feedback</a></p>
   </section>
   
   <section class="theme">
