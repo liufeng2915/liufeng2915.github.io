@@ -47,7 +47,7 @@
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798288013">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798288888">
 <link rel="canonical" href="https://liufeng2915.github.io/research/ai-health-human-performance/">
 
 <!-- Theming-->
@@ -201,75 +201,225 @@
     <p class="sub-back"><a href="/research/">&larr; All research</a></p>
     <h1>AI for Health and Human Performance</h1>
     
-    <nav class="sub-toc sub-topics" aria-label="Research topics">
-      <a href="/research/physical-human-intelligence/">3D Human Modeling and Measurement</a><a href="/research/person-centric-video/">Understanding People in Long, Real-World Video</a><a href="/research/biometrics-digital-identity/">Human Recognition and Digital Identity</a><a href="/research/generative-multimodal-ai/">Generative AI for the Physical World</a><a href="/research/multimodal-embodied-ai/">Multimodal and Embodied AI</a><a href="/research/ai-health-human-performance/" aria-current="page">AI for Health and Human Performance</a><a href="/research/ai-education-scientific-learning/">AI for Education and Scientific Learning</a>
+    <nav class="sub-toc" aria-label="On this page">
+      
+      
+      
+      <a href="#s-research-vision"><span>Research Vision</span></a>
+      
+      
+      
+      <a href="#s-research-themes"><span>Research Themes</span></a>
+      
+      
+      
+      <a href="#s-featured-projects"><span>Featured Projects</span></a>
+      
+      
+      
+      <a href="#s-open-research-questions"><span>Open Research Questions</span></a>
+      
+      
+      
+      <a href="#s-where-it-applies"><span>Where It Applies</span></a>
+      
+      
+      
+      <a href="#s-selected-publications"><span>Selected Publications</span><span class="count">2</span></a>
+      
     </nav>
     
   </aside>
 
   <div class="home-main">
-    <div class="research">
+    
+<div class="research-page">
 
-  <div class="research-intro">
-  <p class="research-problem">Current clinical assessments often rely on short observations,
-  subjective scores, or specialized equipment. We develop interpretable, video-based biomarkers that
-  quantify how an individual moves, changes over time, and responds to intervention.</p>
+  <p class="lead-question">Can an ordinary video show how a person's movement is changing, and why it matters?</p>
+  <figure class="hero">
+    
 
-  <p>This impact area applies our human-modeling and biomechanics research to health, mobility, and
-  human performance. We build interpretable systems &mdash; grounded in biomechanics and explained in
-  language clinicians and patients can act on &mdash; for remote, unobtrusive, and longitudinal
-  assessment.</p>
 
-  <p class="research-note"><strong>How this differs from 3D Human Modeling and Measurement:</strong>
-  That direction asks <em>how</em> machines can understand human bodies and movement.
-  AI for Health and Human Performance <em>applies</em> those capabilities to mobility, rehabilitation,
-  disease monitoring, coaching, and personalized assessment.</p>
+<div class="visual">
+  
+  <img src="/assets/img/research/gait-analysis.webp" alt="A 3D body model with a visible skeleton walks along a mat in a clinic, in place of the recorded person." width="1200" height="600" loading="lazy">
+  
+</div>
+
+    <figcaption>A 3D body model fitted to a walking video in an outpatient clinic (BioGait-VLM, MICCAI 2026).</figcaption>
+  </figure>
+
+  <h2 id="s-research-vision">Research Vision</h2>
+  <p class="prose">Assessments of movement often rely on short observations, subjective scores, or special equipment. Small changes between visits are easy to miss, and much of daily life is never measured.</p><p class="prose">We develop video-based methods that measure how a person moves and explain the result in terms that clinicians, patients, and coaches can check. This work applies our research on 3D human modeling and biomechanics to mobility, rehabilitation, and performance.</p><p class="prose">Our long-term goal is assessment that is easy to repeat, respects privacy, and supports the judgment of experts.</p>
+
+  <h2 id="s-research-themes">Research Themes</h2>
+  
+  <section class="theme">
+    <h3>Clinical Gait Assessment</h3>
+    <p class="theme-question">Is the model looking at the way a person walks, or at the room?</p>
+    <p class="prose">Video models can learn shortcuts from the background. We give the model explicit information about joint motion, and we test it on people it has never seen. Our work includes recordings of patients with degenerative cervical myelopathy, a spinal cord condition that affects walking.</p>
+    
+    
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener">BioGait-VLM</a></p>
+    
+  </section>
+  
+  <section class="theme">
+    <h3>Explanations Clinicians Can Check</h3>
+    
+    <p class="prose">A label alone is hard to trust. We study models that state the evidence behind a result, such as step time and left-right differences, so that an expert can agree or disagree.</p>
+    
+    
+    
+    <figure class="output">
+      <blockquote>Left step time significantly shorter than the right (0.5 vs. 0.81 seconds), indicating potential muscle weakness or coordination issues.</blockquote>
+      <figcaption>Shortened from a gait explanation generated by BioGait-VLM. Research output, not a medical diagnosis.</figcaption>
+    </figure>
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener">BioGait-VLM</a></p>
+    
+  </section>
+  
+  <section class="theme">
+    <h3>Human Performance and Coaching</h3>
+    
+    <p class="prose">Useful feedback is specific and arrives at the right moment. We combine video with 3D skeletal motion to find the joints that matter for an exercise, compare the movement with a reference, and give advice in plain language.</p>
+    
+    
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener">BioCoach</a></p>
+    
+  </section>
+  
+  <section class="theme">
+    <h3>Rehabilitation and Change over Time</h3>
+    
+    <p class="prose">Recovery is a process, not a single test. We aim to follow the same person across weeks and months, and to separate real change from normal variation and measurement error.</p>
+    
+    
+    
+    
+    <p class="theme-projects"><strong>Ongoing research</strong></p>
+  </section>
+  
+
+  <h2 id="s-featured-projects">Featured Projects</h2>
+  <div class="featured">
+  
+  <article class="project main">
+    
+    <figure>
+      
+
+
+<div class="visual">
+  
+  <img src="/assets/img/research/gait-pipeline.webp" alt="Diagram: gait videos pass through a temporal branch, a visual branch, and a biomechanical branch. The combined result gives a gait class and a written clinical rationale." width="1800" height="770" loading="lazy">
+  
+</div>
+
+      <figcaption>Video and skeletal motion are combined to give both a gait class and a written explanation.</figcaption>
+    </figure>
+    
+    <h3>BioGait-VLM</h3>
+    <p class="project-line">Gait assessment that explains its evidence <span>MICCAI 2026</span></p>
+    <p class="prose">Combines video, language, and 3D skeletal motion to classify gait and describe the reasons. In a blinded pilot study on 52 recordings from six patients, four experts rated how well its explanations were grounded in evidence at 4.2 out of 5, compared with 2.3 for a general model.</p>
+    <p class="theme-projects"><a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener" aria-label="BioGait-VLM: Project">Project</a><a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener" aria-label="BioGait-VLM: Paper">Paper</a></p>
+  </article>
+  
+  <article class="project main">
+    
+    <figure>
+      
+
+
+<div class="visual">
+  
+  <video muted loop playsinline preload="none" poster="/assets/img/research/human-motion.webp" width="1200" height="800" aria-label="Three synchronized panels: a person doing squats and punches, the reconstructed 3D skeleton, and a table of joint angles.">
+    <source src="/assets/img/research/human-motion.mp4" type="video/mp4">
+  </video>
+  <button type="button" class="visual-toggle" hidden>Play</button>
+  
+</div>
+
+      <figcaption>From exercise video to 3D skeleton to estimated joint angles.</figcaption>
+    </figure>
+    
+    <h3>BioCoach</h3>
+    <p class="project-line">Exercise coaching grounded in biomechanics <span>CVPR 2026</span></p>
+    <p class="prose">Reads body proportions, joint angles, and movement cycles from streaming video and turns them into precise, personalized feedback.</p>
+    <p class="theme-projects"><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener" aria-label="BioCoach: Project">Project</a><a href="https://arxiv.org/abs/2603.26938" target="_blank" rel="noopener" aria-label="BioCoach: Paper">Paper</a><a href="https://github.com/VILab-Drexel/BioCoach" target="_blank" rel="noopener" aria-label="BioCoach: Code">Code</a></p>
+  </article>
+  
   </div>
 
-  <div class="research-section">
-    <h2 id="s-what-we-work-on">What we work on</h2>
-    <ul class="bullets">
-      <li>Video-based digital biomarkers</li>
-      <li>Clinical gait and mobility assessment</li>
-      <li>Longitudinal tracking of disease and recovery</li>
-      <li>Personalized movement analysis</li>
-      <li>Rehabilitation monitoring</li>
-      <li>Biomechanics-grounded clinical AI</li>
-      <li>Physical coaching and skill assessment</li>
-      <li>Human performance and readiness</li>
-      <li>Remote and unobtrusive health assessment</li>
-      <li>Interpretable vision-language systems for clinicians and patients</li>
-    </ul>
-  </div>
+  <h2 id="s-open-research-questions">Open Research Questions</h2>
+  <ol class="open-questions">
+    <li>How large must a change be before we can trust that it is real?</li><li>How well do methods trained in one clinic work in another, or at home?</li><li>What evidence do clinicians need before they act on a video-based measurement?</li><li>How can we measure movement while protecting the identity of patients?</li>
+  </ol>
 
-  <div class="research-section">
-    <h2 id="s-selected-work">Selected work</h2>
-    <ul class="works">
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2603.08564" target="_blank">BioGait-VLM: A Tri-Modal Vision-Language-Biomechanics Framework for Interpretable Clinical Gait Assessment</a></span>
-        <span class="work-venue">MICCAI 2026</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2603.26938" target="_blank">From 3D Pose to Prose: Biomechanics-Grounded Vision&ndash;Language Coaching</a></span>
-        <span class="work-venue">CVPR 2026</span>
-      </li>
-    </ul>
-  </div>
+  
+  <h2 id="s-where-it-applies">Where It Applies</h2>
+  <ul class="applies">
+    <li>Hospitals and clinics</li><li>Rehabilitation</li><li>Medical devices</li><li>Clinical trials</li><li>Sports medicine</li><li>Remote patient monitoring</li><li>Defense medical and readiness</li>
+  </ul>
+  
 
-  <div class="research-section">
-    <h2 id="s-where-it-applies">Where it applies</h2>
-    <div class="tags">
-      <span class="tag">Hospitals &amp; clinics</span>
-      <span class="tag">Rehabilitation</span>
-      <span class="tag">Medical devices</span>
-      <span class="tag">Clinical trials</span>
-      <span class="tag">Sports medicine</span>
-      <span class="tag">Remote patient monitoring</span>
-      <span class="tag">Defense medical &amp; readiness</span>
+  <h2 id="s-selected-publications">Selected Publications</h2>
+  <ol class="bibliography"><li>
+
+
+
+
+<article class="home-pub" id="chen2026biogait">
+  <img src="/assets/teaser/thumb/biogait.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">MICCAI</span>
+    <h4>BioGait-VLM: A Tri-Modal Vision-Language-Biomechanics Framework for Interpretable Clinical Gait Assessment</h4>
+    <p><a href="https://www.chenerdong.com/" target="_blank" rel="noopener">Erdong Chen*</a>, <a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji*</a>, <a href="https://neurosurgery.wustl.edu/people/jacob-greenberg-md-ms/" target="_blank" rel="noopener">Jacob K. Greenberg</a>, <a href="https://sites.wustl.edu/greenberglab/people/benjamin-steel-bs/" target="_blank" rel="noopener">Benjamin Steel</a>, Faraz Arkam, <a href="https://datasciences.wustl.edu/people/abigail-lewis/" target="_blank" rel="noopener">Abigail Lewis</a>, <a href="https://sites.wustl.edu/greenberglab/people/pranay-singh/" target="_blank" rel="noopener">Pranay Singh</a>, and <strong>Feng Liu</strong></p>
+    <p><em>International Conference on Medical Image Computing and Computer Assisted Intervention</em>, 2026</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2603.08564" target="_blank" rel="noopener">PDF</a>
+      <a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener">Project</a>
+      
+      
+      
     </div>
   </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="ji2026biocoach">
+  <img src="/assets/teaser/thumb/biocoach.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">CVPR</span>
+    <h4>From 3D Pose to Prose: Biomechanics-Grounded Vision-Language Coaching</h4>
+    <p><a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji</a>, <a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://shngjz.github.io/" target="_blank" rel="noopener">Shengjie Zhu</a>, <a href="https://www.egr.msu.edu/~yukong/" target="_blank" rel="noopener">Yu Kong</a>, and <strong>Feng Liu</strong></p>
+    <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2026</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2603.26938" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://openaccess.thecvf.com/content/CVPR2026/papers/Ji_From_3D_Pose_to_Prose_Biomechanics-Grounded_Vision-Language_Coaching_CVPR_2026_paper.pdf" target="_blank" rel="noopener">PDF</a>
+      <a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener">Project</a>
+      <a href="https://github.com/VILab-Drexel/BioCoach" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li></ol>
+  <p class="all-papers"><a class="more" href="/publications/">All publications &rarr;</a></p>
+
+  
+
 
 </div>
+<script src="/assets/js/research.js" defer></script>
 </div>
 
 </div>
