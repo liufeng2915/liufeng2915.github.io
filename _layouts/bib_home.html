@@ -32,9 +32,11 @@
     </p>
     <p><em>{{ entry.journal | default: entry.booktitle }}</em>, {{ entry.year }}</p>
     <div class="home-pub-links">
+      {% if entry.arxiv and entry.arxiv != "" %}<a href="https://arxiv.org/abs/{{ entry.arxiv }}" target="_blank" rel="noopener">arXiv</a>{% endif %}
       {% if entry.pdf and entry.pdf != "" %}<a href="{% if entry.pdf contains '://' %}{{ entry.pdf }}{% else %}{{ entry.pdf | prepend: '/assets/pdf/' | relative_url }}{% endif %}" target="_blank" rel="noopener">PDF</a>{% endif %}
+      {% if entry.website and entry.website != "" %}<a href="{{ entry.website }}" target="_blank" rel="noopener">Project</a>{% endif %}
       {% if entry.code and entry.code != "" %}<a href="{{ entry.code }}" target="_blank" rel="noopener">Code</a>{% endif %}
-      {% if entry.website and entry.website != "" %}<a href="{{ entry.website }}" target="_blank" rel="noopener">Website</a>{% endif %}
+      {% if entry.html and entry.html != "" %}<a href="{{ entry.html }}" target="_blank" rel="noopener">Publisher</a>{% endif %}
     </div>
   </div>
 </article>
