@@ -23,6 +23,10 @@ layout: default
 
   <div class="home-main">
     <section>
+      <a class="home-lab-logo" href="https://vilab-group.com/" target="_blank" rel="noopener">
+        <img class="on-light" src="{{ '/assets/img/vilab-logo.png' | relative_url }}" alt="Visual Intelligence Lab" width="420" height="138">
+        <img class="on-dark" src="{{ '/assets/img/vilab-logo-dark.png' | relative_url }}" alt="Visual Intelligence Lab" width="420" height="138">
+      </a>
       {{ content }}
       <div class="home-grid">
         {% for d in home.directions %}
