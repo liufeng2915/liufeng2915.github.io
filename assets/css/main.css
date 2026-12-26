@@ -1048,6 +1048,33 @@ footer.sticky-bottom .footer-bar .footer-map img {
   margin-top: 12px;
 }
 
+.home-lab-logo {
+  display: block;
+  width: 135px;
+  margin-bottom: 14px;
+}
+.home-lab-logo img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+.home-lab-logo .on-dark {
+  display: none;
+}
+@media (min-width: 600px) {
+  .home-lab-logo {
+    float: right;
+    margin: 0 0 12px 24px;
+  }
+}
+
+html[data-theme=dark] .home-lab-logo .on-light {
+  display: none;
+}
+html[data-theme=dark] .home-lab-logo .on-dark {
+  display: block;
+}
+
 .home .home-more-link {
   display: inline-block;
   margin-top: 18px;
