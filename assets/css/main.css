@@ -666,6 +666,40 @@ d-appendix a:hover, d-appendix a.footnote-backlink:hover {
 .research .workshop .workshop-meta, .research .workshop .workshop-keynotes {
   color: var(--home-muted);
 }
+.research .workshop .workshop-keynotes {
+  margin-top: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--home-line);
+}
+.research .workshop.with-figure {
+  display: grid;
+  gap: 20px 26px;
+}
+@media (min-width: 640px) {
+  .research .workshop.with-figure {
+    grid-template-columns: 210px minmax(0, 1fr);
+  }
+}
+.research .workshop figure {
+  margin: 0;
+}
+.research .workshop img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 4px;
+}
+.research .workshop figcaption {
+  margin-top: 8px;
+  color: var(--home-muted);
+  font-size: 0.82rem;
+  line-height: 1.45;
+}
+@media (max-width: 639px) {
+  .research .workshop figure {
+    max-width: 260px;
+  }
+}
 
 .research-overview figure, .research-page figure {
   margin: 0;
