@@ -34,6 +34,15 @@ themes:
       - {name: FarSight 2.0, url: "https://arxiv.org/abs/2505.04616"}
       - {name: AG-VPReID, url: "https://arxiv.org/abs/2503.08121"}
       - {name: Open-Set Biometrics, url: "https://arxiv.org/abs/2407.16133"}
+      - {name: Aerial survey, url: "https://arxiv.org/abs/2511.17674"}
+  - title: Long, Real-World Video
+    question: Who appears, when do they return, and which moments deserve attention?
+    text: "Cameras record far more video than anyone can watch. We study how to follow people through long footage from many cameras, how to choose the evidence that is worth computing, and when to leave the decision to a person. We are extending this work so that users who are not experts can guide a search with a few example clips and short corrections."
+    projects:
+      - {name: IDSelect, url: "https://arxiv.org/abs/2602.18990"}
+      - {name: HAMoBE, url: "https://arxiv.org/abs/2508.05038"}
+      - {name: AG-VPReID, url: "https://arxiv.org/abs/2503.08121"}
+    status: Ongoing research
   - title: Longitudinal Identity
     question: What stays the same about a person when clothing, activity, and time change?
     text: "Clothing is a strong cue for an hour and a misleading one after a week. We learn representations of body shape and movement that separate lasting traits from temporary appearance."
@@ -113,4 +122,11 @@ open_questions:
   - How can a recognition system know when the evidence is not good enough for a match?
   - How can synthetic identities be useful without imitating or exposing real people?
   - What evidence of authenticity will still hold as generative models improve?
+
+applies:
+  - Public safety
+  - Defense and national security
+  - Large-scale video analytics
+  - Forensics
+  - Smart infrastructure
 ---
