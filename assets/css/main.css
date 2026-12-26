@@ -2448,6 +2448,12 @@ footer.sticky-bottom .footer-bar span {
   color: #dbe5f1;
 }
 footer.sticky-bottom .footer-bar .footer-map {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+footer.sticky-bottom .footer-bar .footer-map .map {
   width: 176px;
   overflow: hidden;
 }
@@ -2456,15 +2462,33 @@ footer.sticky-bottom .footer-bar .footer-map img {
   width: 200px;
   max-width: none;
   height: auto;
-  margin-left: -12px;
+  margin: -5px 0 0 -12px;
+}
+footer.sticky-bottom .footer-bar .footer-map canvas {
+  display: block;
+  width: 176px;
+  height: 12px;
+}
+footer.sticky-bottom .footer-bar .footer-map canvas[hidden] {
+  display: none;
+}
+@media (min-width: 1200px) {
+  footer.sticky-bottom .footer-bar .footer-map {
+    flex-direction: row;
+    gap: 10px;
+  }
 }
 @media (max-width: 859px) {
   footer.sticky-bottom .footer-bar .footer-map {
     order: -1;
     flex: 0 0 100%;
+    align-items: flex-start;
   }
   footer.sticky-bottom .footer-bar .footer-map img {
     margin-left: -14px;
+  }
+  footer.sticky-bottom .footer-bar .footer-map canvas {
+    margin-left: -8px;
   }
 }
 
