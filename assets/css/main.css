@@ -987,7 +987,6 @@ footer.sticky-bottom .footer-bar .footer-map img {
   line-height: 1.38;
 }
 .home-main > section > p:not(.lead-line) {
-  max-width: 720px;
   font-size: 1.06rem;
 }
 .home-main > section > p:not(.lead-line) + p {
@@ -1050,8 +1049,8 @@ footer.sticky-bottom .footer-bar .footer-map img {
 
 .home-lab-logo {
   display: block;
-  width: 135px;
-  margin-bottom: 14px;
+  width: 170px;
+  margin-bottom: 18px;
 }
 .home-lab-logo img {
   display: block;
@@ -1060,12 +1059,6 @@ footer.sticky-bottom .footer-bar .footer-map img {
 }
 .home-lab-logo .on-dark {
   display: none;
-}
-@media (min-width: 600px) {
-  .home-lab-logo {
-    float: right;
-    margin: 0 0 12px 24px;
-  }
 }
 
 html[data-theme=dark] .home-lab-logo .on-light {
