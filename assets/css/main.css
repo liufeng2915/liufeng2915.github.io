@@ -819,9 +819,13 @@ d-appendix a:hover, d-appendix a.footnote-backlink:hover {
   margin-top: 12px;
   font-size: 1rem;
 }
-.home.research-overview .overview-section .projects span {
+.home.research-overview .overview-section .projects strong {
   color: var(--home-ink);
   font-weight: 600;
+}
+.home.research-overview .overview-section .projects .pub-venue {
+  color: var(--home-muted);
+  font-size: 0.9rem;
 }
 .home.research-overview .overview-section .more {
   margin-top: 10px;
@@ -960,6 +964,10 @@ d-appendix a:hover, d-appendix a.footnote-backlink:hover {
 }
 .research-page .links strong {
   color: var(--home-ink);
+}
+.research-page .links .pub-venue {
+  color: var(--home-muted);
+  font-size: 0.9rem;
 }
 .research-page .figure-pair {
   display: grid;
