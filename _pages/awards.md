@@ -12,7 +12,7 @@ importance: 4
   <div class="research-section">
     <h2>Professional Memberships &amp; Affiliations</h2>
     <ul class="bullets">
-      <li>Senior Member, IEEE</li>
+      <li><a href="https://www.ieee.org/membership/senior">Senior Member</a>, IEEE</li>
       <li>Affiliate Member, <a href="https://www.med.upenn.edu/pcmd/affiliate-members#l" target="_blank">Penn Center for Musculoskeletal Disorders</a>, University of Pennsylvania</li>
     </ul>
   </div>
@@ -42,22 +42,22 @@ importance: 4
   <div class="research-section">
     <h2>Editorial Service</h2>
     <ul class="bullets">
-      <li>Associate Editor, IEEE Transactions on Image Processing (TIP)</li>
-      <li>Associate Editor, IEEE Transactions on Information Forensics and Security (T-IFS)</li>
+      <li>Associate Editor, <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83">IEEE Transactions on Image Processing (TIP)</a></li>
+      <li>Associate Editor, <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206">IEEE Transactions on Information Forensics and Security (T-IFS)</a></li>
     </ul>
   </div>
 
   <div class="research-section">
     <h2>Area Chair / Senior Program Committee</h2>
     <ul class="bullets">
-      <li>AAAI 2027</li>
-      <li>NeurIPS 2026</li>
-      <li>ICLR 2026, 2027</li>
-      <li>CVPR 2026, 2027</li>
-      <li>ICASSP 2026, 2027</li>
-      <li>ACM Multimedia 2025, 2026, 2027</li>
-      <li>FG 2024, 2025, 2026</li>
-      <li>IJCNN 2025</li>
+      <li><a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a></li>
+      <li><a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a></li>
+      <li><a href="https://iclr.cc/Conferences/2026">ICLR 2026</a>, <a href="https://iclr.cc/Conferences/2027">2027</a></li>
+      <li><a href="https://cvpr.thecvf.com/Conferences/2026">CVPR 2026</a>, <a href="https://cvpr.thecvf.com/Conferences/2027">2027</a></li>
+      <li><a href="https://2026.ieeeicassp.org/">ICASSP 2026</a>, <a href="https://2027.ieeeicassp.org/">2027</a></li>
+      <li><a href="https://acmmm2025.org/">ACM Multimedia 2025</a>, <a href="https://2026.acmmm.org/">2026</a>, <a href="https://2027.acmmm.org/">2027</a></li>
+      <li><a href="https://fg2024.ieee-biometrics.org/">FG 2024</a>, <a href="https://fg2025.ieee-biometrics.org/">2025</a>, 2026</li>
+      <li><a href="https://2025.ijcnn.org/">IJCNN 2025</a></li>
     </ul>
   </div>
 
@@ -73,10 +73,10 @@ importance: 4
         <span class="work-venue">Physically Grounded Human Perception and Modeling</span>
       </li>
       <li>
-        <span class="work-title">AG-ReID Workshop @ IJCB 2025</span>
+        <span class="work-title"><a href="https://agvpreid25.github.io">AG-ReID</a> Workshop @ IJCB 2025</span>
       </li>
       <li>
-        <span class="work-title">AG-ReID Workshop @ IJCB 2023</span>
+        <span class="work-title"><a href="https://agreid23.github.io">AG-ReID</a> Workshop @ IJCB 2023</span>
       </li>
     </ul>
   </div>

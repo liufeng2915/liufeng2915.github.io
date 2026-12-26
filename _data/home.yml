@@ -39,26 +39,26 @@ impact:
 sidebar:
   - title: Editorial Service
     items:
-      - Associate Editor, IEEE Transactions on Image Processing (TIP)
-      - Associate Editor, IEEE Transactions on Information Forensics and Security (T&#8209;IFS)
+      - Associate Editor, <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=83">IEEE Transactions on Image Processing (TIP)</a>
+      - Associate Editor, <a href="https://ieeexplore.ieee.org/xpl/RecentIssue.jsp?punumber=10206">IEEE Transactions on Information Forensics and Security (T&#8209;IFS)</a>
   - title: Area Chair / Senior PC
     items:
-      - CVPR 2026, 2027
-      - ICLR 2026, 2027
-      - NeurIPS 2026
-      - AAAI 2027
-      - ACM Multimedia 2025, 2026, 2027
-      - ICASSP 2026, 2027
+      - <a href="https://cvpr.thecvf.com/Conferences/2026">CVPR 2026</a>, <a href="https://cvpr.thecvf.com/Conferences/2027">2027</a>
+      - <a href="https://iclr.cc/Conferences/2026">ICLR 2026</a>, <a href="https://iclr.cc/Conferences/2027">2027</a>
+      - <a href="https://neurips.cc/Conferences/2026">NeurIPS 2026</a>
+      - <a href="https://aaai.org/conference/aaai/aaai-27/">AAAI 2027</a>
+      - <a href="https://acmmm2025.org/">ACM Multimedia 2025</a>, <a href="https://2026.acmmm.org/">2026</a>, <a href="https://2027.acmmm.org/">2027</a>
+      - <a href="https://2026.ieeeicassp.org/">ICASSP 2026</a>, <a href="https://2027.ieeeicassp.org/">2027</a>
   - title: Workshops
     items:
-      - <a href="https://physhuman.github.io/">PhysHuman</a> @ CVPR 2026, 2027
-      - AG-ReID @ IJCB 2023, 2025
+      - <a href="https://physhuman.github.io/">PhysHuman</a> @ <a href="https://cvpr.thecvf.com/Conferences/2026">CVPR 2026</a>, <a href="https://cvpr.thecvf.com/Conferences/2027">2027</a>
+      - AG-ReID @ IJCB <a href="https://agreid23.github.io">2023</a>, <a href="https://agvpreid25.github.io">2025</a>
   - title: Teaching
     items:
-      - CS 583, Introduction to Computer Vision<br>Fall 2026–2027
-      - CS 435, Computational Photography<br>Winter 2025–2026
+      - <a href="/assets/pdf/CS583_syllabus.pdf">CS 583, Introduction to Computer Vision</a><br>Fall 2026–2027
+      - <a href="https://catalog.drexel.edu/search/?P=CS+435">CS 435, Computational Photography</a><br>Winter 2025–2026
       - <a href="/teaching/">All courses</a>
   - title: Affiliations
     items:
-      - Senior Member, IEEE
+      - <a href="https://www.ieee.org/membership/senior">Senior Member</a>, IEEE
       - Affiliate Member, <a href="https://www.med.upenn.edu/pcmd/affiliate-members#l">Penn Center for Musculoskeletal Disorders</a>, University of Pennsylvania
