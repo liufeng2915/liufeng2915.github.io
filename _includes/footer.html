@@ -21,9 +21,14 @@
   <div class="footer-bar">
     <div class="container">
       <span>&copy; {{ site.time | date: '%Y' }} {{ site.first_name }} {{ site.last_name }}. {{ site.footer_text }}{% if site.last_updated %}Last updated: {{ "now" | date: '%B %d, %Y' }}.{% endif %}</span>
-      {% comment %} co = sea (footer navy), cl = land, t=n hides the caption. {% endcomment %}
+      {% comment %}
+        co = sea (footer navy), cl = land, ct = caption, t=tt adds a top line with the total.
+        Every request for this image counts as a page view, so the total is drawn from the
+        same image and not from a second one.
+      {% endcomment %}
       <a class="footer-map" href="https://mapmyvisitors.com/web/1c8i0" title="Visitor map" target="_blank" rel="noopener">
-        <img src="https://mapmyvisitors.com/map.png?d=yD_voZqnAan_EpoyXqPinc3gO7SDVOs_Jvi3nUr35WY&cl=5b7696&co=0b2545&w=600&t=n" alt="Visitor map" width="600" height="294" loading="lazy">
+        <span class="map"><img src="https://mapmyvisitors.com/map.png?d=yD_voZqnAan_EpoyXqPinc3gO7SDVOs_Jvi3nUr35WY&cl=5b7696&co=0b2545&ct=dbe5f1&w=600&t=tt" alt="Visitor map with the total number of page views" width="600" height="306" loading="lazy" onload="var c=this.parentNode.nextElementSibling;c.getContext('2d').drawImage(this,190,1,220,15,0,0,220,15);c.hidden=false"></span>
+        <canvas width="220" height="15" aria-hidden="true" hidden></canvas>
       </a>
       <span>Department of Computer Science, Drexel University</span>
     </div>

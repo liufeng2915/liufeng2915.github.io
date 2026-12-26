@@ -73,14 +73,20 @@ footer.sticky-bottom {
       max-width: 1230px;
     }
     span { color: #dbe5f1; }
-    // The image has zoom buttons baked into its left edge; crop both sides.
+    // The image has zoom buttons baked into its left edge and the total on its top line; crop both.
     .footer-map {
-      width: 176px;
-      overflow: hidden;
-      img { display: block; width: 200px; max-width: none; height: auto; margin-left: -12px; }
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 6px;
+      .map { width: 176px; overflow: hidden; }
+      img { display: block; width: 200px; max-width: none; height: auto; margin: -5px 0 0 -12px; }
+      canvas { display: block; width: 176px; height: 12px; }
+      canvas[hidden] { display: none; }
+      @media (min-width: 1200px) { flex-direction: row; gap: 10px; }
     }
     @media (max-width: 859px) {
-      .footer-map { order: -1; flex: 0 0 100%; img { margin-left: -14px; } }
+      .footer-map { order: -1; flex: 0 0 100%; align-items: flex-start; img { margin-left: -14px; } canvas { margin-left: -8px; } }
     }
   }
 }
