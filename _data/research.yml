@@ -36,6 +36,7 @@ directions:
     text: We develop generative models for 3D structures, from the arrangement of molecules in organic crystals to the geometry of objects.
     url: /research/generative-multimodal-ai/
     image: crystal.webp
+    video: crystal.mp4
     alt: "Aspirin molecules repeat in every direction around one unit cell, drawn as a slanted gold box. Carbon atoms are blue, oxygen atoms are orange, and hydrogen atoms are white."
     caption: 'Aspirin form II · Experimental reference structure, <a href="https://www.crystallography.net/cod/2104857.html" target="_blank" rel="noopener">COD 2104857</a>.'
     projects:
