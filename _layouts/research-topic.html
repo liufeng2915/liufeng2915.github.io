@@ -3,7 +3,8 @@ layout: sub
 ---
 {% comment %}
   Research direction page. All content is in the page's front matter; papers
-  are those tagged `research={<page.papers>}` in _bibliography/papers.bib.
+  are those whose `research` field in _bibliography/papers.bib names
+  <page.papers>; a paper may name several directions.
 {% endcomment %}
 <div class="research-page">
 
@@ -68,7 +69,7 @@ layout: sub
   </ol>
 
   <h2>Selected Publications</h2>
-  {% bibliography -f papers -T bib_home -q @*[research={{page.papers}}]* %}
+  {% bibliography -f papers -T bib_home -q @*[research~={{page.papers}}]* %}
   <p class="all-papers"><a class="more" href="{{ '/publications/' | relative_url }}">All publications &rarr;</a></p>
 
   {{ content }}
