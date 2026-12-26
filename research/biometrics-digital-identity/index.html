@@ -19,7 +19,7 @@
   Feng Liu
 
 
-  | Trustworthy Biometrics and Digital Identity
+  | Human Recognition and Digital Identity
 
 </title>
 <meta name="description" content="Feng Liu is an Assistant Professor of Computer Science at Drexel University, leading the Visual Intelligence Lab. Research on 3D humans, long-form video understanding, biometrics, and generative and multimodal AI.">
@@ -47,7 +47,7 @@
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798287110">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798287510">
 <link rel="canonical" href="https://liufeng2915.github.io/research/biometrics-digital-identity/">
 
 <!-- Theming-->
@@ -197,88 +197,532 @@
 
   <aside class="sub-side">
     <p class="sub-back"><a href="/research/">&larr; All research</a></p>
-    <h1>Trustworthy Biometrics and Digital Identity</h1>
+    <h1>Human Recognition and Digital Identity</h1>
     
-    <nav class="sub-toc sub-topics" aria-label="Research topics">
-      <a href="/research/physical-human-intelligence/">3D Human Modeling and Measurement</a><a href="/research/person-centric-video/">Understanding People in Long, Real-World Video</a><a href="/research/biometrics-digital-identity/" aria-current="page">Trustworthy Biometrics and Digital Identity</a><a href="/research/generative-multimodal-ai/">Generative and Multimodal AI for the Physical World</a><a href="/research/ai-health-human-performance/">AI for Health and Human Performance</a><a href="/research/ai-education-scientific-learning/">AI for Education and Scientific Learning</a>
+    <nav class="sub-toc" aria-label="On this page">
+      
+      
+      
+      <a href="#s-research-vision"><span>Research Vision</span></a>
+      
+      
+      
+      <a href="#s-research-themes"><span>Research Themes</span></a>
+      
+      
+      
+      <a href="#s-featured-projects"><span>Featured Projects</span></a>
+      
+      
+      
+      <a href="#s-open-research-questions"><span>Open Research Questions</span></a>
+      
+      
+      
+      <a href="#s-selected-publications"><span>Selected Publications</span><span class="count">14</span></a>
+      
     </nav>
     
   </aside>
 
   <div class="home-main">
-    <div class="research">
+    
+<div class="research-page">
 
-  <div class="research-intro">
-  <p class="research-problem">How do we create, recognize, and protect human identity in a world
-  increasingly populated by synthetic people, avatars, and AI-generated media?</p>
+  <p class="lead-question">What makes a person recognizable, and how should identity be protected when people can be synthesized?</p>
+  <figure class="hero">
+    
 
-  <p>Our longest and most cited line of work spans face, body, and gait recognition; open-set and
-  large-scale identification; long-range and aerial recognition; deepfake detection; and synthetic
-  identity. As digital entities and AI-generated media proliferate, we study how to recognize real
-  people robustly, generate identity-aware synthetic data, detect manipulation, and provision secure
-  identity &mdash; with fairness, privacy, and explainability built in.</p>
+
+<div class="visual">
+  
+  <img src="/assets/img/research/recognition.webp" alt="Photo grid: one person from eight angles, frames of another person walking, and outdoor views from 100 meters to 1000 meters and from a drone." width="1200" height="800" loading="lazy">
+  
+</div>
+
+    <figcaption>People seen from different angles, while walking, at distances up to 1,000 m, and from the air (IARPA BRIAR data, FarSight 2.0).</figcaption>
+  </figure>
+
+  <h2 id="s-research-vision">Research Vision</h2>
+  <p class="prose">A person can be recognized from a face, a body shape, or a way of walking. Each cue is informative, and each can fail when the camera is far away, the clothing changes, or years pass.</p><p class="prose">We study which cues carry identity, how to combine them, and when a system should decline to make a match. The same questions now reach beyond real people, because generative models can create faces that belong to no one and alter faces that belong to someone.</p><p class="prose">Our long-term goal is human recognition that is accurate in realistic conditions, honest about its uncertainty, and able to protect identity in a world shared by real and synthetic people.</p>
+
+  <h2 id="s-research-themes">Research Themes</h2>
+  
+  <section class="theme">
+    <h3>Whole-Body Biometrics</h3>
+    
+    <p class="prose">Face, body shape, and gait complement one another. We build systems that combine them according to quality and cost, and foundation models that recognize people from a close-up face to a full body with one network.</p>
+    
+    
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://arxiv.org/abs/2505.04616" target="_blank" rel="noopener">FarSight 2.0</a><a href="https://arxiv.org/abs/2504.04708" target="_blank" rel="noopener">SapiensID</a><a href="https://arxiv.org/abs/2608.10497" target="_blank" rel="noopener">SapiensID 2.0</a><a href="https://vilab-group.com/project/idselect/" target="_blank" rel="noopener">IDSelect</a></p>
+    
+  </section>
+  
+  <section class="theme">
+    <h3>Recognition Across Environments</h3>
+    
+    <p class="prose">Recognition must hold up at long range, from the air, through turbulence, and at low resolution. It must also handle people who are not in the database at all, where the right answer is no match.</p>
+    
+    
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://arxiv.org/abs/2505.04616" target="_blank" rel="noopener">FarSight 2.0</a><a href="https://arxiv.org/abs/2503.08121" target="_blank" rel="noopener">AG-VPReID</a><a href="https://arxiv.org/abs/2407.16133" target="_blank" rel="noopener">Open-Set Biometrics</a></p>
+    
+  </section>
+  
+  <section class="theme">
+    <h3>Longitudinal Identity</h3>
+    <p class="theme-question">What stays the same about a person when clothing, activity, and time change?</p>
+    <p class="prose">Clothing is a strong cue for an hour and a misleading one after a week. We learn representations of body shape and movement that separate lasting traits from temporary appearance.</p>
+    
+    
+    <figure>
+      
+
+
+<div class="visual">
+  
+  <img src="/assets/img/research/clothing-change.webp" alt="Frames from three videos of the same man: walking in a blue shirt, standing in a white shirt, and walking in the white shirt." width="1600" height="454" loading="lazy">
+  
+</div>
+
+      <figcaption>Three videos of one person, with changes in clothing and activity (HAMoBE, ICCV 2025).</figcaption>
+    </figure>
+    
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://arxiv.org/abs/2508.05038" target="_blank" rel="noopener">HAMoBE</a><a href="https://arxiv.org/abs/2308.10658" target="_blank" rel="noopener">3DInvarReID</a><a href="https://cvlab.cse.msu.edu/project-clip3dreid.html" target="_blank" rel="noopener">CLIP3DReID</a></p>
+    
+  </section>
+  
+  <section class="theme">
+    <h3>Synthetic Identity</h3>
+    
+    <p class="prose">Generated faces can serve as training data for recognition, and AI agents or robots may one day need faces of their own. We study how to create synthetic identities with controlled variation, and how to keep them distinct from real people.</p>
+    
+    
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://vilab-group.com/project/bip/" target="_blank" rel="noopener">BIP</a><a href="https://arxiv.org/abs/2304.07060" target="_blank" rel="noopener">DCFace</a></p>
+    
+  </section>
+  
+  <section class="theme">
+    <h3>Authenticity and Provenance</h3>
+    
+    <p class="prose">We develop methods that detect altered faces and show where the change was made, and we ask which model produced a given image or text. We also examine the benchmarks themselves: a high score does not always mean a detector has learned forensic evidence.</p>
+    
+    
+    <figure>
+      
+
+
+<div class="visual">
+  
+  <img src="/assets/img/research/face-forgery.webp" alt="A real face and three altered versions with a swapped expression, a swapped identity, and changed attributes. Below each, a map highlights the altered region." width="1288" height="697" loading="lazy">
+  
+</div>
+
+      <figcaption>A real face, three manipulations of it, and the regions the detector marks as altered (CVPR 2020).</figcaption>
+    </figure>
+    
+    
+    <p class="theme-projects"><strong>Related work</strong><a href="https://arxiv.org/abs/1910.01717" target="_blank" rel="noopener">Digital Face Manipulation</a><a href="https://arxiv.org/abs/2606.26384" target="_blank" rel="noopener">Deepfake benchmark audit</a><a href="https://arxiv.org/abs/2504.04279" target="_blank" rel="noopener">AI-FAKER</a></p>
+    
+  </section>
+  
+
+  <h2 id="s-featured-projects">Featured Projects</h2>
+  <div class="featured">
+  
+  <article class="project main">
+    
+    <figure>
+      
+
+
+<div class="visual">
+  
+  <img src="/assets/img/research/bip.webp" alt="Left: AI agents, humanoid robots, and digital employees receive virtual IDs that must not collide with a gallery of real IDs. Right: a map where virtual identities sit in the gaps between real identities." width="1800" height="760" loading="lazy">
+  
+</div>
+
+      <figcaption>The problem (left) and the idea (right): real identities, shown as R, reserve the space around them, and virtual identities take the unclaimed gaps.</figcaption>
+    </figure>
+    
+    <h3>BIP</h3>
+    <p class="project-line">Virtual identities kept distinct from real people <span>NeurIPS 2026 (Oral)</span></p>
+    <p class="prose">Biometric Identity Provisioning gives digital entities, such as AI agents and robots, faces that do not match any enrolled person. It places virtual identities in the gaps between real ones, and demonstrates 10 million of them against a gallery of 360,000 real identities.</p>
+    <p class="theme-projects"><a href="https://vilab-group.com/project/bip/" target="_blank" rel="noopener" aria-label="BIP: Project">Project</a><a href="https://arxiv.org/abs/2605.18238" target="_blank" rel="noopener" aria-label="BIP: Paper">Paper</a><a href="https://github.com/VILab-Drexel/BIP" target="_blank" rel="noopener" aria-label="BIP: Code">Code</a></p>
+  </article>
+  
+  <article class="project">
+    
+    <h3>FarSight 2.0</h3>
+    <p class="project-line">Person recognition at altitude and range <span>TPAMI 2027</span></p>
+    <p class="prose">An end-to-end system that detects, tracks, restores, and recognizes people from face, gait, and body shape in long-range video. It was also evaluated in the 2025 NIST Face in Video Evaluation.</p>
+    <p class="theme-projects"><a href="https://arxiv.org/abs/2505.04616" target="_blank" rel="noopener" aria-label="FarSight 2.0: Paper">Paper</a></p>
+  </article>
+  
+  <article class="project">
+    
+    <h3>SapiensID</h3>
+    <p class="project-line">A foundation model for human recognition <span>CVPR 2025</span></p>
+    <p class="prose">One model for face and body recognition across poses and scales, trained on WebBody4M, a large dataset introduced with the paper.</p>
+    <p class="theme-projects"><a href="https://arxiv.org/abs/2504.04708" target="_blank" rel="noopener" aria-label="SapiensID: Paper">Paper</a><a href="https://github.com/mk-minchul/sapiensid" target="_blank" rel="noopener" aria-label="SapiensID: Code">Code</a></p>
+  </article>
+  
+  <article class="project">
+    
+    <h3>IDSelect</h3>
+    <p class="project-line">Choosing which evidence is worth computing <span>WACV 2027</span></p>
+    <p class="prose">An agent picks one model per cue for each video. On the CCVID benchmark it reaches 95.9% Rank-1 accuracy with 92.4% less computation than strong baselines.</p>
+    <p class="theme-projects"><a href="https://vilab-group.com/project/idselect/" target="_blank" rel="noopener" aria-label="IDSelect: Project">Project</a><a href="https://arxiv.org/abs/2602.18990" target="_blank" rel="noopener" aria-label="IDSelect: Paper">Paper</a><a href="https://github.com/VILab-Drexel/IDSelect" target="_blank" rel="noopener" aria-label="IDSelect: Code">Code</a></p>
+  </article>
+  
+  <article class="project">
+    
+    <h3>DCFace</h3>
+    <p class="project-line">Synthetic faces for training recognition models <span>CVPR 2023</span></p>
+    <p class="prose">A diffusion model that controls who a face shows and how it looks separately, so it can generate many varied images of the same synthetic person.</p>
+    <p class="theme-projects"><a href="https://arxiv.org/abs/2304.07060" target="_blank" rel="noopener" aria-label="DCFace: Paper">Paper</a><a href="https://github.com/mk-minchul/dcface" target="_blank" rel="noopener" aria-label="DCFace: Code">Code</a></p>
+  </article>
+  
   </div>
 
-  <div class="research-section">
-    <h2 id="s-what-we-work-on">What we work on</h2>
-    <ul class="bullets">
-      <li>Face, body, gait, and multimodal biometrics</li>
-      <li>Open-set and large-scale recognition</li>
-      <li>Long-range and aerial person recognition</li>
-      <li>Robustness across clothing, pose, viewpoint, and time</li>
-      <li>Synthetic biometric data</li>
-      <li>Deepfake detection and media authenticity</li>
-      <li>Privacy-preserving recognition</li>
-      <li>Digital and virtual identity</li>
-      <li>Fairness, explainability, and uncertainty</li>
-      <li>Secure identity for AI-generated digital entities</li>
-    </ul>
-  </div>
+  <h2 id="s-open-research-questions">Open Research Questions</h2>
+  <ol class="open-questions">
+    <li>Which traits identify a person reliably over months and years?</li><li>How can a recognition system know when the evidence is not good enough for a match?</li><li>How can synthetic identities be useful without imitating or exposing real people?</li><li>What evidence of authenticity will still hold as generative models improve?</li>
+  </ol>
 
-  <div class="research-section">
-    <h2 id="s-selected-work">Selected work</h2>
-    <ul class="works">
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/1910.01717" target="_blank">On the Detection of Digital Face Manipulation</a></span>
-        <span class="work-venue">CVPR 2020</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2304.07060" target="_blank">DCFace: Synthetic Face Generation with Dual Condition Diffusion Model</a></span>
-        <span class="work-venue">CVPR 2023</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2407.16133" target="_blank">Open-Set Biometrics: Beyond Good Closed-Set Models</a></span>
-        <span class="work-venue">ECCV 2024</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2605.18238" target="_blank">Non-Colliding Biometric Identities for Digital Entities: Geometry, Capacity, and Million-Scale Virtual Identity Provisioning</a></span>
-        <span class="work-venue">2026</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2606.26384" target="_blank">What Do Deepfake Benchmarks Measure? An Audit Using Frozen Self-Supervised Representations</a></span>
-        <span class="work-venue">2026</span>
-      </li>
-      <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2207.10180" target="_blank">Controllable and Guided Face Synthesis for Unconstrained Face Recognition</a></span>
-        <span class="work-venue">ECCV 2022</span>
-      </li>
-    </ul>
-  </div>
+  <h2 id="s-selected-publications">Selected Publications</h2>
+  <ol class="bibliography"><li>
 
-  <div class="research-section">
-    <h2 id="s-where-it-applies">Where it applies</h2>
-    <div class="tags">
-      <span class="tag">Identity verification</span>
-      <span class="tag">Fraud prevention</span>
-      <span class="tag">Content authenticity &amp; provenance</span>
-      <span class="tag">Public safety &amp; defense</span>
-      <span class="tag">Synthetic-data generation</span>
-      <span class="tag">Privacy-preserving analytics</span>
-      <span class="tag">Avatar &amp; virtual-world identity</span>
+
+
+
+<article class="home-pub" id="msu2027farsight">
+  <img src="/assets/teaser/thumb/paper_pami25.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">TPAMI</span>
+    <h4>Person Recognition at Altitude and Range: Fusion of Face, Body Shape and Gait</h4>
+    <p><strong>Feng Liu</strong>, <a href="https://nchimitt.github.io/" target="_blank" rel="noopener">Nicholas Chimitt</a>, <a href="https://guolanqing.github.io/" target="_blank" rel="noopener">Lanqing Guo</a>, <a href="https://praeclarumjj3.github.io/" target="_blank" rel="noopener">Jitesh Jain</a>, <a href="https://adityakane2001.github.io/" target="_blank" rel="noopener">Aditya Kane</a>, <a href="https://mckim.dev/" target="_blank" rel="noopener">Minchul Kim</a>, <a href="https://wes-robbins.xyz/" target="_blank" rel="noopener">Wes Robbins</a>, <a href="https://cse.msu.edu/~suyiyan1/" target="_blank" rel="noopener">Yiyang Su</a>, <a href="https://bugjudger.github.io/" target="_blank" rel="noopener">Dingqiang Ye</a>, <a href="https://xg416.github.io/" target="_blank" rel="noopener">Xingguang Zhang</a>, Jie Zhu, <a href="https://engineering.msu.edu/faculty/siddharth-satyakam" target="_blank" rel="noopener">Siddharth Satyakam</a>, Christopher Perry, <a href="https://engineering.purdue.edu/ChanGroup/stanleychan.html" target="_blank" rel="noopener">Stanley Chan</a>, <a href="https://rossarun.wixsite.com/arun-ross" target="_blank" rel="noopener">Arun Ross</a>, <a href="https://www.humphreyshi.com/" target="_blank" rel="noopener">Humphrey Shi</a>, <a href="https://ece.utexas.edu/people/faculty/atlas-wang" target="_blank" rel="noopener">Zhangyang Wang</a>, <a href="https://www.cse.msu.edu/~jain/" target="_blank" rel="noopener">Anil Jain</a>, and <a href="https://cs.unc.edu/person/xiaoming-liu/" target="_blank" rel="noopener">Xiaoming Liu</a></p>
+    <p><em>IEEE Transactions on Pattern Analysis and Machine Intelligence</em>, 2027</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2505.04616" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2505.04616" target="_blank" rel="noopener">PDF</a>
+      
+      
+      
+      <a href="https://ieeexplore.ieee.org/document/11793295" target="_blank" rel="noopener">Publisher</a>
     </div>
   </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="ji2027idselect">
+  <img src="/assets/teaser/thumb/idselect.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">WACV</span>
+    <h4>IDSelect: An RL-based Cost-Aware Selection Agent for Video-based Person Recognition</h4>
+    <p><a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji</a>, <a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://research.qut.edu.au/saivt/staff/kien-nguyen-thanh/" target="_blank" rel="noopener">Kien Nguyen</a>, <a href="https://lfzhou917.github.io/" target="_blank" rel="noopener">Lifeng Zhou</a>, and <strong>Feng Liu</strong></p>
+    <p><em>IEEE/CVF Winter Conference on Applications of Computer Vision</em>, 2027</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2602.18990" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2602.18990" target="_blank" rel="noopener">PDF</a>
+      <a href="https://vilab-group.com/project/idselect/" target="_blank" rel="noopener">Project</a>
+      <a href="https://github.com/VILab-Drexel/IDSelect" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="ji2026bip">
+  <img src="/assets/teaser/thumb/bip.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue oral">NeurIPS Oral</span>
+    <h4>Non-Colliding Biometric Identities for Digital Entities: Geometry, Capacity, and Million-Scale Virtual Identity Provisioning</h4>
+    <p><a href="https://steins45.github.io/" target="_blank" rel="noopener">Yuyang Ji</a>, <a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://www.cse.msu.edu/~jain/" target="_blank" rel="noopener">Anil Jain</a>, <a href="https://cs.unc.edu/person/xiaoming-liu/" target="_blank" rel="noopener">Xiaoming Liu</a>, and <strong>Feng Liu</strong></p>
+    <p><em>Advances in Neural Information Processing Systems</em>, 2026</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2605.18238" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2605.18238" target="_blank" rel="noopener">PDF</a>
+      <a href="https://vilab-group.com/project/bip/" target="_blank" rel="noopener">Project</a>
+      <a href="https://github.com/VILab-Drexel/BIP" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="su2026sapiensid2">
+  <img src="/assets/teaser/thumb/paper_neurips26_sapiensid2.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">NeurIPS</span>
+    <h4>SapiensID 2.0: Aligning Human Recognition Foundation Models with Human Perception</h4>
+    <p><a href="https://cse.msu.edu/~suyiyan1/" target="_blank" rel="noopener">Yiyang Su</a>, Jie Zhu, <strong>Feng Liu</strong>, <a href="https://www.cse.msu.edu/~jain/" target="_blank" rel="noopener">Anil Jain</a>, and <a href="https://cs.unc.edu/person/xiaoming-liu/" target="_blank" rel="noopener">Xiaoming Liu</a></p>
+    <p><em>Advances in Neural Information Processing Systems</em>, 2026</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2608.10497" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2608.10497" target="_blank" rel="noopener">PDF</a>
+      
+      
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="Sam2026audit">
+  <img src="/assets/teaser/thumb/audit.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">arXiv</span>
+    <h4>What Do Deepfake Benchmarks Measure? An Audit Using Frozen Self-Supervised Representations</h4>
+    <p>Samuel Pagon, <a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://vishal3477.github.io/" target="_blank" rel="noopener">Vishal Asnani</a>, and <strong>Feng Liu</strong></p>
+    <p><em>arXiv preprint</em>, 2026</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2606.26384" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2606.26384" target="_blank" rel="noopener">PDF</a>
+      
+      
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="shi2025hamobe">
+  <img src="/assets/teaser/thumb/paper_iccv25.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">ICCV</span>
+    <h4>HAMoBE: Hierarchical and Adaptive Mixture of Biometric Experts for Video-based Person ReID</h4>
+    <p><a href="https://cse.msu.edu/~suyiyan1/" target="_blank" rel="noopener">Yiyang Su*</a>, Yunping Shi*, <strong>Feng Liu</strong>, and <a href="https://cs.unc.edu/person/xiaoming-liu/" target="_blank" rel="noopener">Xiaoming Liu</a></p>
+    <p><em>IEEE/CVF International Conference on Computer Vision</em>, 2025</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2508.05038" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://openaccess.thecvf.com/content/ICCV2025/papers/Su_HAMoBE_Hierarchical_and_Adaptive_Mixture_of_Biometric_Experts_for_Video-based_ICCV_2025_paper.pdf" target="_blank" rel="noopener">PDF</a>
+      
+      <a href="https://github.com/prevso1088/hamobe" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="nguyen2025agvpreid">
+  <img src="/assets/teaser/thumb/paper_cvpr25_agvpreid.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">CVPR</span>
+    <h4>AG-VPReID: A Challenging Large-Scale Benchmark for Aerial-Ground Video-based Person Re-Identification</h4>
+    <p>Huy Nguyen, <a href="https://research.qut.edu.au/saivt/staff/kien-nguyen-thanh/" target="_blank" rel="noopener">Kien Nguyen</a>, <a href="https://www.qut.edu.au/about/our-people/academic-profiles/a.thondilege" target="_blank" rel="noopener">Akila Pemasiri</a>, <strong>Feng Liu</strong>, <a href="https://www.qut.edu.au/about/our-people/academic-profiles/s.sridharan" target="_blank" rel="noopener">Sridha Sridharan</a>, and <a href="https://www.qut.edu.au/about/our-people/academic-profiles/c.fookes" target="_blank" rel="noopener">Clinton Fookes</a></p>
+    <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2025</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2503.08121" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Nguyen_AG-VPReID_A_Challenging_Large-Scale_Benchmark_for_Aerial-Ground_Video-based_Person_Re-Identification_CVPR_2025_paper.pdf" target="_blank" rel="noopener">PDF</a>
+      
+      <a href="https://github.com/agvpreid25/AG-VPReID-Net" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="kim2025sapiensid">
+  <img src="/assets/teaser/thumb/paper_cvpr25_sapiensid.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">CVPR</span>
+    <h4>SapiensID: Foundation for Human Recognition</h4>
+    <p><a href="https://mckim.dev/" target="_blank" rel="noopener">Minchul Kim</a>, <a href="https://bugjudger.github.io/" target="_blank" rel="noopener">Dingqiang Ye</a>, <a href="https://cse.msu.edu/~suyiyan1/" target="_blank" rel="noopener">Yiyang Su</a>, <strong>Feng Liu</strong>, and <a href="https://cs.unc.edu/person/xiaoming-liu/" target="_blank" rel="noopener">Xiaoming Liu</a></p>
+    <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2025</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2504.04708" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://openaccess.thecvf.com/content/CVPR2025/papers/Kim_SapiensID_Foundation_for_Human_Recognition_CVPR_2025_paper.pdf" target="_blank" rel="noopener">PDF</a>
+      
+      <a href="https://github.com/mk-minchul/sapiensid" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="fang2025trace">
+  <img src="/assets/teaser/thumb/paper_arxiv25_trace.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">arXiv</span>
+    <h4>Could AI Trace and Explain the Origins of AI-Generated Images and Text?</h4>
+    <p>Hongchao Fang, Yixin Liu, Jiangshu Du, Can Qin, Ran Xu, <strong>Feng Liu</strong>, Lichao Sun, Dongwon Lee, Lifu Huang, and Wenpeng Yin</p>
+    <p><em>arXiv preprint</em>, 2025</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2504.04279" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2504.04279" target="_blank" rel="noopener">PDF</a>
+      
+      <a href="https://github.com/CosimoFang/AI-FAKER" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="su2024openset">
+  <img src="/assets/teaser/thumb/paper_eccv24_openset.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">ECCV</span>
+    <h4>Open-Set Biometrics: Beyond Good Closed-Set Models</h4>
+    <p>Yiyang Su, Minchul Kim, <strong>Feng Liu</strong>, Anil Jain, and Xiaoming Liu</p>
+    <p><em>European Conference on Computer Vision</em>, 2024</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2407.16133" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://www.ecva.net/papers/eccv_2024/papers_ECCV/papers/07925.pdf" target="_blank" rel="noopener">PDF</a>
+      
+      <a href="https://github.com/prevso1088/open-set-biometrics" target="_blank" rel="noopener">Code</a>
+      
+      <a href="https://link.springer.com/chapter/10.1007/978-3-031-73033-7_14" target="_blank" rel="noopener">Publisher</a>
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="liu2024clip3dreid">
+  <img src="/assets/teaser/thumb/paper_cvpr24_clip3dreid.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">CVPR</span>
+    <h4>Distilling CLIP with Dual Guidance for Learning Discriminative Human Body Shape Representation</h4>
+    <p><strong>Feng Liu</strong>, Minchul Kim, Zhiyuan Ren, and Xiaoming Liu</p>
+    <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2024</p>
+    <div class="home-pub-links">
+      
+      <a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Liu_Distilling_CLIP_with_Dual_Guidance_for_Learning_Discriminative_Human_Body_CVPR_2024_paper.pdf" target="_blank" rel="noopener">PDF</a>
+      <a href="https://cvlab.cse.msu.edu/project-clip3dreid.html" target="_blank" rel="noopener">Project</a>
+      <a href="https://github.com/liufeng2915/Clip3DReid" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="liu2024learning">
+  <img src="/assets/teaser/thumb/paper_iccv23.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">ICCV</span>
+    <h4>Learning Clothing and Pose Invariant 3D Shape Representation for Long-Term Person Re-Identification</h4>
+    <p><strong>Feng Liu</strong>, Minchul Kim, ZiAng Gu, Anil Jain, and Xiaoming Liu</p>
+    <p><em>IEEE/CVF International Conference on Computer Vision</em>, 2023</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2308.10658" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://openaccess.thecvf.com/content/ICCV2023/papers/Liu_Learning_Clothing_and_Pose_Invariant_3D_Shape_Representation_for_Long-Term_ICCV_2023_paper.pdf" target="_blank" rel="noopener">PDF</a>
+      <a href="http://cvlab.cse.msu.edu/project-reid3dinvar.html" target="_blank" rel="noopener">Project</a>
+      <a href="https://cvlab.cse.msu.edu/learning-clothing-and-pose-invariant-3d-shape-representation-for-long-term-person-re-identification-source-code.html" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="kim2023dcface">
+  <img src="/assets/teaser/thumb/paper_cvpr23.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">CVPR</span>
+    <h4>DCFace: Synthetic Face Generation with Dual Condition Diffusion Model</h4>
+    <p>Minchul Kim, <strong>Feng Liu</strong>, Anil Jain, and Xiaoming Liu</p>
+    <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2023</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2304.07060" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://openaccess.thecvf.com/content/CVPR2023/papers/Kim_DCFace_Synthetic_Face_Generation_With_Dual_Condition_Diffusion_Model_CVPR_2023_paper.pdf" target="_blank" rel="noopener">PDF</a>
+      
+      <a href="https://github.com/mk-minchul/dcface" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
+
+
+
+
+<article class="home-pub" id="dang2020detection">
+  <img src="/assets/teaser/thumb/paper_cvpr20.webp" alt="" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">CVPR</span>
+    <h4>On the Detection of Digital Face Manipulation</h4>
+    <p>Hao Dang*, Feng Liu*, Joel Stehouwer*, Xiaoming Liu, and Anil Jain</p>
+    <p><em>IEEE/CVF Conference on Computer Vision and Pattern Recognition</em>, 2020</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/1910.01717" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://openaccess.thecvf.com/content_CVPR_2020/papers/Dang_On_the_Detection_of_Digital_Face_Manipulation_CVPR_2020_paper.pdf" target="_blank" rel="noopener">PDF</a>
+      <a href="http://cvlab.cse.msu.edu/project-ffd.html" target="_blank" rel="noopener">Project</a>
+      <a href="https://github.com/JStehouwer/FFD_CVPR2020" target="_blank" rel="noopener">Code</a>
+      
+      
+    </div>
+  </div>
+</article>
+</li></ol>
+  <p class="all-papers"><a class="more" href="/publications/">All publications &rarr;</a></p>
+
+  
+
 
 </div>
+<script src="/assets/js/research.js" defer></script>
 </div>
 
 </div>
