@@ -52,11 +52,10 @@ sidebar:
   - title: Workshops
     items:
       - <a href="https://physhuman.github.io/">PhysHuman</a> @ <a href="https://cvpr.thecvf.com/Conferences/2026">CVPR 2026</a>, <a href="https://cvpr.thecvf.com/Conferences/2027">2027</a>
-      - AG-ReID @ IJCB <a href="https://agreid23.github.io">2023</a>, <a href="https://agvpreid25.github.io">2025</a>
   - title: Teaching
     items:
       - <a href="/assets/pdf/CS583_syllabus.pdf">CS 583, Introduction to Computer Vision</a><br>Fall 2026–2027
-      - <a href="https://catalog.drexel.edu/search/?P=CS+435">CS 435, Computational Photography</a><br>Winter 2025–2026
+      - <a href="https://catalog.drexel.edu/search/?P=CS+435">CS 435, Computational Photography</a><br>Spring 2026–2027
       - <a href="/teaching/">All courses</a>
   - title: Affiliations
     items:

@@ -59,19 +59,29 @@ body {
 
 // Footer, on every page
 footer.sticky-bottom {
-  padding-bottom: 0;
+  padding: 0;
+  border-top: 0;
   .footer-bar {
-    margin-top: 32px;
-    padding: 22px 0;
+    padding: 18px 0;
     background: $navy;
     .container {
       display: flex;
       flex-wrap: wrap;
       justify-content: space-between;
+      align-items: center;
       gap: 6px 28px;
       max-width: 1230px;
     }
     span { color: #dbe5f1; }
+    // The image has zoom buttons baked into its left edge; crop both sides.
+    .footer-map {
+      width: 176px;
+      overflow: hidden;
+      img { display: block; width: 200px; max-width: none; height: auto; margin-left: -12px; }
+    }
+    @media (max-width: 859px) {
+      .footer-map { order: -1; flex: 0 0 100%; img { margin-left: -14px; } }
+    }
   }
 }
 
@@ -300,4 +310,12 @@ footer.sticky-bottom {
     .sub-toc a { border: 0; }
     .count { display: none; }
   }
+}
+
+// Keep the footer at the bottom of the window on short pages
+body.sticky-bottom-footer {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  > .container { flex: 1 0 auto; }
 }
