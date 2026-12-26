@@ -46,7 +46,7 @@ themes:
       - {name: Paper, url: "https://arxiv.org/abs/2207.10183"}
       - {name: Code, url: "https://github.com/liufeng2915/GANSVR"}
     related:
-      - {name: "TIGER, CVPR 2024", url: "https://openaccess.thecvf.com/content/CVPR2024/papers/Ren_TIGER_Time-Varying_Denoising_Model_for_3D_Point_Cloud_Generation_with_CVPR_2024_paper.pdf"}
+      - {name: TIGER, url: "https://openaccess.thecvf.com/content/CVPR2024/papers/Ren_TIGER_Time-Varying_Denoising_Model_for_3D_Point_Cloud_Generation_with_CVPR_2024_paper.pdf"}
       - {name: TIGER code, url: "https://github.com/Zhiyuan-R/Tiger-Diffusion"}
       - {name: Fully Understanding Generic Objects, url: "https://arxiv.org/abs/2104.00858"}
   - title: Controllable Generation
@@ -77,7 +77,7 @@ themes:
       - {name: Paper, url: "https://arxiv.org/abs/2010.12320"}
       - {name: Code, url: "https://github.com/liufeng2915/Implicit_Dense_Correspondence"}
     related:
-      - {name: "World models that respond to actions (LCVN)", page: "/research/multimodal-embodied-ai/"}
+      - {name: "World models that respond to actions (LCVN)", page: "/research/multimodal-embodied-ai/", paper: "https://arxiv.org/abs/2603.26741"}
 
 open_questions:
   - How can we specify and measure whether the parts of a generated object work together?

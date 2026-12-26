@@ -44,7 +44,7 @@ themes:
       - {name: "Paper, Figure 3 and Table 2", url: "https://arxiv.org/abs/2603.08564"}
   - title: Exercise Coaching
     question: Can feedback be specific enough to act on?
-    text: "BioCoach applies the same idea outside the clinic. It finds the joints that matter for an exercise, compares the movement with a reference, and explains what to adjust (CVPR 2026)."
+    text: "BioCoach applies the same idea outside the clinic. It finds the joints that matter for an exercise, compares the movement with a reference, and explains what to adjust."
     source: BioCoach
     links:
       - {name: Project, url: "https://vilab-group.com/project/biocoach/"}
