@@ -1,0 +1,72 @@
+# Content of the Research overview page (_layouts/research.html).
+# Images and videos are in assets/img/research/. Add `video:` next to `image:`
+# for a looping clip; the image is then its poster. List public work only.
+
+intro: Our research explores how AI can understand people and the physical world through observation, generation, and interaction. We develop computational models that connect visual perception with geometry, biomechanics, and physical reasoning.
+
+directions:
+  - title: 3D Human Modeling and Measurement
+    question: What can we reliably measure about the human body from images and video?
+    text: We develop computational models that connect human appearance and movement with underlying anatomy and biomechanics. Our research investigates how to reconstruct the human body, infer physical quantities, and preserve meaningful measurements of movement and function.
+    url: /research/physical-human-intelligence/
+    image: human-motion.webp
+    video: human-motion.mp4
+    alt: "Three synchronized panels: a person doing squats and punches, the reconstructed 3D skeleton, and a table of joint angles."
+    caption: "From video to 3D skeleton to estimated joint angles (BioCoach, CVPR 2026)."
+    projects:
+      - {name: MyoFLAME, url: "https://vilab-group.com/project/myoflame/"}
+      - {name: BioCoach, url: "https://vilab-group.com/project/biocoach/"}
+      - {name: BioGait-VLM, url: "https://vilab-group.com/project/biogait-vlm/"}
+
+  - title: Human Recognition and Digital Identity
+    question: What makes an individual recognizable across time, distance, and changing environments?
+    text: We investigate how facial appearance, body shape, and gait encode individual identity. Our research extends from whole-body recognition in challenging environments to the generation, verification, and protection of identities in an increasingly digital world.
+    url: /research/biometrics-digital-identity/
+    image: recognition.webp
+    alt: "Photo grid: a person from eight angles, frames of a person walking, and outdoor views from 100 meters to 1000 meters and from a drone."
+    caption: "Body shape, gait, and views from close range to 1,000 m and from the air (IARPA BRIAR data, FarSight 2.0)."
+    projects:
+      - {name: FarSight 2.0, url: "https://arxiv.org/abs/2505.04616"}
+      - {name: SapiensID, url: "https://arxiv.org/abs/2504.04708"}
+      - {name: IDSelect, url: "https://vilab-group.com/project/idselect/"}
+      - {name: BIP, url: "https://vilab-group.com/project/bip/"}
+
+  - title: Generative AI for the Physical World
+    question: Can AI generate objects and environments that look realistic and function as intended?
+    text: We develop generative models that incorporate geometric structure, physical constraints, and functional requirements. Our research spans 3D objects, human motion, interactive environments, and scientific structures, with an emphasis on controllability and physical validity.
+    url: /research/generative-multimodal-ai/
+    image: generation.webp
+    alt: Ten colored 3D point clouds of everyday objects, including headphones, vases, a lamp, and a stool.
+    caption: "3D shapes from TIGER, a diffusion model for point clouds (CVPR 2024)."
+    projects:
+      - {name: TIGER, url: "https://cvlab.cse.msu.edu/pdfs/Ren_Kim_Liu_Liu_TIGER.pdf"}
+      - {name: DCFace, url: "https://arxiv.org/abs/2304.07060"}
+      - {name: OrgFlow, url: "https://arxiv.org/abs/2602.20195"}
+
+  - title: Multimodal and Embodied AI
+    question: How can AI turn perception and knowledge into effective action?
+    text: We study how intelligent systems integrate visual observations, language, and physical knowledge to reason about their surroundings. Our work explores multimodal reasoning, task planning, and robotic interaction, including how agents can learn from human behavior and environmental feedback.
+    url: /research/generative-multimodal-ai/
+    image: robot-grasp.webp
+    alt: "Four photos of a robot arm: approaching two tomatoes, grasping one, carrying it, and releasing it upright in a holder."
+    caption: "A robot finds, grasps, carries, and places a tomato upright (ROG-Grasp, CASE 2026)."
+    projects:
+      - {name: ROG-Grasp, url: "https://arxiv.org/abs/2606.00449"}
+      - {name: VLM Formalization, url: "https://arxiv.org/abs/2509.21576"}
+      - {name: BioCoach, url: "https://vilab-group.com/project/biocoach/"}
+
+impact:
+  - title: AI for Health and Human Performance
+    text: We develop video-based methods to quantify human movement, assess physical function, and monitor changes over time. Our research supports clinical assessment, rehabilitation, and personalized performance coaching.
+    topics: [Clinical Gait Assessment, Rehabilitation, Human Performance]
+    url: /research/ai-health-human-performance/
+    image: health.webp
+    alt: A clinic room with a long walking mat on the floor and treadmills behind it.
+    caption: "Gait recording setup in an outpatient clinic (BioGait-VLM)."
+  - title: AI for Education and Scientific Learning
+    text: We investigate how multimodal AI can help educators understand student thinking through drawings, classroom interactions, and other learning artifacts. Our goal is to develop tools that support assessment, feedback, and instructional decision-making.
+    topics: [Student Reasoning, Classroom Understanding, AI-Assisted Assessment]
+    url: /research/ai-education-scientific-learning/
+    image: education.webp
+    alt: Twelve colorful science drawings of circuits, habitats, cells, photosynthesis, forces, and the carbon cycle.
+    caption: "Simulated student science drawings (DrawSim-PD)."
