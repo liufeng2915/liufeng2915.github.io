@@ -15,6 +15,9 @@ $sun: #ffc600;
   --home-link: #0a5bb5;
   --home-year: #7a5a00;
   --home-badge: #{$navy};
+  --home-icon-line: #2c62a0;
+  --home-icon-soft: #d3e4f7;
+  --home-icon-accent: #e39a00;
 }
 
 html[data-theme='dark'] {
@@ -27,6 +30,9 @@ html[data-theme='dark'] {
   --home-link: #7db8f5;
   --home-year: #{$sun};
   --home-badge: #35557d;
+  --home-icon-line: #9cc6f3;
+  --home-icon-soft: #35557d;
+  --home-icon-accent: #{$sun};
 }
 
 body {
@@ -181,32 +187,35 @@ footer.sticky-bottom {
   border-top: 1px solid var(--home-line);
   h2 { color: var(--home-link); font-size: 1.06rem; line-height: 1.3; }
 }
-// Research icons, drawn in the lab colors on a navy tile
+// Research icons: soft two-tone line drawings (_includes/icons)
+.home-icon {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  fill: none;
+  stroke: var(--home-icon-line);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  .soft { fill: var(--home-icon-soft); }
+  .accent { stroke: var(--home-icon-accent); }
+  .dot { fill: var(--home-icon-accent); stroke: none; }
+}
 .home .home-card h2, .home .home-impact h2 {
   display: flex;
   align-items: center;
   gap: 12px;
-  img {
-    flex: none;
-    box-sizing: border-box;
-    width: 44px;
-    height: 44px;
-    padding: 4px;
-    border-radius: 9px;
-    background: linear-gradient(145deg, #15497f, #0b2545);
-    box-shadow: 0 2px 6px rgba(11, 37, 69, 0.24);
-  }
   + p { margin-top: 8px; }
 }
 @media (min-width: 640px) { // icon beside the title and text, so that the cards stay low
   .home .home-card, .home .home-impact {
     position: relative;
     h2 { display: block; }
-    h2 img { position: absolute; top: 17px; left: 16px; }
+    .home-icon { position: absolute; top: 17px; left: 16px; }
     h2 + p { margin-top: 4px; }
   }
   .home .home-card { padding-left: 74px; padding-right: 14px; }
-  .home .home-impact { padding-left: 58px; h2 img { top: 14px; left: 0; } }
+  .home .home-impact { padding-left: 58px; .home-icon { top: 14px; left: 0; } }
 }
 .home .home-subhead { margin-top: 24px; font-size: 1.25rem; line-height: 1.2; + .home-grid { margin-top: 12px; } }
 // Lab logo, above the "Join the lab" card

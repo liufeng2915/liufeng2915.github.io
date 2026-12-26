@@ -31,7 +31,7 @@ layout: default
       <div class="home-grid">
         {% for d in home.directions %}
         <a class="home-card" href="{{ d.url | relative_url }}">
-          <h2><img src="{{ d.icon | prepend: '/assets/img/research/icons/' | relative_url }}" alt="" width="44" height="44">{{ d.title }}</h2>
+          <h2>{% include icons/{{ d.icon }} %}{{ d.title }}</h2>
           <p>{{ d.text }}</p>
         </a>
         {% endfor %}
@@ -40,7 +40,7 @@ layout: default
       <div class="home-grid">
         {% for d in home.impact %}
         <a class="home-impact" href="{{ d.url | relative_url }}">
-          <h2><img src="{{ d.icon | prepend: '/assets/img/research/icons/' | relative_url }}" alt="" width="44" height="44">{{ d.title }}</h2>
+          <h2>{% include icons/{{ d.icon }} %}{{ d.title }}</h2>
           <p>{{ d.text }}</p>
         </a>
         {% endfor %}
