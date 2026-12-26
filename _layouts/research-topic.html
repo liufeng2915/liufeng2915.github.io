@@ -10,9 +10,11 @@ layout: sub
     open_questions[], applies[]
   Papers are those whose `research` field in _bibliography/papers.bib names
   <page.papers>; a paper may name several directions.
+  `v2: true` turns on the wider figure layouts. Such a page may also use, in a theme:
+    alias (earlier section name), custom[] and after (files in _includes/research/), result_text, fine, more {summary, text, figure, links}
   The empty <span id="s-..."> elements keep links to earlier section names working.
 {% endcomment %}
-<div class="research-page">
+<div class="research-page{% if page.v2 %} v2{% endif %}">
 
   <header class="topic-head">
     <h1>{{ page.title }}</h1>
@@ -20,6 +22,10 @@ layout: sub
     <p class="finding">{{ page.finding }}</p>
   </header>
 
+  {%- if page.hero_custom %}
+  {% include research/{{ page.hero_custom }} %}
+  {%- endif %}
+  {%- if page.hero %}
   <figure class="hero">
     {% if page.hero.example %}{% include research_example.html item=page.hero.example %}{% else %}{% include research_visual.html item=page.hero eager=true %}{% endif %}
     {% if page.hero.key %}
@@ -29,17 +35,30 @@ layout: sub
     {% endif %}
     {% include research_caption.html item=page.hero %}
   </figure>
+  {%- endif %}
 
   <span class="anchor" id="s-research-vision"></span>
+  {%- if page.vision %}
   <p class="prose vision">{{ page.vision }}</p>
+  {%- endif %}
 
   <span class="anchor" id="s-research-themes"></span>
   <span class="anchor" id="s-featured-projects"></span>
   {% for t in page.themes %}
   <section class="theme">
+    {%- for a in t.alias %}
+    <span class="anchor" id="s-{{ a }}"></span>
+    {%- endfor %}
     <div class="theme-head"><h2>{{ t.title }}</h2>{% if t.status %}<span class="status">{{ t.status }}</span>{% endif %}</div>
+    {%- if t.question %}
     <p class="theme-question">{{ t.question }}</p>
+    {%- endif %}
+    {%- if t.text %}
     <p class="prose">{{ t.text }}</p>
+    {%- endif %}
+    {%- for c in t.custom %}
+    {% include research/{{ c }} %}
+    {%- endfor %}
     {% if t.levels %}
     <dl class="levels">
       {% for l in t.levels %}<div><dt>{{ l.name }}</dt><dd>{{ l.text }}</dd></div>{% endfor %}
@@ -86,8 +105,25 @@ layout: sub
       <p class="result-note">{{ t.result.note }}</p>
     </div>
     {% endif %}
+    {%- if t.result_text %}
+    <p class="prose">{{ t.result_text }}</p>
+    {%- endif %}
+    {%- if t.fine %}
+    <p class="fine">{{ t.fine }}</p>
+    {%- endif %}
+    {%- if t.after %}
+    {% include research/{{ t.after }} %}
+    {%- endif %}
     {% if t.links %}<p class="links"><strong>{{ t.source }}</strong>{% for l in t.links %}<a href="{{ l.url }}" target="_blank" rel="noopener" aria-label="{{ t.source | escape }}: {{ l.name }}">{{ l.name }}</a>{% endfor %}</p>{% endif %}
     {% if t.related %}<p class="links"><strong>Related</strong>{% for l in t.related %}{% if l.page %}<a href="{{ l.page | relative_url }}">{{ l.name }}</a>{% else %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% endif %}{% endfor %}</p>{% endif %}
+    {%- if t.more %}
+    <details class="more-work">
+      <summary>{{ t.more.summary }}</summary>
+      {% if t.more.text %}<p class="prose">{{ t.more.text }}</p>{% endif %}
+      {% if t.more.figure %}<figure{% if t.more.figure.max %} style="max-width: {{ t.more.figure.max }}px"{% endif %}>{% include research_visual.html item=t.more.figure %}{% include research_caption.html item=t.more.figure %}</figure>{% endif %}
+      {% if t.more.links %}<p class="links">{% for l in t.more.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% endfor %}</p>{% endif %}
+    </details>
+    {%- endif %}
   </section>
   {% endfor %}
 

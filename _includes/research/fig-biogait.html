@@ -1,0 +1,18 @@
+{% comment %} BioGait-VLM, Fig. 1 (method diagram), simplified. Photos and quotation come from that figure. {% endcomment %}
+<figure class="feature" id="biogait-vlm">
+  <h3>BioGait-VLM <span>Clinical Gait Assessment</span></h3>
+  <div class="plate light biogait">
+    <div class="inputs">
+      <div class="input"><p class="lane-name">Video</p><div class="one"><img src="{{ '/assets/img/research/biogait-video-2.webp' | relative_url }}" alt="Side view of a person walking past a plain wall." width="240" height="135" loading="lazy"></div><p>What the walk looks like in each frame</p></div>
+      <div class="input"><p class="lane-name">Timing</p><div class="seq" role="img" aria-label="Three frames of the same walk in time order."><img src="{{ '/assets/img/research/biogait-video-1.webp' | relative_url }}" alt="" width="240" height="135" loading="lazy"><img src="{{ '/assets/img/research/biogait-video-2.webp' | relative_url }}" alt="" width="240" height="135" loading="lazy"><img src="{{ '/assets/img/research/biogait-video-3.webp' | relative_url }}" alt="" width="240" height="135" loading="lazy"></div><p>How the walk changes from frame to frame</p></div>
+      <div class="input"><p class="lane-name">Joint motion</p><div class="bones" role="img" aria-label="Three frames with an estimated 3D skeleton drawn over the person."><img src="{{ '/assets/img/research/biogait-skeleton-1.webp' | relative_url }}" alt="" width="128" height="314" loading="lazy"><img src="{{ '/assets/img/research/biogait-skeleton-2.webp' | relative_url }}" alt="" width="128" height="314" loading="lazy"><img src="{{ '/assets/img/research/biogait-skeleton-3.webp' | relative_url }}" alt="" width="128" height="314" loading="lazy"></div><p>Estimated 3D angles, such as pelvis tilt, written as text the model can read</p></div>
+    </div>
+    <p class="fuse"><span>BioGait-VLM</span></p>
+    <div class="outputs">
+      <div><p class="lane-name">Gait class</p><p class="big">Normal</p><p>One of eight classes, including Parkinsonian, myopathic, and cerebral palsy gait</p></div>
+      <div><p class="lane-name">Written explanation</p><blockquote>“Spatiotemporal symmetry preserved; posture stable. Smooth, coordinated gait without observable deviations.”</blockquote></div>
+    </div>
+  </div>
+  <figcaption>BioGait-VLM combines video, temporal information, and estimates of joint motion to classify gait patterns and explain its predictions. This is a simplified view of the method diagram, and the output shown is the diagram’s example. Adapted from Figure 1 of <a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener">BioGait-VLM</a>, MICCAI 2026. <a class="zoom" href="{{ '/assets/img/research/gait-pipeline.webp' | relative_url }}">View full architecture</a></figcaption>
+  <p class="links"><a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener" aria-label="BioGait-VLM: Project">Project</a><a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener" aria-label="BioGait-VLM: Paper">Paper</a><a href="{{ '/research/ai-health-human-performance/' | relative_url }}">Clinical example and evaluation</a></p>
+</figure>

@@ -1,0 +1,12 @@
+{% comment %} BioGait-VLM, Table 1. {% endcomment %}
+<div class="finding-row">
+  <div>
+    <h3>Accuracy on people the model has not seen</h3>
+    <p>BioGait-VLM classified 68.1% of test videos correctly across eight gait classes. TSN, the strongest fine-tuned video model in the study, reached 37.1%.</p>
+    <p class="fine">No participant appears in both training and test data. Classes were uneven in size, and macro F1, the average over classes, was 52.9%.</p>
+  </div>
+  <div class="chart">
+    <p class="chart-title">Accuracy, eight gait classes (%)</p>
+    <dl class="hbars val"><div><dt>TSN</dt><dd><i style="width: 37.1%"></i><span>37.1</span></dd></div><div><dt>BioGait-VLM without joint motion</dt><dd><i style="width: 64.3%"></i><span>64.3</span></dd></div><div class="ours"><dt>BioGait-VLM</dt><dd><i style="width: 68.1%"></i><span>68.1</span></dd></div></dl>
+  </div>
+</div>

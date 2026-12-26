@@ -5,42 +5,22 @@ title: AI for Education and Scientific Learning
 description: "Simulated student science drawings for teacher practice, and a benchmark that tests whether AI can follow science teaching in classroom video."
 nav: false
 topics: true
+v2: true
 wide: true
 importance: 95
 papers: education
 
 
-question: Can AI help teachers see how students think, not only whether an answer is right?
-finding: "We generate simulated student work that teachers can practice on, and we test whether AI can follow what happens in a science lesson. In both, the evidence stays visible so that a teacher can check it."
-hero:
-  image: drawing-diagnosis.webp
-  width: 1800
-  height: 944
-  wide: true
-  alt: "An example for grade 3: a drawing of two sunflowers, one watered and one wilting, a concept map that links features of the drawing to understanding, and a list of evidence statements."
-  caption: "A simulated third-grade drawing about watering plants (DrawSim-PD, AIED 2026). No real student's work is shown."
-  key:
-    - {name: "(a) The drawing", text: "Look at the second plant. It is shorter and wilting."}
-    - {name: "(b) The reasoning", text: "The map records that feature and links it to an understanding that plants need water."}
-    - {name: "(c) The teacher's evidence", text: "The matching statement is that differences in watering cause visible differences."}
-
-vision: Teachers read student thinking every day, but time is short and good examples are hard to share. Our long-term goal is AI that supports the judgment of educators and does not replace it.
+question: What can drawings and classroom videos reveal about how students reason about science?
+finding: "We generate simulated student work for teacher practice and test whether AI can follow a science lesson on video. In both, the evidence stays visible so that a teacher can check it."
+hero_custom: fig-drawing.html
 
 themes:
   - title: Simulated Student Work
     question: What does a drawing tell us about what a student understands?
     text: "Teachers learn to interpret student work by seeing many examples, and privacy rules limit the sharing of real ones. DrawSim-PD generates drawings with planned gaps in understanding, together with the student's reasoning and a map for the teacher."
-    result:
-      text: "The collection has 10,000 artifacts on 100 science topics, from kindergarten to grade 12, at four levels of performance. Teachers found the science topics well aligned. They were less sure that a drawing looked right for its grade."
-      table:
-        title: Teacher ratings of 480 artifacts
-        head: [Question, "Yes", Partly, "No"]
-        rows:
-          - [Does the topic match the science standard?, "89.6%", "8.8%", "1.7%"]
-          - [Does the drawing show the core idea?, "84.2%", "13.8%", "2.1%"]
-          - [Does it match the assigned performance level?, "73.8%", "19.2%", "7.1%"]
-          - [Does it look plausible for the grade?, "60.4%", "32.9%", "6.7%"]
-      note: "Feasibility study with six current and former science teachers, one rating per artifact. The ratings describe the artifacts. They do not show that teachers or students learned more."
+    result_text: "The collection has 10,000 artifacts on 100 science topics, from kindergarten to grade 12, at four levels of performance. Teachers found the topics well aligned with the standards. They were less sure that a drawing looked right for its grade."
+    after: chart-teachers.html
     source: DrawSim-PD
     links:
       - {name: Project, url: "https://vilab-group.com/project/drawsim-pd/"}

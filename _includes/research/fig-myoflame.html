@@ -1,0 +1,20 @@
+{% comment %} MyoFLAME, Fig. 1, recomposed: layers from the paper's artwork, bar lengths read from its chart. {% endcomment %}
+<figure class="hero">
+  <div class="plate myoflame">
+    <div class="layers">
+      <div class="layer in"><p class="tag">Input</p><img src="{{ '/assets/img/research/myoflame-skin.webp' | relative_url }}" alt="Gray 3D face with an open mouth, fitted with FLAME." width="560" height="640" ><p>Fitted geometry<span>Estimated from the face</span></p></div>
+      <div class="layer"><p class="tag">MyoFLAME output</p><img src="{{ '/assets/img/research/myoflame-skull.webp' | relative_url }}" alt="Matching skull with an open jaw." width="560" height="640" ><p>Skull<span>Predicted from face shape</span></p></div>
+      <div class="layer"><p class="tag">&nbsp;</p><img src="{{ '/assets/img/research/myoflame-muscle.webp' | relative_url }}" alt="Face with its muscles exposed. Each muscle has its own color." width="560" height="640" ><p>Muscles<span>Colors identify each muscle</span></p></div>
+    </div>
+    <div class="activation">
+      <p class="tag">Estimated activation</p>
+      <dl class="hbars">
+        <div><dt>Nasalis, transverse</dt><dd><i style="width: 100%"></i></dd></div>
+        <div><dt>Frontalis, inner</dt><dd><i style="width: 74%"></i></dd></div>
+        <div><dt>Frontalis, outer</dt><dd><i style="width: 67%"></i></dd></div>
+      </dl>
+      <p class="fine">The three strongest pairs for this expression, relative to the first. Left and right are nearly equal.</p>
+    </div>
+  </div>
+  <figcaption>MyoFLAME estimates muscle activation from facial geometry using a biomechanical model. Bar length shows a model estimate, not a direct muscle recording. Adapted from <a href="https://arxiv.org/abs/2612.18467" target="_blank" rel="noopener">MyoFLAME</a>, SIGGRAPH Asia 2026. <a class="zoom" data-title="MyoFLAME" href="{{ '/assets/img/research/myoflame.webp' | relative_url }}">View original figure</a></figcaption>
+</figure>

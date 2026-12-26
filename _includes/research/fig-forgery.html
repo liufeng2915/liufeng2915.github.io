@@ -1,0 +1,10 @@
+{% comment %} Digital Face Manipulation, CVPR 2020: panels from the figure, labels in HTML. {% endcomment %}
+<figure>
+  <div class="plate light quad">
+    <div><p>Real face</p><img src="{{ '/assets/img/research/forgery-1.webp' | relative_url }}" alt="A man, unaltered. The map below is black." width="227" height="454" loading="lazy"><p class="verdict">Real</p></div>
+    <div><p>Expression swap</p><img src="{{ '/assets/img/research/forgery-2.webp' | relative_url }}" alt="The same man with a different expression. The map highlights the mouth and eyes." width="227" height="454" loading="lazy"><p class="verdict">Altered</p></div>
+    <div><p>Identity swap</p><img src="{{ '/assets/img/research/forgery-3.webp' | relative_url }}" alt="The same man with another face. The map highlights the whole face." width="227" height="454" loading="lazy"><p class="verdict">Altered</p></div>
+    <div><p>Changed attributes</p><img src="{{ '/assets/img/research/forgery-4.webp' | relative_url }}" alt="The same man with dark hair and glasses. The map highlights the hair and glasses." width="227" height="454" loading="lazy"><p class="verdict">Altered</p></div>
+  </div>
+  <figcaption>A real face and three manipulations of it. Below each face, the detector’s attention map shows in white the regions it marks as altered (<a href="https://arxiv.org/abs/1910.01717" target="_blank" rel="noopener">Digital Face Manipulation</a>, CVPR 2020). <a class="zoom" href="{{ '/assets/img/research/face-forgery.webp' | relative_url }}" data-title="Digital Face Manipulation">View original figure</a></figcaption>
+</figure>
