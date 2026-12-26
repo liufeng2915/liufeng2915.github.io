@@ -1,14 +1,16 @@
 ---
-layout: page
+layout: sub
 permalink: /research/physical-human-intelligence/
 title: Physical Human Intelligence
 description:
 nav: false
+topics: true
 importance: 90
 ---
 
 <div class="research">
 
+  <div class="research-intro">
   <p class="research-problem">How can machines understand the human body &mdash; its shape, motion, and
   biomechanics &mdash; well enough to model, simulate, and reason about what a person is doing and
   how well they do it?</p>
@@ -17,6 +19,7 @@ importance: 90
   geometry, pose, motion, appearance, and biomechanical state. The goal is not pose estimation
   alone, but a complete physical understanding of people &mdash; their movement, skill, and
   interaction with the world &mdash; that can drive digital humans, health, and embodied AI.</p>
+  </div>
 
   <div class="research-section">
     <h2>What we work on</h2>
@@ -35,27 +38,27 @@ importance: 90
     <h2>Selected work</h2>
     <ul class="works">
       <li>
-        <span class="work-title"><a href="https://cvlab.cse.msu.edu/pdfs/Liu_Kim_Ren_Liu_CLIP3DREID.pdf" target="_blank">Distilling CLIP with Dual Guidance for Learning Discriminative Human Body Shape Representation</a></span><br>
+        <span class="work-title"><a href="https://cvlab.cse.msu.edu/pdfs/Liu_Kim_Ren_Liu_CLIP3DREID.pdf" target="_blank">Distilling CLIP with Dual Guidance for Learning Discriminative Human Body Shape Representation</a></span>
         <span class="work-venue">CVPR 2024</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2504.04708" target="_blank">SapiensID: Foundation for Human Recognition</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2504.04708" target="_blank">SapiensID: Foundation for Human Recognition</a></span>
         <span class="work-venue">CVPR 2025</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2603.26938" target="_blank">From 3D Pose to Prose: Biomechanics-Grounded Vision&ndash;Language Coaching</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2603.26938" target="_blank">From 3D Pose to Prose: Biomechanics-Grounded Vision&ndash;Language Coaching</a></span>
         <span class="work-venue">CVPR 2026</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2308.10658" target="_blank">Learning Clothing and Pose Invariant 3D Shape Representation for Long-Term Person Re-Identification</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2308.10658" target="_blank">Learning Clothing and Pose Invariant 3D Shape Representation for Long-Term Person Re-Identification</a></span>
         <span class="work-venue">ICCV 2023</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2306.17206" target="_blank">FarSight: A Physics-Driven Whole-Body Biometric System at Large Distance and Altitude</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2306.17206" target="_blank">FarSight: A Physics-Driven Whole-Body Biometric System at Large Distance and Altitude</a></span>
         <span class="work-venue">WACV 2024</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2606.00449" target="_blank">ROG-Grasp: Root-Oriented Geometry for Robotic Grasping and Placement</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2606.00449" target="_blank">ROG-Grasp: Root-Oriented Geometry for Robotic Grasping and Placement</a></span>
         <span class="work-venue">IEEE CASE 2026</span>
       </li>
     </ul>
@@ -93,7 +96,5 @@ importance: 90
       <span class="tag">Human factors &amp; defense</span>
     </div>
   </div>
-
-  <a class="research-back" href="{{ '/research/' | relative_url }}">&larr; All research</a>
 
 </div>

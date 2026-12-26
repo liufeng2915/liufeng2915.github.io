@@ -1,14 +1,16 @@
 ---
-layout: page
+layout: sub
 permalink: /research/biometrics-digital-identity/
 title: Trustworthy Biometrics and Digital Identity
 description:
 nav: false
+topics: true
 importance: 92
 ---
 
 <div class="research">
 
+  <div class="research-intro">
   <p class="research-problem">How do we create, recognize, and protect human identity in a world
   increasingly populated by synthetic people, avatars, and AI-generated media?</p>
 
@@ -17,6 +19,7 @@ importance: 92
   identity. As digital entities and AI-generated media proliferate, we study how to recognize real
   people robustly, generate identity-aware synthetic data, detect manipulation, and provision secure
   identity &mdash; with fairness, privacy, and explainability built in.</p>
+  </div>
 
   <div class="research-section">
     <h2>What we work on</h2>
@@ -38,27 +41,27 @@ importance: 92
     <h2>Selected work</h2>
     <ul class="works">
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/1910.01717" target="_blank">On the Detection of Digital Face Manipulation</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/1910.01717" target="_blank">On the Detection of Digital Face Manipulation</a></span>
         <span class="work-venue">CVPR 2020</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2304.07060" target="_blank">DCFace: Synthetic Face Generation with Dual Condition Diffusion Model</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2304.07060" target="_blank">DCFace: Synthetic Face Generation with Dual Condition Diffusion Model</a></span>
         <span class="work-venue">CVPR 2023</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2407.16133" target="_blank">Open-Set Biometrics: Beyond Good Closed-Set Models</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2407.16133" target="_blank">Open-Set Biometrics: Beyond Good Closed-Set Models</a></span>
         <span class="work-venue">ECCV 2024</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2605.18238" target="_blank">Non-Colliding Biometric Identities for Digital Entities: Geometry, Capacity, and Million-Scale Virtual Identity Provisioning</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2605.18238" target="_blank">Non-Colliding Biometric Identities for Digital Entities: Geometry, Capacity, and Million-Scale Virtual Identity Provisioning</a></span>
         <span class="work-venue">2026</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2606.26384" target="_blank">What Do Deepfake Benchmarks Measure? An Audit Using Frozen Self-Supervised Representations</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2606.26384" target="_blank">What Do Deepfake Benchmarks Measure? An Audit Using Frozen Self-Supervised Representations</a></span>
         <span class="work-venue">2026</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2207.10180" target="_blank">Controllable and Guided Face Synthesis for Unconstrained Face Recognition</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2207.10180" target="_blank">Controllable and Guided Face Synthesis for Unconstrained Face Recognition</a></span>
         <span class="work-venue">ECCV 2022</span>
       </li>
     </ul>
@@ -76,7 +79,5 @@ importance: 92
       <span class="tag">Avatar &amp; virtual-world identity</span>
     </div>
   </div>
-
-  <a class="research-back" href="{{ '/research/' | relative_url }}">&larr; All research</a>
 
 </div>

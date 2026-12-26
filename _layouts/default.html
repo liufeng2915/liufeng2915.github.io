@@ -14,7 +14,7 @@
 
     <!-- Content -->
 
-    <div class="container mt-5{% if page.wide %} container-wide{% endif %}">
+    <div class="container mt-5{% if page.wide or page.layout == 'sub' %} container-wide{% endif %}">
       {{ content }}
     </div>
 

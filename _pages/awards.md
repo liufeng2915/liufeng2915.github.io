@@ -1,5 +1,5 @@
 ---
-layout: page
+layout: sub
 permalink: /awards-services/
 title: Awards & Services
 description:
@@ -19,21 +19,21 @@ importance: 4
 
   <div class="research-section">
     <h2>Grants &amp; Awards</h2>
-    <ul class="works">
+    <ul class="works two-col">
       <li>
-        <span class="work-title">Anthropic AI for Science Award</span><br>
+        <span class="work-title">Anthropic AI for Science Award</span>
         <span class="work-venue">2026 &middot; $25,000</span>
       </li>
       <li>
-        <span class="work-title">Outstanding Researcher Award, <a href="https://faircenter.stanford.edu" target="_blank">FAIR Center</a>, Stanford University</span><br>
+        <span class="work-title">Outstanding Researcher Award, <a href="https://faircenter.stanford.edu" target="_blank">FAIR Center</a>, Stanford University</span>
         <span class="work-venue">2026</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://drexel.edu/engineering/news-events/news/archive/2026/March/faculty-awards-carleone-longsview-grimes-2026/" target="_blank">Longsview Fellowship</a> (&times;2)</span><br>
+        <span class="work-title"><a href="https://drexel.edu/engineering/news-events/news/archive/2026/March/faculty-awards-carleone-longsview-grimes-2026/" target="_blank">Longsview Fellowship</a> (&times;2)</span>
         <span class="work-venue">2026 &middot; Drexel University</span>
       </li>
       <li>
-        <span class="work-title">NVIDIA Academic Grant Program Award</span><br>
+        <span class="work-title">NVIDIA Academic Grant Program Award</span>
         <span class="work-venue">2026 &middot; geometry-consistent driving-scene generation for autonomous driving</span>
       </li>
     </ul>
@@ -63,13 +63,13 @@ importance: 4
 
   <div class="research-section">
     <h2>Workshop Organization</h2>
-    <ul class="works">
+    <ul class="works two-col">
       <li>
-        <span class="work-title"><a href="https://physhuman.github.io/" target="_blank">PhysHuman</a> Workshop @ CVPR 2027</span><br>
+        <span class="work-title"><a href="https://physhuman.github.io/" target="_blank">PhysHuman</a> Workshop @ CVPR 2027</span>
         <span class="work-venue">Physically Grounded Human Perception and Modeling</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://physhuman.github.io/" target="_blank">PhysHuman</a> Workshop @ CVPR 2026</span><br>
+        <span class="work-title"><a href="https://physhuman.github.io/" target="_blank">PhysHuman</a> Workshop @ CVPR 2026</span>
         <span class="work-venue">Physically Grounded Human Perception and Modeling</span>
       </li>
       <li>

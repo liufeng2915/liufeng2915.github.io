@@ -231,6 +231,7 @@ footer.sticky-bottom {
     border-radius: 4px;
     background: #fff;
   }
+  .home-pub-blank { flex: 0 0 220px; @media (max-width: 859px) { display: none; } }
   .home-pub-text { flex: 1 1 300px; min-width: 0; }
   .venue {
     display: inline-block;
@@ -258,4 +259,45 @@ footer.sticky-bottom {
   background: var(--home-badge);
   color: #fff;
   font-weight: 600;
+}
+
+// Inner pages (layout: sub)
+.sub-side {
+  h1 { margin-bottom: 18px; font-size: 2.25rem; line-height: 1.12; }
+  .sub-back { margin-bottom: 10px; font-size: 0.94rem; }
+}
+.sub-toc {
+  border-top: 2px solid var(--home-ink);
+  a {
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 7px 0;
+    border-bottom: 1px solid var(--home-line);
+    font-size: 0.94rem;
+    line-height: 1.45;
+  }
+  .count { color: var(--home-muted); }
+  a[aria-current] { color: var(--home-ink); font-weight: 600; }
+}
+.home.sub {
+  .home-main h2 {
+    padding-bottom: 8px;
+    border-bottom: 2px solid var(--home-ink);
+    font-size: 1.56rem;
+    line-height: 1.2;
+    scroll-margin-top: 90px;
+  }
+  .pub-years h2 { color: var(--home-year); }
+
+  @media (min-width: 860px) {
+    .sub-side { position: sticky; top: 90px; align-self: start; }
+  }
+  @media (max-width: 859px) {
+    gap: 40px;
+    .sub-toc { display: flex; flex-wrap: wrap; gap: 0 18px; padding-top: 6px; }
+    .sub-topics { display: none; }
+    .sub-toc a { border: 0; }
+    .count { display: none; }
+  }
 }

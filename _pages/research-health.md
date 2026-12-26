@@ -1,14 +1,16 @@
 ---
-layout: page
+layout: sub
 permalink: /research/ai-health-human-performance/
 title: AI for Health and Human Performance
 description:
 nav: false
+topics: true
 importance: 94
 ---
 
 <div class="research">
 
+  <div class="research-intro">
   <p class="research-problem">Current clinical assessments often rely on short observations,
   subjective scores, or specialized equipment. We develop interpretable, video-based biomarkers that
   quantify how an individual moves, changes over time, and responds to intervention.</p>
@@ -22,6 +24,7 @@ importance: 94
   Physical Human Intelligence asks <em>how</em> machines can understand human bodies and movement.
   AI for Health and Human Performance <em>applies</em> those capabilities to mobility, rehabilitation,
   disease monitoring, coaching, and personalized assessment.</p>
+  </div>
 
   <div class="research-section">
     <h2>What we work on</h2>
@@ -43,11 +46,11 @@ importance: 94
     <h2>Selected work</h2>
     <ul class="works">
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2603.08564" target="_blank">BioGait-VLM: A Tri-Modal Vision-Language-Biomechanics Framework for Interpretable Clinical Gait Assessment</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2603.08564" target="_blank">BioGait-VLM: A Tri-Modal Vision-Language-Biomechanics Framework for Interpretable Clinical Gait Assessment</a></span>
         <span class="work-venue">MICCAI 2026</span>
       </li>
       <li>
-        <span class="work-title"><a href="https://arxiv.org/abs/2603.26938" target="_blank">From 3D Pose to Prose: Biomechanics-Grounded Vision&ndash;Language Coaching</a></span><br>
+        <span class="work-title"><a href="https://arxiv.org/abs/2603.26938" target="_blank">From 3D Pose to Prose: Biomechanics-Grounded Vision&ndash;Language Coaching</a></span>
         <span class="work-venue">CVPR 2026</span>
       </li>
     </ul>
@@ -65,7 +68,5 @@ importance: 94
       <span class="tag">Defense medical &amp; readiness</span>
     </div>
   </div>
-
-  <a class="research-back" href="{{ '/research/' | relative_url }}">&larr; All research</a>
 
 </div>

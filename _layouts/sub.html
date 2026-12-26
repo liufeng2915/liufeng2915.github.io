@@ -1,0 +1,38 @@
+---
+layout: default
+---
+{% comment %}
+  Inner pages in the homepage style. The left column lists the page's own <h2>
+  headings, or all research topics when the page sets `topics: true`.
+{% endcomment %}
+{% assign parts = content | split: '<h2>' %}
+<div class="home sub">
+
+  <aside class="sub-side">
+    {% if page.topics %}<p class="sub-back"><a href="{{ '/research/' | relative_url }}">&larr; All research</a></p>{% endif %}
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.topics %}
+    <nav class="sub-toc sub-topics" aria-label="Research topics">
+      {% assign topics = site.data.home.directions | concat: site.data.home.impact %}
+      {% for t in topics %}<a href="{{ t.url | relative_url }}"{% if t.url == page.url %} aria-current="page"{% endif %}>{{ t.title | escape }}</a>{% endfor %}
+    </nav>
+    {% else %}
+    <nav class="sub-toc" aria-label="On this page">
+      {% for part in parts offset: 1 %}
+      {% assign heading = part | split: '</h2>' | first %}
+      {% assign items = part | split: '<article class="home-pub"' | size | minus: 1 %}
+      <a href="#{{ heading | strip_html | slugify | prepend: 's-' }}"><span>{{ heading }}</span>{% if items > 0 %}<span class="count">{{ items }}</span>{% endif %}</a>
+      {% endfor %}
+    </nav>
+    {% endif %}
+  </aside>
+
+  <div class="home-main">
+    {{ parts | first }}
+    {%- for part in parts offset: 1 -%}
+      {%- assign heading = part | split: '</h2>' | first -%}
+      <h2 id="{{ heading | strip_html | slugify | prepend: 's-' }}">{{ part }}
+    {%- endfor -%}
+  </div>
+
+</div>
