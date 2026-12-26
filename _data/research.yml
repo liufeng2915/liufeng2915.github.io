@@ -46,7 +46,7 @@ directions:
   - title: Multimodal and Embodied AI
     question: How can AI turn perception and knowledge into effective action?
     text: We study how intelligent systems integrate visual observations, language, and physical knowledge to reason about their surroundings. Our work explores multimodal reasoning, task planning, and robotic interaction, including how agents can learn from human behavior and environmental feedback.
-    url: /research/generative-multimodal-ai/
+    url: /research/multimodal-embodied-ai/
     image: robot-grasp.webp
     alt: "Four photos of a robot arm: approaching two tomatoes, grasping one, carrying it, and releasing it upright in a holder."
     caption: "A robot finds, grasps, carries, and places a tomato upright (ROG-Grasp, CASE 2026)."

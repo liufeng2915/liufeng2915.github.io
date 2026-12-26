@@ -20,7 +20,7 @@ directions:
     url: /research/generative-multimodal-ai/
     text: Generating 3D objects, motion, and environments that satisfy geometric, physical, and functional constraints.
   - title: Multimodal and Embodied AI
-    url: /research/generative-multimodal-ai/
+    url: /research/multimodal-embodied-ai/
     text: Integrating vision, language, and physical knowledge to enable reasoning, planning, and action in interactive environments.
 
 impact:
@@ -41,6 +41,8 @@ topics:
     url: /research/biometrics-digital-identity/
   - title: Generative AI for the Physical World
     url: /research/generative-multimodal-ai/
+  - title: Multimodal and Embodied AI
+    url: /research/multimodal-embodied-ai/
   - title: AI for Health and Human Performance
     url: /research/ai-health-human-performance/
   - title: AI for Education and Scientific Learning
