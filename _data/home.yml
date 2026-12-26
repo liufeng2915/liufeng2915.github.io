@@ -12,13 +12,16 @@ publications_url: https://vilab-group.com/#publication
 directions:
   - title: 3D Human Modeling and Measurement
     url: /research/physical-human-intelligence/
-    text: We develop physically grounded 3D models to reconstruct the human body, infer the mechanics of movement, and quantify changes in physical function from video.
-  - title: Whole-Body Human Recognition
-    url: /research/person-centric-video/
-    text: We investigate how facial appearance, body shape, and gait enable reliable recognition across changes in viewpoint, distance, clothing, and time.
-  - title: Digital Identity and Media Authenticity
+    text: Reconstructing human shape and motion, inferring underlying biomechanics, and measuring changes in physical function from images and video.
+  - title: Human Recognition and Digital Identity
     url: /research/biometrics-digital-identity/
-    text: We study how to create distinct identities for digital humans and AI agents, detect manipulated media, and establish the provenance of human motion.
+    text: Recognizing people through face, body shape, and gait, and developing methods to create and protect identities in physical and digital environments.
+  - title: Generative AI for the Physical World
+    url: /research/generative-multimodal-ai/
+    text: Generating 3D objects, motion, and environments that satisfy geometric, physical, and functional constraints.
+  - title: Multimodal and Embodied AI
+    url: /research/generative-multimodal-ai/
+    text: Integrating vision, language, and physical knowledge to enable reasoning, planning, and action in interactive environments.
 
 impact:
   - title: AI for Health and Human Performance
@@ -26,7 +29,7 @@ impact:
     text: Video-based assessment of movement and physical function for clinical monitoring, rehabilitation, and performance coaching.
   - title: AI for Education and Scientific Learning
     url: /research/ai-education-scientific-learning/
-    text: Multimodal AI to interpret student reasoning, analyze classroom interactions, and support teaching and assessment.
+    text: Multimodal AI to understand student reasoning, analyze instructional practices, and support teaching and assessment.
 
 # Side menu of the research topic pages.
 topics:
