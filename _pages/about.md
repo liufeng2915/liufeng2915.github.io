@@ -12,9 +12,9 @@ profile:
 importance: 1
 ---
 
-Computer Vision for Human Identity and Motion
+Visual Intelligence for Humans and the Physical World
 {: .lead-line}
 
-I lead the [Visual Intelligence Lab](https://vilab-group.com/) at Drexel University. My research centers on a fundamental question: What can we reliably learn about a person from images and video?
+I lead the [Visual Intelligence Lab](https://vilab-group.com/) at Drexel University. My research focuses on how AI can recognize people, measure human movement, and reason about the physical world.
 
-We study what makes individuals recognizable, how the human body moves, and how accurately we can measure changes in physical function. Our research brings together 3D computer vision, machine learning, biomechanics, and biometrics.
+We develop methods in computer vision, generative AI, and multimodal learning that connect visual observations with geometry, physics, and human biomechanics.

@@ -24,7 +24,6 @@ layout: default
   <div class="home-main">
     <section>
       {{ content }}
-      <h2 class="home-subhead">Research Directions</h2>
       <div class="home-grid">
         {% for d in home.directions %}
         <a class="home-card" href="{{ d.url | relative_url }}">

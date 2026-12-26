@@ -152,7 +152,7 @@ footer.sticky-bottom {
 
 .home-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); // three cards fit side by side
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
   gap: 16px;
   margin-top: 18px;
 }
