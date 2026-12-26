@@ -53,7 +53,7 @@ themes:
   - title: Biomechanics-Grounded Vision–Language Models
     alias: [skill-and-physical-function]
     text: "We give vision–language models explicit estimates of joint motion, so that their feedback and explanations can refer to how the body moves and not only to how the video looks."
-    custom: [fig-biocoach.html, fig-biogait.html]
+    custom: [fig-marks.html, fig-biocoach.html, fig-biogait.html]
 
 open_questions:
   - Which physical quantities can be identified from ordinary video, and which need another sensor?
