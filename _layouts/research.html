@@ -10,25 +10,28 @@ layout: default
     <p>{{ r.intro }}</p>
   </header>
 
-  {% for d in r.directions %}
-  <section class="direction">
-    <figure>
-      {% include research_visual.html item=d %}
-      <figcaption>{{ d.caption }}</figcaption>
-    </figure>
-    <div class="direction-text">
-      <h2>{{ d.title }}</h2>
-      <p class="question">{{ d.question }}</p>
-      <p>{{ d.text }}</p>
-      <p class="projects"><span>Selected projects</span>{% for p in d.projects %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% endfor %}</p>
-      <a class="more" href="{{ d.url | relative_url }}" aria-label="Explore this direction: {{ d.title | escape }}">Explore this direction &rarr;</a>
+  <section class="overview-section">
+    <h2>Research Directions</h2>
+    <div class="overview-grid">
+      {% for d in r.directions %}
+      <article>
+        <figure>
+          {% include research_visual.html item=d %}
+          <figcaption>{{ d.caption }}</figcaption>
+        </figure>
+        <h3>{{ d.title }}</h3>
+        <p class="question">{{ d.question }}</p>
+        <p>{{ d.text }}</p>
+        <p class="projects"><span>Selected projects</span>{% for p in d.projects %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% endfor %}</p>
+        <a class="more" href="{{ d.url | relative_url }}" aria-label="Explore this direction: {{ d.title | escape }}">Explore this direction &rarr;</a>
+      </article>
+      {% endfor %}
     </div>
   </section>
-  {% endfor %}
 
-  <section class="impact">
+  <section class="overview-section">
     <h2>Impact Areas</h2>
-    <div class="impact-grid">
+    <div class="overview-grid">
       {% for d in r.impact %}
       <article>
         <figure>
