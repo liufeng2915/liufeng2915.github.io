@@ -50,14 +50,12 @@ importance: 4
   <div class="research-section">
     <h2>Area Chair / Senior Program Committee</h2>
     <ul class="bullets">
-      <li>AAAI 2027</li>
-      <li>NeurIPS 2026</li>
-      <li>ICLR 2026, 2027</li>
       <li>CVPR 2026, 2027</li>
+      <li>ICLR 2026, 2027</li>
+      <li>NeurIPS 2026</li>
+      <li>AAAI 2027</li>
+      <li>ACM Multimedia 2025, 2026, 2027</li>
       <li>ICASSP 2026, 2027</li>
-      <li>ACM Multimedia 2025, 2026</li>
-      <li>FG 2024, 2025, 2026</li>
-      <li>IJCNN 2025</li>
     </ul>
   </div>
 
