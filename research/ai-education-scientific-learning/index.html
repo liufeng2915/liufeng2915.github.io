@@ -22,7 +22,7 @@
   | AI for Education and Scientific Learning
 
 </title>
-<meta name="description" content="Feng Liu is an Assistant Professor of Computer Science at Drexel University, leading the Visual Intelligence Lab. Research on 3D humans, long-form video understanding, biometrics, and generative and multimodal AI.">
+<meta name="description" content="Simulated student science drawings for teacher practice, and a benchmark that tests whether AI can follow science teaching in classroom video.">
 
 <!-- Open Graph -->
 
@@ -47,7 +47,7 @@
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798289582">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798291191">
 <link rel="canonical" href="https://liufeng2915.github.io/research/ai-education-scientific-learning/">
 
 <!-- Theming-->
@@ -198,25 +198,29 @@
 <div class="home sub">
 
   <aside class="sub-side">
+    
     <p class="sub-back"><a href="/research/">&larr; All research</a></p>
-    <h1>AI for Education and Scientific Learning</h1>
+    <details class="sub-contents" open>
+    <summary>On this page</summary>
+    <script>if (matchMedia('(max-width: 859px)').matches) document.currentScript.parentNode.open = false;</script>
+    
     <nav class="sub-toc" aria-label="On this page">
       
       
       
-      <a href="#s-research-vision"><span>Research Vision</span></a>
+      <a href="#s-simulated-student-work"><span>Simulated Student Work</span></a>
       
       
       
-      <a href="#s-research-themes"><span>Research Themes</span></a>
+      <a href="#s-understanding-science-teaching"><span>Understanding Science Teaching</span></a>
       
       
       
-      <a href="#s-featured-projects"><span>Featured Projects</span></a>
+      <a href="#s-ai-assisted-assessment"><span>AI-Assisted Assessment</span></a>
       
       
       
-      <a href="#s-open-research-questions"><span>Open Research Questions</span></a>
+      <a href="#s-open-questions"><span>Open Questions</span></a>
       
       
       
@@ -227,125 +231,141 @@
       <a href="#s-selected-publications"><span>Selected Publications</span><span class="count">2</span></a>
       
     </nav>
+    </details>
   </aside>
 
   <div class="home-main">
     
 <div class="research-page">
 
-  <p class="lead-question">Can AI help teachers see how students think, not only whether an answer is right?</p>
+  <header class="topic-head">
+    <h1>AI for Education and Scientific Learning</h1>
+    <p class="lead-question">Can AI help teachers see how students think, not only whether an answer is right?</p>
+    <p class="finding">We generate simulated student work that teachers can practice on, and we test whether AI can follow what happens in a science lesson. In both, the evidence stays visible so that a teacher can check it.</p>
+  </header>
+
   <figure class="hero">
     
 
 
-<div class="visual">
+
+<p class="swipe">Swipe the figure sideways to see all of it</p><div class="visual wide" tabindex="0" role="group" aria-label="Figure, scrolls sideways on small screens">
   
-  <img src="/assets/img/research/education.webp" alt="Twelve colorful science drawings of circuits, habitats, cells, photosynthesis, forces, and the carbon cycle." width="1200" height="600" loading="lazy">
+  
+  <img src="/assets/img/research/drawing-diagnosis.webp" alt="An example for grade 3: a drawing of two sunflowers, one watered and one wilting, a concept map that links features of the drawing to understanding, and a list of evidence statements." width="1800" height="944">
+  
   
 </div>
 
-    <figcaption>Simulated student science drawings (DrawSim-PD, AIED 2026).</figcaption>
+    
+    <dl class="figure-key">
+      <div><dt>(a) The drawing</dt><dd>Look at the second plant. It is shorter and wilting.</dd></div><div><dt>(b) The reasoning</dt><dd>The map records that feature and links it to an understanding that plants need water.</dd></div><div><dt>(c) The teacher's evidence</dt><dd>The matching statement is that differences in watering cause visible differences.</dd></div>
+    </dl>
+    
+    <figcaption>A simulated third-grade drawing about watering plants (DrawSim-PD, AIED 2026). No real student's work is shown. <a href="/assets/img/research/drawing-diagnosis.webp" target="_blank" rel="noopener">View full size</a></figcaption>
+
   </figure>
 
-  <h2 id="s-research-vision">Research Vision</h2>
-  <p class="prose">Students show what they understand in many ways. They draw, talk, point, and build. Teachers read this evidence every day, but time is short and good examples to learn from are hard to share.</p><p class="prose">We develop multimodal AI that works with this evidence, including science drawings, classroom video, and the reasoning behind teaching decisions. We also test where current models fail, because a correct answer for the wrong reason does not help a teacher.</p><p class="prose">Our long-term goal is AI that supports the judgment of educators and does not replace it.</p>
+  <span class="anchor" id="s-research-vision"></span>
+  <p class="prose vision">Teachers read student thinking every day, but time is short and good examples are hard to share. Our long-term goal is AI that supports the judgment of educators and does not replace it.</p>
 
-  <h2 id="s-research-themes">Research Themes</h2>
+  <span class="anchor" id="s-research-themes"></span>
+  <span class="anchor" id="s-featured-projects"></span>
   
   <section class="theme">
-    <h3>Student Reasoning</h3>
+    <div class="theme-head"><h2 id="s-simulated-student-work">Simulated Student Work</h2></div>
     <p class="theme-question">What does a drawing tell us about what a student understands?</p>
-    <p class="prose">A science drawing can show both knowledge and misconceptions. We study how to score hand-drawn models from elementary students, and how to link what is visible in a drawing to the understanding behind it.</p>
+    <p class="prose">Teachers learn to interpret student work by seeing many examples, and privacy rules limit the sharing of real ones. DrawSim-PD generates drawings with planned gaps in understanding, together with the student's reasoning and a map for the teacher.</p>
     
     
     
-    <p class="theme-projects"><strong>Related work</strong><a href="https://vilab-group.com/project/drawsim-pd/" target="_blank" rel="noopener">DrawSim-PD</a><a href="https://researchdiscovery.drexel.edu/esploro/outputs/conferencePoster/Automatically-Assess-Elementary-Students-Hand-Drawn-Scientific/991022092222604721" target="_blank" rel="noopener">Hand-drawn models</a></p>
     
+    
+    
+    
+    
+    
+    <div class="result">
+      <p class="result-text"><strong>Result</strong> The collection has 10,000 artifacts on 100 science topics, from kindergarten to grade 12, at four levels of performance. Teachers found the science topics well aligned. They were less sure that a drawing looked right for its grade.</p>
+      
+
+<div class="result-table" tabindex="0" role="group" aria-label="Table: Teacher ratings of 480 artifacts">
+<table>
+  <caption>Teacher ratings of 480 artifacts</caption>
+  <thead><tr><th scope="col">Question</th><th scope="col">Yes</th><th scope="col">Partly</th><th scope="col">No</th></tr></thead>
+  <tbody><tr><th scope="row">Does the topic match the science standard?</th><td>89.6%</td><td>8.8%</td><td>1.7%</td></tr><tr><th scope="row">Does the drawing show the core idea?</th><td>84.2%</td><td>13.8%</td><td>2.1%</td></tr><tr><th scope="row">Does it match the assigned performance level?</th><td>73.8%</td><td>19.2%</td><td>7.1%</td></tr><tr><th scope="row">Does it look plausible for the grade?</th><td>60.4%</td><td>32.9%</td><td>6.7%</td></tr></tbody>
+</table>
+</div>
+
+      <p class="result-note">Feasibility study with six current and former science teachers, one rating per artifact. The ratings describe the artifacts. They do not show that teachers or students learned more.</p>
+    </div>
+    
+    <p class="links"><strong>DrawSim-PD</strong><a href="https://vilab-group.com/project/drawsim-pd/" target="_blank" rel="noopener" aria-label="DrawSim-PD: Project">Project</a><a href="https://arxiv.org/abs/2602.01578" target="_blank" rel="noopener" aria-label="DrawSim-PD: Paper">Paper</a></p>
+    <p class="links"><strong>Related</strong><a href="https://researchdiscovery.drexel.edu/esploro/outputs/conferencePoster/Automatically-Assess-Elementary-Students-Hand-Drawn-Scientific/991022092222604721" target="_blank" rel="noopener">Scoring hand-drawn models by elementary students (ICLS 2023 poster)</a></p>
   </section>
   
   <section class="theme">
-    <h3>Classroom Understanding</h3>
-    
-    <p class="prose">Good science teaching is more than what is said. We study whether AI can recognize four core teaching practices in classroom video, and whether it can point to the right evidence.</p>
+    <div class="theme-head"><h2 id="s-understanding-science-teaching">Understanding Science Teaching</h2></div>
+    <p class="theme-question">Can AI tell what a teacher's question is for?</p>
+    <p class="prose">The same words can serve different purposes. SciIBI asks models to recognize four core practices in classroom video, and to point to the evidence. Two published errors show what goes wrong.</p>
     
     <dl class="levels">
-      <div><dt>Big ideas</dt><dd>Choosing ideas that connect what students see to how it works</dd></div><div><dt>Eliciting</dt><dd>Drawing out what students already think</dd></div><div><dt>Modeling</dt><dd>Helping students use models to explain observations</dd></div><div><dt>Pressing</dt><dd>Asking students to support claims with evidence</dd></div>
+      <div><dt>Big ideas</dt><dd>Choosing ideas that connect what students see to how it works</dd></div><div><dt>Eliciting</dt><dd>Drawing out what students already think</dd></div><div><dt>Making sense</dt><dd>Helping students use models to explain observations</dd></div><div><dt>Pressing</dt><dd>Asking students to support claims with evidence</dd></div>
     </dl>
     
     
     
-    <p class="theme-projects"><strong>Related work</strong><a href="https://vilab-group.com/project/sciibi/" target="_blank" rel="noopener">SciIBI</a></p>
-    
-  </section>
-  
-  <section class="theme">
-    <h3>Teacher Learning</h3>
-    
-    <p class="prose">Teachers learn to interpret student work by seeing many examples, but privacy rules limit the sharing of real work. We generate realistic drawings with known gaps in understanding, so that teachers can practice without using any child's work.</p>
     
     
     
-    <p class="theme-projects"><strong>Related work</strong><a href="https://arxiv.org/abs/2602.01578" target="_blank" rel="noopener">DrawSim-PD</a></p>
-    
-  </section>
-  
-  <section class="theme">
-    <h3>AI-Assisted Assessment</h3>
-    
-    <p class="prose">Our results suggest a clear division of work: AI finds and organizes evidence, and educators decide what it means. We are studying how to build tools for assessment and feedback on this basis.</p>
-    
-    
-    
-    <p class="theme-projects"><strong>Related work</strong><a href="https://arxiv.org/abs/2602.18466" target="_blank" rel="noopener">SciIBI</a></p>
-    <p class="theme-projects"><strong>Ongoing research</strong></p>
-  </section>
-  
-
-  <h2 id="s-featured-projects">Featured Projects</h2>
-  <div class="featured">
-  
-  <article class="project main">
     
     <figure>
-      
-
-
-<div class="visual">
-  
-  <img src="/assets/img/research/drawing-diagnosis.webp" alt="An example for grade 3: a drawing of two sunflowers, one watered and one wilting, a concept map that links features of the drawing to understanding, and a list of evidence statements." width="1800" height="944" loading="lazy">
-  
-</div>
-
-      <figcaption>One example: a simulated drawing, a map from visible features to understanding, and the evidence a teacher would look for.</figcaption>
+      <div class="compare">
+        <div class="example">
+          <blockquote>&ldquo;What do you think will happen when we drop both objects?&rdquo;</blockquote>
+          <dl class="cells"><div><dt>What the model said</dt><dd>Eliciting ideas, because the teacher asks for a prediction.</dd></div><div><dt>What the researchers coded</dt><dd>Framing a big idea. The question introduces the event that the lesson will explain.</dd></div></dl>
+        </div><div class="example">
+          <blockquote>&ldquo;How do we explain where this is now?&rdquo;</blockquote>
+          <dl class="cells"><div><dt>What the model said</dt><dd>Pressing for evidence, because the teacher asks for an explanation.</dd></div><div><dt>What the researchers coded</dt><dd>Eliciting ideas. The teacher collects first thoughts and does not ask for support.</dd></div></dl>
+        </div>
+      </div>
+      <figcaption>Two errors made by InternVL3-78B, from the failure analysis in the SciIBI paper (AIED 2026).</figcaption>
     </figure>
     
-    <h3>DrawSim-PD</h3>
-    <p class="project-line">Simulated student drawings for teacher training <span>AIED 2026</span></p>
-    <p class="prose">Generates a student-like drawing, the student's reasoning, and a map for the teacher that links them, at four levels of performance. The collection has 10,000 artifacts on 100 science topics from kindergarten to grade 12. In a study with six current and former science teachers, more than 84% of ratings on core items were positive.</p>
-    <p class="theme-projects"><a href="https://vilab-group.com/project/drawsim-pd/" target="_blank" rel="noopener" aria-label="DrawSim-PD: Project">Project</a><a href="https://arxiv.org/abs/2602.01578" target="_blank" rel="noopener" aria-label="DrawSim-PD: Paper">Paper</a><a href="https://github.com/VILab-Drexel/DrawSim-PD" target="_blank" rel="noopener" aria-label="DrawSim-PD: Code">Code</a></p>
-  </article>
-  
-  <article class="project">
     
-    <h3>SciIBI</h3>
-    <p class="project-line">Can AI understand science teaching? <span>AIED 2026</span></p>
-    <p class="prose">A benchmark of 113 classroom clips labeled by education experts. Tests of eight models show that they often succeed through surface cues and confuse similar teaching practices.</p>
-    <p class="theme-projects"><a href="https://vilab-group.com/project/sciibi/" target="_blank" rel="noopener" aria-label="SciIBI: Project">Project</a><a href="https://arxiv.org/abs/2602.18466" target="_blank" rel="noopener" aria-label="SciIBI: Paper">Paper</a><a href="https://github.com/VILab-Drexel/SciIBI" target="_blank" rel="noopener" aria-label="SciIBI: Code">Code</a></p>
-  </article>
-  
-  <article class="project">
     
-    <h3>Hand-Drawn Scientific Models</h3>
-    <p class="project-line">Scoring drawings by elementary students <span>ICLS 2023 (poster)</span></p>
-    <p class="prose">An early study of deep learning for scoring the scientific models that elementary students draw by hand.</p>
-    <p class="theme-projects"><a href="https://researchdiscovery.drexel.edu/esploro/outputs/conferencePoster/Automatically-Assess-Elementary-Students-Hand-Drawn-Scientific/991022092222604721" target="_blank" rel="noopener" aria-label="Hand-Drawn Scientific Models: Record">Record</a></p>
-  </article>
+    <div class="result">
+      <p class="result-text"><strong>Result</strong> The best of eight models named the correct practice in 53.6% of clips, using video and transcript with no example cases. Models often relied on surface wording and confused practices that sound alike.</p>
+      
+      <p class="result-note">Benchmark of 113 clips labeled by trained education researchers, with four practices to choose from. The clips come from public videos and may not reflect everyday lessons.</p>
+    </div>
+    
+    <p class="links"><strong>SciIBI</strong><a href="https://vilab-group.com/project/sciibi/" target="_blank" rel="noopener" aria-label="SciIBI: Project">Project</a><a href="https://arxiv.org/abs/2602.18466" target="_blank" rel="noopener" aria-label="SciIBI: Paper">Paper</a><a href="https://github.com/VILab-Drexel/SciIBI" target="_blank" rel="noopener" aria-label="SciIBI: Code">Code</a></p>
+    
+  </section>
   
-  </div>
+  <section class="theme">
+    <div class="theme-head"><h2 id="s-ai-assisted-assessment">AI-Assisted Assessment</h2><span class="status">Ongoing research</span></div>
+    <p class="theme-question">Which part of an assessment should AI do, and which part belongs to the teacher?</p>
+    <p class="prose">The errors above suggest a division of work. AI finds and organizes evidence, and educators decide what it means. We are studying how to build tools for assessment and feedback on this basis.</p>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </section>
+  
 
-  <h2 id="s-open-research-questions">Open Research Questions</h2>
+  <span class="anchor" id="s-open-research-questions"></span>
+  <h2 id="s-open-questions">Open Questions</h2>
   <ol class="open-questions">
-    <li>How can AI tell a misconception from an incomplete drawing?</li><li>How can we check that a model used the right evidence, and not only gave the right label?</li><li>Do teachers who practice with simulated work read real student work better?</li><li>Which decisions should always stay with the teacher?</li>
+    <li>How can AI tell a misconception from an unfinished drawing?</li><li>Do teachers who practice with simulated work read real student work better?</li><li>Which decisions should always stay with the teacher?</li>
   </ol>
 
   
@@ -355,8 +375,12 @@
   </ul>
   
 
+  
+  
   <h2 id="s-selected-publications">Selected Publications</h2>
-  <ol class="bibliography"><li>
+  <details class="papers">
+    <summary>Show 2 papers with authors and links</summary>
+    <ol class="bibliography"><li>
 
 
 
@@ -372,7 +396,7 @@
       <a href="https://arxiv.org/abs/2602.01578" target="_blank" rel="noopener">arXiv</a>
       <a href="https://arxiv.org/pdf/2602.01578" target="_blank" rel="noopener">PDF</a>
       <a href="https://vilab-group.com/project/drawsim-pd/" target="_blank" rel="noopener">Project</a>
-      <a href="https://github.com/VILab-Drexel/DrawSim-PD" target="_blank" rel="noopener">Code</a>
+      
       
       <a href="https://link.springer.com/chapter/10.1007/978-3-032-29744-0_2" target="_blank" rel="noopener">Publisher</a>
     </div>
@@ -402,6 +426,7 @@
   </div>
 </article>
 </li></ol>
+  </details>
   <p class="all-papers"><a class="more" href="/publications/">All publications &rarr;</a></p>
 
   

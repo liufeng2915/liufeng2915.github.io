@@ -22,7 +22,7 @@
   | AI for Health and Human Performance
 
 </title>
-<meta name="description" content="Feng Liu is an Assistant Professor of Computer Science at Drexel University, leading the Visual Intelligence Lab. Research on 3D humans, long-form video understanding, biometrics, and generative and multimodal AI.">
+<meta name="description" content="Video-based gait assessment that shows its evidence, a pilot study with expert raters, and feedback on exercise, from Feng Liu&#39;s group at Drexel University.">
 
 <!-- Open Graph -->
 
@@ -47,7 +47,7 @@
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798289582">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798291191">
 <link rel="canonical" href="https://liufeng2915.github.io/research/ai-health-human-performance/">
 
 <!-- Theming-->
@@ -198,25 +198,33 @@
 <div class="home sub">
 
   <aside class="sub-side">
+    
     <p class="sub-back"><a href="/research/">&larr; All research</a></p>
-    <h1>AI for Health and Human Performance</h1>
+    <details class="sub-contents" open>
+    <summary>On this page</summary>
+    <script>if (matchMedia('(max-width: 859px)').matches) document.currentScript.parentNode.open = false;</script>
+    
     <nav class="sub-toc" aria-label="On this page">
       
       
       
-      <a href="#s-research-vision"><span>Research Vision</span></a>
+      <a href="#s-clinical-gait-assessment"><span>Clinical Gait Assessment</span></a>
       
       
       
-      <a href="#s-research-themes"><span>Research Themes</span></a>
+      <a href="#s-explanations-clinicians-can-check"><span>Explanations Clinicians Can Check</span></a>
       
       
       
-      <a href="#s-featured-projects"><span>Featured Projects</span></a>
+      <a href="#s-exercise-coaching"><span>Exercise Coaching</span></a>
       
       
       
-      <a href="#s-open-research-questions"><span>Open Research Questions</span></a>
+      <a href="#s-change-over-time"><span>Change over Time</span></a>
+      
+      
+      
+      <a href="#s-open-questions"><span>Open Questions</span></a>
       
       
       
@@ -227,134 +235,156 @@
       <a href="#s-selected-publications"><span>Selected Publications</span><span class="count">2</span></a>
       
     </nav>
+    </details>
   </aside>
 
   <div class="home-main">
     
 <div class="research-page">
 
-  <p class="lead-question">Can an ordinary video show how a person's movement is changing, and why it matters?</p>
+  <header class="topic-head">
+    <h1>AI for Health and Human Performance</h1>
+    <p class="lead-question">Can an ordinary video describe how a person moves in terms a clinician can check?</p>
+    <p class="finding">BioGait-VLM states the evidence behind its reading of a walk, such as the timing of each step, so that an expert can agree or disagree. In a small blinded pilot, experts rated its explanations as better grounded in evidence than those of a general model.</p>
+  </header>
+
   <figure class="hero">
     
 
-
-<div class="visual">
+<div class="example">
   
-  <img src="/assets/img/research/gait-analysis.webp" alt="A 3D body model with a visible skeleton walks along a mat in a clinic, in place of the recorded person." width="1200" height="600" loading="lazy">
+  <p class="example-title">Step time reported by the model</p>
+  <dl class="bars">
+    <div><dt>Left step</dt><dd><i style="width: 62%"></i><span>0.50 s</span></dd></div><div><dt>Right step</dt><dd><i style="width: 100%"></i><span>0.81 s</span></dd></div>
+  </dl>
   
+  <dl class="cells">
+    <div><dt>What the model reports</dt><dd>The left step takes 0.50 s and the right step takes 0.81 s.</dd></div><div><dt>What a clinician can check</dt><dd>The timing of each step, against the video.</dd></div><div><dt>What stays uncertain</dt><dd>The cause of the difference. The timing alone does not explain it.</dd></div>
+  </dl>
 </div>
 
-    <figcaption>A 3D body model fitted to a walking video in an outpatient clinic (BioGait-VLM, MICCAI 2026).</figcaption>
+    
+    <figcaption>Paraphrased from an explanation that BioGait-VLM generated for one gait video (Fig. 3 of the paper, MICCAI 2026). This is research output, not a medical diagnosis.</figcaption>
+
   </figure>
 
-  <h2 id="s-research-vision">Research Vision</h2>
-  <p class="prose">Assessments of movement often rely on short observations, subjective scores, or special equipment. Small changes between visits are easy to miss, and much of daily life is never measured.</p><p class="prose">We develop video-based methods that measure how a person moves and explain the result in terms that clinicians, patients, and coaches can check. This work applies our research on 3D human modeling and biomechanics to mobility, rehabilitation, and performance.</p><p class="prose">Our long-term goal is assessment that is easy to repeat, respects privacy, and supports the judgment of experts.</p>
+  <span class="anchor" id="s-research-vision"></span>
+  <p class="prose vision">Many assessments of movement rely on a short visit, a subjective score, or special equipment. Our long-term goal is assessment that is easy to repeat, respects privacy, and supports the judgment of experts.</p>
 
-  <h2 id="s-research-themes">Research Themes</h2>
+  <span class="anchor" id="s-research-themes"></span>
+  <span class="anchor" id="s-featured-projects"></span>
   
   <section class="theme">
-    <h3>Clinical Gait Assessment</h3>
+    <div class="theme-head"><h2 id="s-clinical-gait-assessment">Clinical Gait Assessment</h2></div>
     <p class="theme-question">Is the model looking at the way a person walks, or at the room?</p>
-    <p class="prose">Video models can learn shortcuts from the background. We give the model explicit information about joint motion, and we test it on people it has never seen. Our work includes recordings of patients with degenerative cervical myelopathy, a spinal cord condition that affects walking.</p>
+    <p class="prose">Video models can learn shortcuts from the background. BioGait-VLM adds explicit information about joint motion and is tested on people it has never seen. The study includes patients with degenerative cervical myelopathy (DCM), a spinal cord condition that affects walking.</p>
     
     
-    
-    <p class="theme-projects"><strong>Related work</strong><a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener">BioGait-VLM</a></p>
-    
-  </section>
-  
-  <section class="theme">
-    <h3>Explanations Clinicians Can Check</h3>
-    
-    <p class="prose">A label alone is hard to trust. We study models that state the evidence behind a result, such as step time and left-right differences, so that an expert can agree or disagree.</p>
-    
-    
-    
-    <figure class="output">
-      <blockquote>Left step time significantly shorter than the right (0.5 vs. 0.81 seconds), indicating potential muscle weakness or coordination issues.</blockquote>
-      <figcaption>Shortened from a gait explanation generated by BioGait-VLM. Research output, not a medical diagnosis.</figcaption>
-    </figure>
-    
-    <p class="theme-projects"><strong>Related work</strong><a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener">BioGait-VLM</a></p>
-    
-  </section>
-  
-  <section class="theme">
-    <h3>Human Performance and Coaching</h3>
-    
-    <p class="prose">Useful feedback is specific and arrives at the right moment. We combine video with 3D skeletal motion to find the joints that matter for an exercise, compare the movement with a reference, and give advice in plain language.</p>
-    
-    
-    
-    <p class="theme-projects"><strong>Related work</strong><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener">BioCoach</a></p>
-    
-  </section>
-  
-  <section class="theme">
-    <h3>Rehabilitation and Change over Time</h3>
-    
-    <p class="prose">Recovery is a process, not a single test. We aim to follow the same person across weeks and months, and to separate real change from normal variation and measurement error.</p>
-    
-    
-    
-    
-    <p class="theme-projects"><strong>Ongoing research</strong></p>
-  </section>
-  
-
-  <h2 id="s-featured-projects">Featured Projects</h2>
-  <div class="featured">
-  
-  <article class="project main">
     
     <figure>
       
 
 
-<div class="visual">
+
+<p class="swipe">Swipe the figure sideways to see all of it</p><div class="visual wide" tabindex="0" role="group" aria-label="Figure, scrolls sideways on small screens">
+  
   
   <img src="/assets/img/research/gait-pipeline.webp" alt="Diagram: gait videos pass through a temporal branch, a visual branch, and a biomechanical branch. The combined result gives a gait class and a written clinical rationale." width="1800" height="770" loading="lazy">
   
+  
 </div>
 
-      <figcaption>Video and skeletal motion are combined to give both a gait class and a written explanation.</figcaption>
+      <figcaption>The green branch turns 3D skeletal motion into tokens that the language model reads alongside the video. The output is a gait class and a written explanation. <a href="/assets/img/research/gait-pipeline.webp" target="_blank" rel="noopener">View full size</a></figcaption>
+
     </figure>
     
-    <h3>BioGait-VLM</h3>
-    <p class="project-line">Gait assessment that explains its evidence <span>MICCAI 2026</span></p>
-    <p class="prose">Combines video, language, and 3D skeletal motion to classify gait and describe the reasons. In a blinded pilot study on 52 recordings from six patients, four experts rated how well its explanations were grounded in evidence at 4.2 out of 5, compared with 2.3 for a general model.</p>
-    <p class="theme-projects"><a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener" aria-label="BioGait-VLM: Project">Project</a><a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener" aria-label="BioGait-VLM: Paper">Paper</a></p>
-  </article>
-  
-  <article class="project main">
     
-    <figure>
+    
+    
+    
+    
+    
+    <div class="result">
+      <p class="result-text"><strong>Result</strong> Across eight gait classes, BioGait-VLM reached 68.1% accuracy, compared with 37.1% for the best standard video model in the study.</p>
+      
+      <p class="result-note">Tested on people who were not in the training data. Classes were uneven in size and some remain hard to recognize. The average F1 score over all classes was 52.9%. Without the joint-motion branch, accuracy was 64.3%.</p>
+    </div>
+    
+    <p class="links"><strong>BioGait-VLM</strong><a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener" aria-label="BioGait-VLM: Project">Project</a><a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener" aria-label="BioGait-VLM: Paper">Paper</a></p>
+    
+  </section>
+  
+  <section class="theme">
+    <div class="theme-head"><h2 id="s-explanations-clinicians-can-check">Explanations Clinicians Can Check</h2></div>
+    <p class="theme-question">Does an explanation cite evidence, or does it only sound right?</p>
+    <p class="prose">We asked experts in DCM to rate explanations without knowing which model wrote them. They compared the full model with a general model and with a version that lacked the joint-motion branch.</p>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <div class="result">
+      <p class="result-text"><strong>Result</strong> Evidence grounding was rated 4.23 out of 5 for the full model and 2.31 for the general model. Without the joint-motion branch it fell to 1.98.</p>
       
 
-
-<div class="visual">
-  
-  <video muted loop playsinline preload="none" poster="/assets/img/research/human-motion.webp" width="1200" height="800" aria-label="Three synchronized panels: a person doing squats and punches, the reconstructed 3D skeleton, and a table of joint angles.">
-    <source src="/assets/img/research/human-motion.mp4" type="video/mp4">
-  </video>
-  <button type="button" class="visual-toggle" hidden>Play</button>
-  
+<div class="result-table" tabindex="0" role="group" aria-label="Table: Average expert rating, from 1 to 5">
+<table>
+  <caption>Average expert rating, from 1 to 5</caption>
+  <thead><tr><th scope="col">Quality rated</th><th scope="col">General model</th><th scope="col">Without joint motion</th><th scope="col">Full model</th></tr></thead>
+  <tbody><tr><th scope="row">Evidence grounding</th><td>2.31</td><td>1.98</td><td>4.23</td></tr><tr><th scope="row">Explainability</th><td>2.98</td><td>2.12</td><td>3.98</td></tr><tr><th scope="row">Clinical usefulness</th><td>2.46</td><td>1.83</td><td>3.69</td></tr><tr><th scope="row">Consistency</th><td>3.85</td><td>2.13</td><td>4.15</td></tr></tbody>
+</table>
 </div>
 
-      <figcaption>From exercise video to 3D skeleton to estimated joint angles.</figcaption>
-    </figure>
+      <p class="result-note">Pilot study with 52 recordings from six patients. Each of four evaluators reviewed 13 different recordings, so no recording was rated twice. The general model is InternVL3.5-1B without further training. The ratings describe the explanations. They do not measure diagnostic accuracy or patient outcomes.</p>
+    </div>
     
-    <h3>BioCoach</h3>
-    <p class="project-line">Exercise coaching grounded in biomechanics <span>CVPR 2026</span></p>
-    <p class="prose">Reads body proportions, joint angles, and movement cycles from streaming video and turns them into precise, personalized feedback.</p>
-    <p class="theme-projects"><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener" aria-label="BioCoach: Project">Project</a><a href="https://arxiv.org/abs/2603.26938" target="_blank" rel="noopener" aria-label="BioCoach: Paper">Paper</a><a href="https://github.com/VILab-Drexel/BioCoach" target="_blank" rel="noopener" aria-label="BioCoach: Code">Code</a></p>
-  </article>
+    <p class="links"><strong>BioGait-VLM</strong><a href="https://arxiv.org/abs/2603.08564" target="_blank" rel="noopener" aria-label="BioGait-VLM: Paper, Table 2">Paper, Table 2</a></p>
+    
+  </section>
   
-  </div>
+  <section class="theme">
+    <div class="theme-head"><h2 id="s-exercise-coaching">Exercise Coaching</h2></div>
+    <p class="theme-question">Can feedback be specific enough to act on?</p>
+    <p class="prose">BioCoach applies the same idea outside the clinic. It finds the joints that matter for an exercise, compares the movement with a reference, and explains what to adjust (CVPR 2026).</p>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <p class="links"><strong>BioCoach</strong><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener" aria-label="BioCoach: Project">Project</a><a href="https://arxiv.org/abs/2603.26938" target="_blank" rel="noopener" aria-label="BioCoach: Paper">Paper</a><a href="https://github.com/VILab-Drexel/BioCoach" target="_blank" rel="noopener" aria-label="BioCoach: Code">Code</a></p>
+    <p class="links"><strong>Related</strong><a href="/research/physical-human-intelligence/#s-skill-and-physical-function">See the video and an example of its feedback</a></p>
+  </section>
+  
+  <section class="theme">
+    <div class="theme-head"><h2 id="s-change-over-time">Change over Time</h2><span class="status">Research goal</span></div>
+    <p class="theme-question">Is this person walking differently from last month, or did the measurement change?</p>
+    <p class="prose">Recovery is a process, not a single test. We aim to follow the same person across weeks and months, and to separate real change from normal variation and measurement error. We have not yet validated a method for this.</p>
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  </section>
+  
 
-  <h2 id="s-open-research-questions">Open Research Questions</h2>
+  <span class="anchor" id="s-open-research-questions"></span>
+  <h2 id="s-open-questions">Open Questions</h2>
   <ol class="open-questions">
-    <li>How large must a change be before we can trust that it is real?</li><li>How well do methods trained in one clinic work in another, or at home?</li><li>What evidence do clinicians need before they act on a video-based measurement?</li><li>How can we measure movement while protecting the identity of patients?</li>
+    <li>How large must a change be before we can trust that it is real?</li><li>How well do methods trained in one clinic work in another, or at home?</li><li>What evidence do clinicians need before they act on a measurement from video?</li>
   </ol>
 
   
@@ -364,8 +394,12 @@
   </ul>
   
 
+  
+  
   <h2 id="s-selected-publications">Selected Publications</h2>
-  <ol class="bibliography"><li>
+  <details class="papers">
+    <summary>Show 2 papers with authors and links</summary>
+    <ol class="bibliography"><li>
 
 
 
@@ -411,6 +445,7 @@
   </div>
 </article>
 </li></ol>
+  </details>
   <p class="all-papers"><a class="more" href="/publications/">All publications &rarr;</a></p>
 
   

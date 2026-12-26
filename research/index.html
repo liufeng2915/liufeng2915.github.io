@@ -22,7 +22,7 @@
   | Research
 
 </title>
-<meta name="description" content="Feng Liu is an Assistant Professor of Computer Science at Drexel University, leading the Visual Intelligence Lab. Research on 3D humans, long-form video understanding, biometrics, and generative and multimodal AI.">
+<meta name="description" content="Research by Feng Liu at Drexel University on measuring human movement, recognizing people, generating physical structures, and embodied AI, with uses in health and education.">
 
 <!-- Open Graph -->
 
@@ -47,7 +47,7 @@
 
 <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🚀</text></svg>">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=1798289582">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798291191">
 <link rel="canonical" href="https://liufeng2915.github.io/research/">
 
 <!-- Theming-->
@@ -196,12 +196,11 @@
 
     <div class="container mt-5 container-wide">
       
-
 <div class="home research-overview">
 
   <header>
     <h1>Research</h1>
-    <p>Our research explores how AI can understand people and the physical world through observation, generation, and interaction. We develop computational models that connect visual perception with geometry, biomechanics, and physical reasoning.</p>
+    <p>A change in gait can complicate recognition, and it can reveal a change in physical function. We study which details a visual model must preserve for the task at hand. We also test what happens when AI uses those models to generate 3D structures or guide a robot's actions.</p>
   </header>
 
   <section class="overview-section">
@@ -209,8 +208,10 @@
     <div class="overview-grid">
       
       <article>
+        <h3><a href="/research/physical-human-intelligence/">3D Human Modeling and Measurement</a></h3>
         <figure>
           
+
 
 
 <div class="visual">
@@ -224,70 +225,78 @@
 
           <figcaption>From video to 3D skeleton to estimated joint angles (BioCoach, CVPR 2026).</figcaption>
         </figure>
-        <h3>3D Human Modeling and Measurement</h3>
-        <p class="question">What can we reliably measure about the human body from images and video?</p>
-        <p>We develop computational models that connect human appearance and movement with underlying anatomy and biomechanics. Our research investigates how to reconstruct the human body, infer physical quantities, and preserve meaningful measurements of movement and function.</p>
+        <p class="question">Which measurements of movement survive 3D reconstruction?</p>
+        <p>We study how accurately video captures joint motion and use anatomical models to relate visible movement to muscle activity.</p>
         <p class="projects"><span>Selected projects</span><a href="https://vilab-group.com/project/myoflame/" target="_blank" rel="noopener">MyoFLAME</a><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener">BioCoach</a><a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener">BioGait-VLM</a></p>
         <a class="more" href="/research/physical-human-intelligence/" aria-label="Explore this direction: 3D Human Modeling and Measurement">Explore this direction &rarr;</a>
       </article>
       
       <article>
+        <h3><a href="/research/biometrics-digital-identity/">Human Recognition and Digital Identity</a></h3>
         <figure>
           
 
 
+
 <div class="visual">
   
-  <img src="/assets/img/research/recognition.webp" alt="Photo grid: a person from eight angles, frames of a person walking, and outdoor views from 100 meters to 1000 meters and from a drone." width="1200" height="800" loading="lazy">
+  <a href="/research/biometrics-digital-identity/" tabindex="-1">
+  <img src="/assets/img/research/recognition.webp" alt="Photo grid: a person from eight angles, frames of a person walking, and outdoor views from 100 meters to 1000 meters and from a drone." width="1200" height="800">
+  </a>
   
 </div>
 
-          <figcaption>Body shape, gait, and views from close range to 1,000 m and from the air (IARPA BRIAR data, FarSight 2.0).</figcaption>
+          <figcaption>Views from close range to 1,000 m and from the air (IARPA BRIAR data, FarSight 2.0).</figcaption>
         </figure>
-        <h3>Human Recognition and Digital Identity</h3>
-        <p class="question">What makes an individual recognizable across time, distance, and changing environments?</p>
-        <p>We investigate how facial appearance, body shape, and gait encode individual identity. Our research extends from whole-body recognition in challenging environments to the generation, verification, and protection of identities in an increasingly digital world.</p>
+        <p class="question">Which cues still identify someone when their appearance changes?</p>
+        <p>We combine face, body shape, and gait for recognition across cameras and distances. We also study how to assign synthetic identities that remain distinct from enrolled people.</p>
         <p class="projects"><span>Selected projects</span><a href="https://arxiv.org/abs/2505.04616" target="_blank" rel="noopener">FarSight 2.0</a><a href="https://arxiv.org/abs/2504.04708" target="_blank" rel="noopener">SapiensID</a><a href="https://vilab-group.com/project/idselect/" target="_blank" rel="noopener">IDSelect</a><a href="https://vilab-group.com/project/bip/" target="_blank" rel="noopener">BIP</a></p>
         <a class="more" href="/research/biometrics-digital-identity/" aria-label="Explore this direction: Human Recognition and Digital Identity">Explore this direction &rarr;</a>
       </article>
       
       <article>
+        <h3><a href="/research/generative-multimodal-ai/">Generative AI for the Physical World</a></h3>
         <figure>
           
 
 
+
 <div class="visual">
   
+  <a href="/research/generative-multimodal-ai/" tabindex="-1">
   <img src="/assets/img/research/generation.webp" alt="Ten colored 3D point clouds of everyday objects, including headphones, vases, a lamp, and a stool." width="1200" height="800" loading="lazy">
+  </a>
   
 </div>
 
           <figcaption>3D shapes from TIGER, a diffusion model for point clouds (CVPR 2024).</figcaption>
         </figure>
-        <h3>Generative AI for the Physical World</h3>
-        <p class="question">Can AI generate objects and environments that look realistic and function as intended?</p>
-        <p>We develop generative models that incorporate geometric structure, physical constraints, and functional requirements. Our research spans 3D objects, human motion, interactive environments, and scientific structures, with an emphasis on controllability and physical validity.</p>
-        <p class="projects"><span>Selected projects</span><a href="https://cvlab.cse.msu.edu/pdfs/Ren_Kim_Liu_Liu_TIGER.pdf" target="_blank" rel="noopener">TIGER</a><a href="https://arxiv.org/abs/2304.07060" target="_blank" rel="noopener">DCFace</a><a href="https://arxiv.org/abs/2602.20195" target="_blank" rel="noopener">OrgFlow</a></p>
+        <p class="question">What makes a generated 3D structure physically plausible?</p>
+        <p>We study how geometry and domain constraints shape generated objects and molecular structures. A next question is whether generated parts fit and move as intended.</p>
+        <p class="projects"><span>Selected projects</span><a href="https://openaccess.thecvf.com/content/CVPR2024/papers/Ren_TIGER_Time-Varying_Denoising_Model_for_3D_Point_Cloud_Generation_with_CVPR_2024_paper.pdf" target="_blank" rel="noopener">TIGER</a><a href="https://arxiv.org/abs/2304.07060" target="_blank" rel="noopener">DCFace</a><a href="https://arxiv.org/abs/2602.20195" target="_blank" rel="noopener">OrgFlow</a></p>
         <a class="more" href="/research/generative-multimodal-ai/" aria-label="Explore this direction: Generative AI for the Physical World">Explore this direction &rarr;</a>
       </article>
       
       <article>
+        <h3><a href="/research/multimodal-embodied-ai/">Multimodal and Embodied AI</a></h3>
         <figure>
           
 
 
+
 <div class="visual">
   
+  <a href="/research/multimodal-embodied-ai/" tabindex="-1">
   <img src="/assets/img/research/robot-grasp.webp" alt="Four photos of a robot arm: approaching two tomatoes, grasping one, carrying it, and releasing it upright in a holder." width="1200" height="800" loading="lazy">
+  </a>
   
 </div>
 
           <figcaption>A robot finds, grasps, carries, and places a tomato upright (ROG-Grasp, CASE 2026).</figcaption>
         </figure>
-        <h3>Multimodal and Embodied AI</h3>
-        <p class="question">How can AI turn perception and knowledge into effective action?</p>
-        <p>We study how intelligent systems integrate visual observations, language, and physical knowledge to reason about their surroundings. Our work explores multimodal reasoning, task planning, and robotic interaction, including how agents can learn from human behavior and environmental feedback.</p>
-        <p class="projects"><span>Selected projects</span><a href="https://arxiv.org/abs/2606.00449" target="_blank" rel="noopener">ROG-Grasp</a><a href="https://arxiv.org/abs/2509.21576" target="_blank" rel="noopener">VLM Formalization</a><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener">BioCoach</a></p>
+        <p class="question">When an agent fails, did it misread the scene or choose the wrong action?</p>
+        <p>We connect visual observations and instructions to planning. We test these ideas in navigation and study how surface geometry guides robotic manipulation.</p>
+        <p class="projects"><span>Selected projects</span><a href="https://arxiv.org/abs/2603.26741" target="_blank" rel="noopener">LCVN</a><a href="https://arxiv.org/abs/2606.00449" target="_blank" rel="noopener">ROG-Grasp</a><a href="https://arxiv.org/abs/2509.21576" target="_blank" rel="noopener">VLM Formalization</a><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener">BioCoach</a></p>
         <a class="more" href="/research/multimodal-embodied-ai/" aria-label="Explore this direction: Multimodal and Embodied AI">Explore this direction &rarr;</a>
       </article>
       
@@ -296,27 +305,49 @@
 
   <section class="overview-section">
     <h2>Impact Areas</h2>
-    <div class="overview-grid">
+    <div class="overview-grid impact">
       
       <article>
+        <h3><a href="/research/ai-health-human-performance/">AI for Health and Human Performance</a></h3>
         <figure>
-          <div class="visual"><img src="/assets/img/research/gait-analysis.webp" alt="A 3D body model with a visible skeleton walks along a mat in a clinic, in place of the recorded person." width="1200" height="600" loading="lazy"></div>
+          
+
+
+
+<div class="visual">
+  
+  <a href="/research/ai-health-human-performance/" tabindex="-1">
+  <img src="/assets/img/research/gait-analysis.webp" alt="A 3D body model with a visible skeleton walks along a mat in a clinic, in place of the recorded person." width="1200" height="600" loading="lazy">
+  </a>
+  
+</div>
+
           <figcaption>A 3D body model fitted to a walking video in an outpatient clinic (BioGait-VLM, MICCAI 2026).</figcaption>
         </figure>
-        <h3>AI for Health and Human Performance</h3>
-        <p>We develop video-based methods to quantify human movement, assess physical function, and monitor changes over time. Our research supports clinical assessment, rehabilitation, and personalized performance coaching.</p>
-        <p class="topics">Clinical Gait Assessment &middot; Rehabilitation &middot; Human Performance</p>
+        <p>We study how video can help clinicians examine gait and help people improve exercise technique. A central challenge is distinguishing real change from measurement error.</p>
+        <p class="projects"><span>Selected projects</span><a href="https://vilab-group.com/project/biogait-vlm/" target="_blank" rel="noopener">BioGait-VLM</a><a href="https://vilab-group.com/project/biocoach/" target="_blank" rel="noopener">BioCoach</a></p>
         <a class="more" href="/research/ai-health-human-performance/" aria-label="Explore applications: AI for Health and Human Performance">Explore applications &rarr;</a>
       </article>
       
       <article>
+        <h3><a href="/research/ai-education-scientific-learning/">AI for Education and Scientific Learning</a></h3>
         <figure>
-          <div class="visual"><img src="/assets/img/research/education.webp" alt="Twelve colorful science drawings of circuits, habitats, cells, photosynthesis, forces, and the carbon cycle." width="1200" height="600" loading="lazy"></div>
+          
+
+
+
+<div class="visual">
+  
+  <a href="/research/ai-education-scientific-learning/" tabindex="-1">
+  <img src="/assets/img/research/education.webp" alt="Twelve colorful science drawings of circuits, habitats, cells, photosynthesis, forces, and the carbon cycle." width="1200" height="600" loading="lazy">
+  </a>
+  
+</div>
+
           <figcaption>Simulated student science drawings (DrawSim-PD, AIED 2026).</figcaption>
         </figure>
-        <h3>AI for Education and Scientific Learning</h3>
-        <p>We investigate how multimodal AI can help educators understand student thinking through drawings, classroom interactions, and other learning artifacts. Our goal is to develop tools that support assessment, feedback, and instructional decision-making.</p>
-        <p class="topics">Student Reasoning &middot; Classroom Understanding &middot; AI-Assisted Assessment</p>
+        <p>We study what student drawings and classroom interactions reveal about scientific reasoning, and how teachers can check the evidence behind an AI assessment.</p>
+        <p class="projects"><span>Selected projects</span><a href="https://vilab-group.com/project/drawsim-pd/" target="_blank" rel="noopener">DrawSim-PD</a><a href="https://vilab-group.com/project/sciibi/" target="_blank" rel="noopener">SciIBI</a></p>
         <a class="more" href="/research/ai-education-scientific-learning/" aria-label="Explore applications: AI for Education and Scientific Learning">Explore applications &rarr;</a>
       </article>
       
