@@ -2,6 +2,7 @@
 layout: default
 ---
 {% assign r = site.data.research %}
+{%- capture venues %}{% bibliography -f papers -T bib_venue %}{% endcapture -%}
 <div class="home research-overview">
 
   <header>
@@ -21,7 +22,7 @@ layout: default
         </figure>
         <p class="question">{{ d.question }}</p>
         <p>{{ d.text }}</p>
-        <p class="projects"><span>Selected projects</span>{% for p in d.projects %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% endfor %}</p>
+        <p class="projects"><strong>Selected projects</strong>{% for p in d.projects %}<span class="work"><a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% include research_venue.html url=p.url %}</span>{% endfor %}</p>
         <a class="more" href="{{ d.url | relative_url }}" aria-label="Explore this direction: {{ d.title | escape }}">Explore this direction &rarr;</a>
       </article>
       {% endfor %}
@@ -39,7 +40,7 @@ layout: default
           <figcaption>{{ d.caption }}</figcaption>
         </figure>
         <p>{{ d.text }}</p>
-        <p class="projects"><span>Selected projects</span>{% for p in d.projects %}<a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% endfor %}</p>
+        <p class="projects"><strong>Selected projects</strong>{% for p in d.projects %}<span class="work"><a href="{{ p.url }}" target="_blank" rel="noopener">{{ p.name }}</a>{% include research_venue.html url=p.url %}</span>{% endfor %}</p>
         <a class="more" href="{{ d.url | relative_url }}" aria-label="Explore applications: {{ d.title | escape }}">Explore applications &rarr;</a>
       </article>
       {% endfor %}

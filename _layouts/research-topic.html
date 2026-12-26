@@ -12,7 +12,7 @@ layout: sub
   <page.papers>; a paper may name several directions.
   `v2: true` turns on the wider figure layouts. Such a page may also use, in a theme:
     alias (earlier section name), custom[] and after (files in _includes/research/), result_text, fine, more {summary, text, figure, links}
-  Links to papers show the venue and year from papers.bib. A link to a page of this site shows them if it has `paper`, the paper's address.
+  Links to papers show the venue and year from papers.bib. A link to a page of this site shows them if it has `paper`, the paper's address. `venue` gives them by hand for work not in papers.bib.
   The empty <span id="s-..."> elements keep links to earlier section names working.
 {% endcomment %}
 {%- capture venues %}{% bibliography -f papers -T bib_venue %}{% endcapture -%}
@@ -117,7 +117,7 @@ layout: sub
     {% include research/{{ t.after }} %}
     {%- endif %}
     {% if t.links %}<p class="links">{% assign paper = t.links | where_exp: 'l', "l.url contains 'arxiv.org'" | first %}<span class="work"><strong>{{ t.source }}</strong>{% include research_venue.html url=paper.url %}</span>{% for l in t.links %}<a href="{{ l.url }}" target="_blank" rel="noopener" aria-label="{{ t.source | escape }}: {{ l.name }}">{{ l.name }}</a>{% endfor %}</p>{% endif %}
-    {% if t.related %}<p class="links"><strong>Related</strong>{% for l in t.related %}<span class="work">{% if l.page %}<a href="{{ l.page | relative_url }}">{{ l.name }}</a>{% include research_venue.html url=l.paper %}{% else %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% include research_venue.html url=l.url %}{% endif %}</span>{% endfor %}</p>{% endif %}
+    {% if t.related %}<p class="links"><strong>Related</strong>{% for l in t.related %}<span class="work">{% if l.page %}<a href="{{ l.page | relative_url }}">{{ l.name }}</a>{% include research_venue.html url=l.paper %}{% else %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% include research_venue.html url=l.url venue=l.venue %}{% endif %}</span>{% endfor %}</p>{% endif %}
     {%- if t.more %}
     <details class="more-work">
       <summary>{{ t.more.summary }}</summary>

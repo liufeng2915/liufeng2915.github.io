@@ -29,7 +29,7 @@ themes:
       - {name: Project, url: "https://vilab-group.com/project/drawsim-pd/"}
       - {name: Paper, url: "https://arxiv.org/abs/2602.01578"}
     related:
-      - {name: "Scoring hand-drawn models by elementary students (ICLS 2023 poster)", url: "https://researchdiscovery.drexel.edu/esploro/outputs/conferencePoster/Automatically-Assess-Elementary-Students-Hand-Drawn-Scientific/991022092222604721"}
+      - {name: Scoring hand-drawn models by elementary students, venue: ICLS 2023 Poster, url: "https://researchdiscovery.drexel.edu/esploro/outputs/conferencePoster/Automatically-Assess-Elementary-Students-Hand-Drawn-Scientific/991022092222604721"}
   - title: Understanding Science Teaching
     question: Can AI tell what a teacher's question is for?
     text: "The same words can serve different purposes. SciIBI asks models to recognize four core practices in classroom video, and to point to the evidence. Two published errors show what goes wrong."
