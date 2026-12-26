@@ -181,6 +181,33 @@ footer.sticky-bottom {
   border-top: 1px solid var(--home-line);
   h2 { color: var(--home-link); font-size: 1.06rem; line-height: 1.3; }
 }
+// Research icons, drawn in the lab colors on a navy tile
+.home .home-card h2, .home .home-impact h2 {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  img {
+    flex: none;
+    box-sizing: border-box;
+    width: 44px;
+    height: 44px;
+    padding: 4px;
+    border-radius: 9px;
+    background: linear-gradient(145deg, #15497f, #0b2545);
+    box-shadow: 0 2px 6px rgba(11, 37, 69, 0.24);
+  }
+  + p { margin-top: 8px; }
+}
+@media (min-width: 640px) { // icon beside the title and text, so that the cards stay low
+  .home .home-card, .home .home-impact {
+    position: relative;
+    h2 { display: block; }
+    h2 img { position: absolute; top: 17px; left: 16px; }
+    h2 + p { margin-top: 4px; }
+  }
+  .home .home-card { padding-left: 74px; padding-right: 14px; }
+  .home .home-impact { padding-left: 58px; h2 img { top: 14px; left: 0; } }
+}
 .home .home-subhead { margin-top: 24px; font-size: 1.25rem; line-height: 1.2; + .home-grid { margin-top: 12px; } }
 // Lab logo, above the "Join the lab" card
 .home-lab-logo {

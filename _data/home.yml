@@ -14,23 +14,29 @@ publications_from: 2026
 directions:
   - title: 3D Human Modeling and Measurement
     url: /research/physical-human-intelligence/
+    icon: human-model.svg
     text: Reconstructing human shape and motion, inferring underlying biomechanics, and measuring changes in physical function from images and video.
   - title: Human Recognition and Digital Identity
     url: /research/biometrics-digital-identity/
+    icon: recognition.svg
     text: Recognizing people through face, body shape, and gait, and developing methods to create and protect identities in physical and digital environments.
   - title: Generative AI for the Physical World
     url: /research/generative-multimodal-ai/
+    icon: generative.svg
     text: Generating 3D objects, motion, and environments that satisfy geometric, physical, and functional constraints.
   - title: Multimodal and Embodied AI
     url: /research/multimodal-embodied-ai/
+    icon: embodied.svg
     text: Integrating vision, language, and physical knowledge to enable reasoning, planning, and action in interactive environments.
 
 impact:
   - title: AI for Health and Human Performance
     url: /research/ai-health-human-performance/
+    icon: health.svg
     text: Video-based assessment of movement and physical function for clinical monitoring, rehabilitation, and performance coaching.
   - title: AI for Education and Scientific Learning
     url: /research/ai-education-scientific-learning/
+    icon: education.svg
     text: Multimodal AI to understand student reasoning, analyze instructional practices, and support teaching and assessment.
 
 # Left column, below the profile. HTML is allowed in items.
