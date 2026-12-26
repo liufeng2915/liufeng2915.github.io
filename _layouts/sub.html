@@ -3,8 +3,7 @@ layout: default
 ---
 {% comment %}
   Inner pages in the homepage style. The left column lists the page's own <h2>
-  headings, or all research topics when the page sets `topics: true` (pages with
-  the `research-topic` layout list their own headings).
+  headings. `topics: true` marks a research page and adds the link back to Research.
 {% endcomment %}
 {% assign parts = content | split: '<h2>' %}
 <div class="home sub">
@@ -12,11 +11,6 @@ layout: default
   <aside class="sub-side">
     {% if page.topics %}<p class="sub-back"><a href="{{ '/research/' | relative_url }}">&larr; All research</a></p>{% endif %}
     <h1>{{ page.title | escape }}</h1>
-    {% if page.topics and page.layout != 'research-topic' %}
-    <nav class="sub-toc sub-topics" aria-label="Research topics">
-      {% for t in site.data.home.topics %}<a href="{{ t.url | relative_url }}"{% if t.url == page.url %} aria-current="page"{% endif %}>{{ t.title | escape }}</a>{% endfor %}
-    </nav>
-    {% else %}
     <nav class="sub-toc" aria-label="On this page">
       {% for part in parts offset: 1 %}
       {% assign heading = part | split: '</h2>' | first %}
@@ -24,7 +18,6 @@ layout: default
       <a href="#{{ heading | strip_html | slugify | prepend: 's-' }}"><span>{{ heading }}</span>{% if items > 0 %}<span class="count">{{ items }}</span>{% endif %}</a>
       {% endfor %}
     </nav>
-    {% endif %}
   </aside>
 
   <div class="home-main">

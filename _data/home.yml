@@ -31,23 +31,6 @@ impact:
     url: /research/ai-education-scientific-learning/
     text: Multimodal AI to understand student reasoning, analyze instructional practices, and support teaching and assessment.
 
-# Side menu of the research topic pages.
-topics:
-  - title: 3D Human Modeling and Measurement
-    url: /research/physical-human-intelligence/
-  - title: Understanding People in Long, Real-World Video
-    url: /research/person-centric-video/
-  - title: Human Recognition and Digital Identity
-    url: /research/biometrics-digital-identity/
-  - title: Generative AI for the Physical World
-    url: /research/generative-multimodal-ai/
-  - title: Multimodal and Embodied AI
-    url: /research/multimodal-embodied-ai/
-  - title: AI for Health and Human Performance
-    url: /research/ai-health-human-performance/
-  - title: AI for Education and Scientific Learning
-    url: /research/ai-education-scientific-learning/
-
 # Left column, below the profile. HTML is allowed in items.
 sidebar:
   - title: Editorial Service
