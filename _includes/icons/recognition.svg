@@ -1,0 +1,5 @@
+<svg class="home-icon" viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+<path d="M6 14.5V10a4 4 0 0 1 4-4h4.5M33.5 6H38a4 4 0 0 1 4 4v4.5M42 33.5V38a4 4 0 0 1-4 4h-4.5M14.5 42H10a4 4 0 0 1-4-4v-4.5"/>
+<circle class="soft" cx="24" cy="17.5" r="5.5"/><path class="soft" d="M13.5 35c0-5.5 4.5-8.5 10.5-8.5s10.5 3 10.5 8.5z"/>
+<path class="accent" d="M4 24h8M36 24h8"/>
+</svg>
