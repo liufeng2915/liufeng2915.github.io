@@ -12,8 +12,10 @@ layout: sub
   <page.papers>; a paper may name several directions.
   `v2: true` turns on the wider figure layouts. Such a page may also use, in a theme:
     alias (earlier section name), custom[] and after (files in _includes/research/), result_text, fine, more {summary, text, figure, links}
+  Links to papers show the venue and year from papers.bib. A link to a page of this site shows them if it has `paper`, the paper's address. `venue` gives them by hand for work not in papers.bib.
   The empty <span id="s-..."> elements keep links to earlier section names working.
 {% endcomment %}
+{%- capture venues %}{% bibliography -f papers -T bib_venue %}{% endcapture -%}
 <div class="research-page{% if page.v2 %} v2{% endif %}">
 
   <header class="topic-head">
@@ -95,7 +97,7 @@ layout: sub
     <div class="part">
       <div class="theme-head"><h3>{{ p.title }}</h3>{% if p.status %}<span class="status">{{ p.status }}</span>{% endif %}</div>
       <p class="prose">{{ p.text }}</p>
-      <p class="links">{% for l in p.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% endfor %}</p>
+      <p class="links">{% for l in p.links %}<span class="work"><a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% include research_venue.html url=l.url %}</span>{% endfor %}</p>
     </div>
     {% endfor %}
     {% if t.result %}
@@ -114,14 +116,14 @@ layout: sub
     {%- if t.after %}
     {% include research/{{ t.after }} %}
     {%- endif %}
-    {% if t.links %}<p class="links"><strong>{{ t.source }}</strong>{% for l in t.links %}<a href="{{ l.url }}" target="_blank" rel="noopener" aria-label="{{ t.source | escape }}: {{ l.name }}">{{ l.name }}</a>{% endfor %}</p>{% endif %}
-    {% if t.related %}<p class="links"><strong>Related</strong>{% for l in t.related %}{% if l.page %}<a href="{{ l.page | relative_url }}">{{ l.name }}</a>{% else %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% endif %}{% endfor %}</p>{% endif %}
+    {% if t.links %}<p class="links">{% assign paper = t.links | where_exp: 'l', "l.url contains 'arxiv.org'" | first %}<span class="work"><strong>{{ t.source }}</strong>{% include research_venue.html url=paper.url %}</span>{% for l in t.links %}<a href="{{ l.url }}" target="_blank" rel="noopener" aria-label="{{ t.source | escape }}: {{ l.name }}">{{ l.name }}</a>{% endfor %}</p>{% endif %}
+    {% if t.related %}<p class="links"><strong>Related</strong>{% for l in t.related %}<span class="work">{% if l.page %}<a href="{{ l.page | relative_url }}">{{ l.name }}</a>{% include research_venue.html url=l.paper %}{% else %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% include research_venue.html url=l.url venue=l.venue %}{% endif %}</span>{% endfor %}</p>{% endif %}
     {%- if t.more %}
     <details class="more-work">
       <summary>{{ t.more.summary }}</summary>
       {% if t.more.text %}<p class="prose">{{ t.more.text }}</p>{% endif %}
       {% if t.more.figure %}<figure{% if t.more.figure.max %} style="max-width: {{ t.more.figure.max }}px"{% endif %}>{% include research_visual.html item=t.more.figure %}{% include research_caption.html item=t.more.figure %}</figure>{% endif %}
-      {% if t.more.links %}<p class="links">{% for l in t.more.links %}<a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% endfor %}</p>{% endif %}
+      {% if t.more.links %}<p class="links">{% for l in t.more.links %}<span class="work"><a href="{{ l.url }}" target="_blank" rel="noopener">{{ l.name }}</a>{% include research_venue.html url=l.url %}</span>{% endfor %}</p>{% endif %}
     </details>
     {%- endif %}
   </section>

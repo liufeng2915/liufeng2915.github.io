@@ -22,7 +22,7 @@ themes:
     custom: [fig-sapiensid.html]
   - title: Recognition Across Observations
     question: Which cues still identify someone when distance, viewpoint, or clothing changes?
-    text: "<a href='https://arxiv.org/abs/2505.04616' target='_blank' rel='noopener'>FarSight 2.0</a> combines face, body shape, and gait to recognize people in long-range outdoor video, at distances up to 1,000 m and from the air. Its test data also include people who are not in the gallery."
+    text: "<a href='https://arxiv.org/abs/2505.04616' target='_blank' rel='noopener'>FarSight 2.0</a> (TPAMI 2027) combines face, body shape, and gait to recognize people in long-range outdoor video, at distances up to 1,000 m and from the air. Its test data also include people who are not in the gallery."
     custom: [fig-observations.html]
     parts:
       - title: Clothing, activity, and time

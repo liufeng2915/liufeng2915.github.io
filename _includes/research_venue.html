@@ -1,0 +1,7 @@
+{%- comment %}
+  Venue and year of the paper at include.url, from _bibliography/papers.bib, or include.venue. Nothing if there is neither.
+  Needs `venues`, set at the top of _layouts/research-topic.html and research.html.
+{% endcomment -%}
+{%- assign mark = include.url | prepend: '@@' | append: '=' -%}
+{%- if include.venue %} <span class="pub-venue">{{ include.venue }}</span>
+{%- elsif include.url and venues contains mark %} <span class="pub-venue">{{ venues | split: mark | slice: 1 | first | split: '@@' | first }}</span>{% endif -%}

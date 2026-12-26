@@ -1,0 +1,9 @@
+---
+---
+{%- comment %} One line per address of a paper, read by _includes/research_venue.html: @@address=venue year award@@ {% endcomment -%}
+{%- assign award = '' -%}
+{%- if entry.abbr contains ' Oral' %}{% assign award = ' Oral' %}{% elsif entry.abbr contains ' Spotlight' %}{% assign award = ' Spotlight' %}{% elsif entry.abbr contains ' Best Paper' %}{% assign award = ' Best Paper' %}{% endif -%}
+{%- capture venue %}{% if award == '' %}{{ entry.abbr }}{% else %}{{ entry.abbr | remove: award }}{% endif %} {{ entry.year }}{{ award }}{% endcapture -%}
+{%- if entry.arxiv and entry.arxiv != "" %}@@https://arxiv.org/abs/{{ entry.arxiv }}={{ venue }}@@{% endif -%}
+{%- if entry.website and entry.website != "" %}@@{{ entry.website }}={{ venue }}@@{% endif -%}
+{%- if entry.pdf contains '://' %}@@{{ entry.pdf }}={{ venue }}@@{% endif -%}

@@ -24,7 +24,7 @@ directions:
     url: /research/biometrics-digital-identity/
     image: recognition.webp
     alt: "Photo grid: a person from eight angles, frames of a person walking, and outdoor views from 100 meters to 1000 meters and from a drone."
-    caption: "Views from close range to 1,000 m and from the air (IARPA BRIAR data, FarSight 2.0)."
+    caption: "Views from close range to 1,000 m and from the air (IARPA BRIAR data, FarSight 2.0, TPAMI 2027)."
     projects:
       - {name: SapiensID, url: "https://arxiv.org/abs/2504.04708"}
       - {name: SapiensID 2.0, url: "https://arxiv.org/abs/2608.10497"}

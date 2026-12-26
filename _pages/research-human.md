@@ -21,7 +21,7 @@ clip:
   image: human-motion.webp
   video: human-motion.mp4
   alt: "Three synchronized panels: a person doing squats and punches, the reconstructed 3D skeleton, and a table of joint angles."
-  caption: "A different exercise from the figure above: exercise video, 3D skeleton, and the joint angles estimated from each frame. For this clip, BioCoach reported too much pelvis movement and suggested keeping the pelvis steadier (paraphrased model output, not advice from a trainer)."
+  caption: "A different exercise from the figure above: exercise video, 3D skeleton, and the joint angles estimated from each frame. For this clip, BioCoach (CVPR 2026) reported too much pelvis movement and suggested keeping the pelvis steadier (paraphrased model output, not advice from a trainer)."
 
 themes:
   - title: Human Geometry and Anatomy

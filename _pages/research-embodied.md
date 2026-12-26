@@ -64,7 +64,7 @@ themes:
       - {name: Paper, url: "https://arxiv.org/abs/2611.19179"}
       - {name: Code, url: "https://github.com/kevinnguyen267/isolating-perception"}
     related:
-      - {name: "VLM Formalization, Best Paper at an ECCV 2026 workshop", url: "https://arxiv.org/abs/2509.21576"}
+      - {name: VLM Formalization, url: "https://arxiv.org/abs/2509.21576"}
       - {name: VLM Formalization code, url: "https://github.com/RiddleHe/vlm-as-formalizer"}
   - title: Geometry-Guided Manipulation
     question: How should a robot grasp an object that has to be set down the right way up?
@@ -98,7 +98,7 @@ themes:
     question: Can a robot learn a skill from how a person moves?
     text: "People are both the partners of robots and a rich source of skill. We aim to connect our work on human movement with robot learning. BioCoach is a first step on the language side. It reasons over joint angles, so its advice rests on how the body moved."
     related:
-      - {name: BioCoach, page: "/research/physical-human-intelligence/#s-skill-and-physical-function"}
+      - {name: BioCoach, page: "/research/physical-human-intelligence/#s-skill-and-physical-function", paper: "https://arxiv.org/abs/2603.26938"}
       - {name: "Bridge, visual models that hold up when conditions change", url: "https://mingbohong.github.io/Bridge/"}
 
 open_questions:

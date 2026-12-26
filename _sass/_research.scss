@@ -110,7 +110,8 @@
       gap: 2px 18px;
       margin-top: 12px;
       font-size: 1rem;
-      span { color: var(--home-ink); font-weight: 600; }
+      strong { color: var(--home-ink); font-weight: 600; }
+      .pub-venue { color: var(--home-muted); font-size: 0.9rem; }
     }
     .more { margin-top: 10px; }
   }
@@ -191,6 +192,7 @@
     margin-top: 14px;
     font-size: 1rem;
     strong { color: var(--home-ink); }
+    .pub-venue { color: var(--home-muted); font-size: 0.9rem; }
   }
   .figure-pair {
     display: grid;
