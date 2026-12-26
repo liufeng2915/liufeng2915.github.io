@@ -2,7 +2,10 @@
 layout: research-topic
 permalink: /research/physical-human-intelligence/
 title: 3D Human Modeling and Measurement
-description: "How Feng Liu's group measures the human body from images and video: anatomical face models, joint motion, muscle activation, and feedback on exercise."
+seo_title: "3D Human Modeling and Biomechanics | Feng Liu"
+description: "3D human modeling and motion analysis from images and video: MyoFLAME estimates facial muscle activation, and BioCoach and BioGait-VLM ground vision-language models in joint motion."
+og_image: modeling.jpg
+og_image_alt: "A fitted 3D face beside its predicted skull and colored facial muscles."
 nav: false
 topics: true
 v2: true

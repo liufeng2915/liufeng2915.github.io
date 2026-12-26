@@ -2,7 +2,10 @@
 layout: research-topic
 permalink: /research/multimodal-embodied-ai/
 title: Multimodal and Embodied AI
-description: "Research on how AI agents see, plan, and act: language-guided navigation, planning when objects are hidden, and robotic grasping guided by surface geometry."
+seo_title: "Multimodal and Embodied AI | Feng Liu"
+description: "Vision-language models and agents that see, plan, and act: language-guided visual navigation, planning when objects are hidden, and robotic grasping guided by surface geometry."
+og_image: robot.jpg
+og_image_alt: "A robot arm grasps a tomato and places it upright in a holder."
 nav: false
 topics: true
 wide: true

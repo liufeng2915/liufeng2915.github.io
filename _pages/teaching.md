@@ -2,6 +2,8 @@
 layout: sub
 permalink: /teaching/
 title: Teaching
+seo_title: "Teaching | Feng Liu | Drexel University"
+description: "Courses taught by Feng Liu at Drexel University, including CS 583 Introduction to Computer Vision and CS 435 Computational Photography."
 nav: true
 importance: 2
 ---

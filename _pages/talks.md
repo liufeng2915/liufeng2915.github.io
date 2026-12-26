@@ -1,6 +1,8 @@
 ---
 layout: page
 title: Talks
+seo_title: "Talks | Feng Liu | Drexel University"
+seo_description: "Invited talks by Feng Liu on 3D perception, biometrics, and generative AI for biometrics."
 permalink: /talks/
 nav: false
 display_categories: [talks]
