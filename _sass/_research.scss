@@ -4,7 +4,6 @@
  ******************************************************************************/
 
 // Keywords as plain text separated by dots, to keep the cards short.
-// Also used by the homepage cards in _home.scss.
 @mixin keyword-line {
   display: flex;
   flex-wrap: wrap;

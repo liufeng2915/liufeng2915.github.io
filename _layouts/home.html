@@ -24,16 +24,16 @@ layout: default
   <div class="home-main">
     <section>
       {{ content }}
+      <h2 class="home-subhead">Research Directions</h2>
       <div class="home-grid">
         {% for d in home.directions %}
         <a class="home-card" href="{{ d.url | relative_url }}">
           <h3>{{ d.title }}</h3>
           <p>{{ d.text }}</p>
-          <div class="home-tags">{% for t in d.tags %}<span>{{ t | escape }}</span>{% endfor %}</div>
         </a>
         {% endfor %}
       </div>
-      <h2 class="home-subhead">Impact areas</h2>
+      <h2 class="home-subhead">Impact Areas</h2>
       <div class="home-grid">
         {% for d in home.impact %}
         <a class="home-impact" href="{{ d.url | relative_url }}">
@@ -42,6 +42,7 @@ layout: default
         </a>
         {% endfor %}
       </div>
+      <a class="home-more-link" href="{{ '/research/' | relative_url }}">Explore our research &rarr;</a>
     </section>
 
     <section>
