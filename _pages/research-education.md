@@ -3,7 +3,7 @@ layout: research-topic
 permalink: /research/ai-education-scientific-learning/
 title: AI for Education and Scientific Learning
 seo_title: "AI for Education and Scientific Learning | Feng Liu"
-description: "DrawSim-PD simulates student science drawings for teacher practice. SciIBI tests whether multimodal models can follow science teaching in K-12 classroom video."
+description: "A survey of 308 studies on computer vision for education, simulated student science drawings for teacher practice, and tests of multimodal AI on classroom video."
 og_image: education.jpg
 og_image_alt: "Simulated student drawings of circuits, habitats, cells, and other science topics."
 nav: false
@@ -14,14 +14,23 @@ importance: 95
 papers: education
 
 
-question: What can drawings and classroom videos reveal about how students reason about science?
-finding: "We generate simulated student work for teacher practice and test whether AI can follow a science lesson on video. In both, the evidence stays visible so that a teacher can check it."
-hero_custom: fig-drawing.html
+question: When does better computer vision lead to better teaching and learning?
+finding: "We survey what the evidence supports, generate simulated student work for teacher practice, and test whether AI can follow a science lesson on video. Throughout, we keep the evidence visible so that a teacher can check it."
 
 themes:
+  - title: From Vision to Learning
+    question: When a model performs well, what has it shown about learning?
+    text: "We reviewed 308 studies, from classrooms and student drawings to physical skills and accessible graphics. As a system moves from observing to assessing to giving feedback, it makes a different claim at each step, and each claim needs its own evidence. The capability–validity gap is the difference between what technical performance suggests and what that evidence supports."
+    custom: [fig-evidence.html]
+    result_text: "Most learning studies evaluated a whole intervention. What vision itself adds to learning is still largely unresolved."
+    source: CV4Edu survey
+    links:
+      - {name: Project, url: "https://vilab-group.com/project/cv4edu/"}
+      - {name: Paper, url: "https://arxiv.org/abs/2612.49915"}
   - title: Simulated Student Work
     question: What does a drawing tell us about what a student understands?
     text: "Teachers learn to interpret student work by seeing many examples, and privacy rules limit the sharing of real ones. DrawSim-PD generates drawings with planned gaps in understanding, together with the student's reasoning and a map for the teacher."
+    custom: [fig-drawing.html]
     result_text: "The collection has 10,000 artifacts on 100 science topics, from kindergarten to grade 12, at four levels of performance. Teachers found the topics well aligned with the standards. They were less sure that a drawing looked right for its grade."
     after: chart-teachers.html
     source: DrawSim-PD
@@ -61,6 +70,7 @@ themes:
     text: "The errors above suggest a division of work. AI finds and organizes evidence, and educators decide what it means. We are studying how to build tools for assessment and feedback on this basis."
 
 open_questions:
+  - Does a model's visual mistake change what a student learns?
   - How can AI tell a misconception from an unfinished drawing?
   - Do teachers who practice with simulated work read real student work better?
   - Which decisions should always stay with the teacher?
