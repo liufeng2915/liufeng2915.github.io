@@ -15,7 +15,7 @@
 <link rel="dns-prefetch" href="https://unpkg.com">
 
 <title>AI for Education and Scientific Learning | Feng Liu</title>
-<meta name="description" content="DrawSim-PD simulates student science drawings for teacher practice. SciIBI tests whether multimodal models can follow science teaching in K-12 classroom video.">
+<meta name="description" content="A survey of 308 studies on computer vision for education, simulated student science drawings for teacher practice, and tests of multimodal AI on classroom video.">
 <meta name="author" content="Feng Liu">
 <meta name="google-site-verification" content="wknK94RAyPdygQ_LADOfP3Lardpln37PEqyjxbHDozw">
 <link rel="canonical" href="https://liufeng2915.github.io/research/ai-education-scientific-learning/">
@@ -24,7 +24,7 @@
 <meta property="og:site_name" content="Feng Liu">
 <meta property="og:type" content="website">
 <meta property="og:title" content="AI for Education and Scientific Learning | Feng Liu">
-<meta property="og:description" content="DrawSim-PD simulates student science drawings for teacher practice. SciIBI tests whether multimodal models can follow science teaching in K-12 classroom video.">
+<meta property="og:description" content="A survey of 308 studies on computer vision for education, simulated student science drawings for teacher practice, and tests of multimodal AI on classroom video.">
 <meta property="og:url" content="https://liufeng2915.github.io/research/ai-education-scientific-learning/">
 <meta property="og:locale" content="en_US">
 <meta property="og:image" content="https://liufeng2915.github.io/assets/img/og/education.jpg">
@@ -42,7 +42,7 @@
       "@id": "https://liufeng2915.github.io/research/ai-education-scientific-learning/#webpage",
       "url": "https://liufeng2915.github.io/research/ai-education-scientific-learning/",
       "name": "AI for Education and Scientific Learning | Feng Liu",
-      "description": "DrawSim-PD simulates student science drawings for teacher practice. SciIBI tests whether multimodal models can follow science teaching in K-12 classroom video.",
+      "description": "A survey of 308 studies on computer vision for education, simulated student science drawings for teacher practice, and tests of multimodal AI on classroom video.",
       "inLanguage": "en",
       "isPartOf": {"@type": "WebSite", "@id": "https://liufeng2915.github.io/#website", "url": "https://liufeng2915.github.io/", "name": "Feng Liu"},
       "author": {"@type": "Person", "@id": "https://liufeng2915.github.io/#person", "name": "Feng Liu", "url": "https://liufeng2915.github.io/"},
@@ -79,7 +79,7 @@
 <link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml" sizes="any">
 <link rel="icon" href="/assets/img/favicon-96.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="/assets/css/main.css?v=1798329352">
+<link rel="stylesheet" href="/assets/css/main.css?v=1798775894">
 
 <!-- Theming-->
 
@@ -243,6 +243,10 @@
       
       
       
+      <a href="#s-from-vision-to-learning"><span>From Vision to Learning</span></a>
+      
+      
+      
       <a href="#s-simulated-student-work"><span>Simulated Student Work</span></a>
       
       
@@ -263,7 +267,7 @@
       
       
       
-      <a href="#s-selected-publications"><span>Selected Publications</span><span class="count">2</span></a>
+      <a href="#s-selected-publications"><span>Selected Publications</span><span class="count">3</span></a>
       
     </nav>
     </details>
@@ -275,13 +279,67 @@
 
   <header class="topic-head">
     <h1>AI for Education and Scientific Learning</h1>
-    <p class="lead-question">What can drawings and classroom videos reveal about how students reason about science?</p>
-    <p class="finding">We generate simulated student work for teacher practice and test whether AI can follow a science lesson on video. In both, the evidence stays visible so that a teacher can check it.</p>
+    <p class="lead-question">When does better computer vision lead to better teaching and learning?</p>
+    <p class="finding">We survey what the evidence supports, generate simulated student work for teacher practice, and test whether AI can follow a science lesson on video. Throughout, we keep the evidence visible so that a teacher can check it.</p>
   </header>
+
+  <span class="anchor" id="s-research-vision"></span>
+
+  <span class="anchor" id="s-research-themes"></span>
+  <span class="anchor" id="s-featured-projects"></span>
   
-<figure class="hero drawing">
+  <section class="theme">
+    <div class="theme-head"><h2 id="s-from-vision-to-learning">From Vision to Learning</h2></div>
+    <p class="theme-question">When a model performs well, what has it shown about learning?</p>
+    <p class="prose">We reviewed 308 studies, from classrooms and student drawings to physical skills and accessible graphics. As a system moves from observing to assessing to giving feedback, it makes a different claim at each step, and each claim needs its own evidence. The capability–validity gap is the difference between what technical performance suggests and what that evidence supports.</p>
+    
+<figure class="evidence">
+  <div class="evidence-grid">
+    <div class="chart">
+      <p class="chart-title">Does the evidence support the educational claim?</p>
+      <p class="fine">34 evaluations of validity</p>
+      <dl class="unit-rows">
+      <div class="main"><dt>Supports it</dt><dd><span class="units" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="n">9</span></dd></div>
+      <div><dt>Mixed</dt><dd><span class="units" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="n">12</span></dd></div>
+      <div><dt>Challenges it</dt><dd><span class="units" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="n">9</span></dd></div>
+      <div><dt>Inconclusive</dt><dd><span class="units" aria-hidden="true"><i></i><i></i><i></i><i></i></span><span class="n">4</span></dd></div>
+      </dl>
+    </div>
+    <div class="chart">
+      <p class="chart-title">When was learning tested?</p>
+      <p class="fine">14 evaluations of learning outcomes</p>
+      <dl class="unit-rows">
+      <div><dt>Immediately</dt><dd><span class="units" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span class="n">12</span></dd></div>
+      <div><dt>After a delay</dt><dd><span class="units" aria-hidden="true"><i></i><i></i></span><span class="n">2</span></dd></div>
+      <div><dt>In a new setting</dt><dd><span class="units" aria-hidden="true"></span><span class="n">0</span></dd></div>
+      </dl>
+    </div>
+  </div>
+  <figcaption>Each square is one evaluation, from 42 studies in all. The search was not exhaustive, so the counts describe the studies we found and not the whole literature. Data from the <a href="https://arxiv.org/abs/2612.49915" target="_blank" rel="noopener">CV4Edu survey</a>, arXiv 2027. <a class="zoom" data-title="CV4Edu" href="/assets/img/research/cv4edu-overview.webp">View overview figure</a></figcaption>
+</figure>
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    <p class="prose">Most learning studies evaluated a whole intervention. What vision itself adds to learning is still largely unresolved.</p>
+    <p class="links"><span class="work"><strong>CV4Edu survey</strong> <span class="pub-venue">arXiv 2027</span></span><a href="https://vilab-group.com/project/cv4edu/" target="_blank" rel="noopener" aria-label="CV4Edu survey: Project">Project</a><a href="https://arxiv.org/abs/2612.49915" target="_blank" rel="noopener" aria-label="CV4Edu survey: Paper">Paper</a></p>
+    
+  </section>
+  
+  <section class="theme">
+    <div class="theme-head"><h2 id="s-simulated-student-work">Simulated Student Work</h2></div>
+    <p class="theme-question">What does a drawing tell us about what a student understands?</p>
+    <p class="prose">Teachers learn to interpret student work by seeing many examples, and privacy rules limit the sharing of real ones. DrawSim-PD generates drawings with planned gaps in understanding, together with the student's reasoning and a map for the teacher.</p>
+    
+<figure class="drawing">
   <div class="drawing-grid">
-    <div class="visual"><img src="/assets/img/research/drawing-plants.webp" alt="Crayon drawing. A watering can pours water beside a tall sunflower. A second, shorter sunflower droops next to a watering can that stands on the ground." width="1600" height="1054" ></div>
+    <div class="visual"><img src="/assets/img/research/drawing-plants.webp" alt="Crayon drawing. A watering can pours water beside a tall sunflower. A second, shorter sunflower droops next to a watering can that stands on the ground." width="1600" height="1054" loading="lazy"></div>
     <dl class="notes">
       <div><dt>Visible evidence</dt><dd>The second plant is shorter and wilting.</dd></div>
       <div><dt>Possible interpretation</dt><dd>The student understands that plants need enough water to grow tall.</dd></div>
@@ -291,16 +349,6 @@
   <figcaption>A simulated third-grade drawing, not a real student’s work. Evidence and interpretation follow the concept map published with it. The question is an example written for this page. From <a href="https://arxiv.org/abs/2602.01578" target="_blank" rel="noopener">DrawSim-PD</a>, AIED 2026. <a class="zoom" data-title="DrawSim-PD" href="/assets/img/research/drawing-diagnosis.webp">View complete figure</a></figcaption>
 </figure>
 
-
-  <span class="anchor" id="s-research-vision"></span>
-
-  <span class="anchor" id="s-research-themes"></span>
-  <span class="anchor" id="s-featured-projects"></span>
-  
-  <section class="theme">
-    <div class="theme-head"><h2 id="s-simulated-student-work">Simulated Student Work</h2></div>
-    <p class="theme-question">What does a drawing tell us about what a student understands?</p>
-    <p class="prose">Teachers learn to interpret student work by seeing many examples, and privacy rules limit the sharing of real ones. DrawSim-PD generates drawings with planned gaps in understanding, together with the student's reasoning and a map for the teacher.</p>
     
     
     
@@ -384,7 +432,7 @@
   <span class="anchor" id="s-open-research-questions"></span>
   <h2 id="s-open-questions">Open Questions</h2>
   <ol class="open-questions">
-    <li>How can AI tell a misconception from an unfinished drawing?</li><li>Do teachers who practice with simulated work read real student work better?</li><li>Which decisions should always stay with the teacher?</li>
+    <li>Does a model's visual mistake change what a student learns?</li><li>How can AI tell a misconception from an unfinished drawing?</li><li>Do teachers who practice with simulated work read real student work better?</li><li>Which decisions should always stay with the teacher?</li>
   </ol>
 
   
@@ -398,8 +446,32 @@
   
   <h2 id="s-selected-publications">Selected Publications</h2>
   <details class="papers">
-    <summary>Show 2 papers with authors and links</summary>
+    <summary>Show 3 papers with authors and links</summary>
     <ol class="bibliography"><li>
+
+
+
+
+
+<article class="home-pub" id="shen2027cv4edu">
+  <img src="/assets/teaser/thumb/cv4edu.webp" alt="Grid from the survey: for a scientific drawing, a basketball shot, and a lesson recording, what a vision system observes and what can be inferred from it." width="560" height="329" loading="lazy">
+  <div class="home-pub-text">
+    <span class="venue">arXiv</span>
+    <h3>Computer Vision for Education in the Era of Multimodal Foundation Models</h3>
+    <p><a href="https://www.yixuanshen.com/" target="_blank" rel="noopener">Yixuan Shen</a>, <a href="https://ceshs.wsu.edu/ceshs-directory/wsu-profile/peng.he/" target="_blank" rel="noopener">Peng He</a>, <a href="https://tianlong-chen.github.io/" target="_blank" rel="noopener">Tianlong Chen</a>, <a href="https://kaidixu.com/" target="_blank" rel="noopener">Kaidi Xu</a>, Bodong Chen, and <strong>Feng Liu</strong></p>
+    <p><em>arXiv preprint</em>, 2027</p>
+    <div class="home-pub-links">
+      <a href="https://arxiv.org/abs/2612.49915" target="_blank" rel="noopener">arXiv</a>
+      <a href="https://arxiv.org/pdf/2612.49915" target="_blank" rel="noopener">PDF</a>
+      <a href="https://vilab-group.com/project/cv4edu/" target="_blank" rel="noopener">Project</a>
+      
+      
+      
+    </div>
+  </div>
+</article>
+</li>
+<li>
 
 
 
@@ -467,7 +539,7 @@
 <footer class="sticky-bottom mt-5">
   <div class="footer-bar">
     <div class="container">
-      <span>&copy; 2026 Feng Liu. Last updated: December 26, 2026.</span>
+      <span>&copy; 2027 Feng Liu. Last updated: January 01, 2027.</span>
       
       <a class="footer-map" href="https://mapmyvisitors.com/web/1c8i0" title="Visitor map" target="_blank" rel="noopener">
         <span class="map"><img src="https://mapmyvisitors.com/map.png?d=yD_voZqnAan_EpoyXqPinc3gO7SDVOs_Jvi3nUr35WY&cl=5b7696&co=0b2545&ct=dbe5f1&w=600&t=tt" alt="Visitor map with the total number of page views" width="600" height="306" loading="lazy" onload="var c=this.parentNode.nextElementSibling;c.getContext('2d').drawImage(this,190,1,220,15,0,0,220,15);c.hidden=false"></span>
