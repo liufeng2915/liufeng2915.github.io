@@ -4,6 +4,7 @@ audit: {w: 522, h: 560, alt: "Dataset browser with sample frames of real videos 
 biocoach: {w: 560, h: 560, alt: "BioCoach logo: a person in a jumping-jack pose inside a triangle that links an eye, a speech bubble, and a knee joint."}
 biogait: {w: 560, h: 560, alt: "BioGait-VLM logo: a walking figure with a highlighted knee inside a triangle that links an eye, a speech bubble, and a knee joint."}
 bip: {w: 560, h: 470, alt: "Diagram: an AI agent, a humanoid robot, and a digital employee each receive a virtual identity that must not collide with a gallery of real biometric identities."}
+cv4edu: {w: 560, h: 329, alt: "Grid from the survey: for a scientific drawing, a basketball shot, and a lesson recording, what a vision system observes and what can be inferred from it."}
 idselect: {w: 560, h: 223, alt: "Diagram comparing a fixed combination of face, body, and gait models with IDSelect, where an agent picks models from a pool for each video."}
 paper3d_eccv22: {w: 560, h: 402, alt: "Photos of horses, motorcycles, and potted plants, each above the gray 3D shape reconstructed from it."}
 paper_aied26_drawsim_pd: {w: 560, h: 375, alt: "Simulated student science drawings of circuits, habitats, cells, photosynthesis, forces, and energy."}
